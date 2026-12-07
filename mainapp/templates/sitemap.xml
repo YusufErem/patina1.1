@@ -43,6 +43,16 @@
     </url>
     {% endfor %}
 
+    <!-- 360° Sanal Tur Sayfası -->
+    {% for lang_code, lang_name in LANGUAGES %}
+    <url>
+        <loc>https://{{ request.get_host }}/{{ lang_code }}/virtual-tour/</loc>
+        <lastmod>{% now "Y-m-d" %}</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    {% endfor %}
+
     <!-- Blog/Rehber Sayfası -->
     {% for lang_code, lang_name in LANGUAGES %}
     <url>

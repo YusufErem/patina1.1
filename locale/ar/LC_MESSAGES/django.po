@@ -1126,3 +1126,99 @@ msgstr "احجز الآن"
 #~| msgid "Panoramik Manzara"
 #~ msgid "Patina Cappadocia Manzara"
 #~ msgstr "إطلالة بانورامية"
+
+#: 360 sanal tur
+msgid "360° Tur"
+msgstr "جولة 360°"
+
+#: 360 sanal tur
+msgid "360° Sanal Tur"
+msgstr "جولة افتراضية 360°"
+
+#: 360 sanal tur
+msgid "Patina'yı Gelmeden Keşfedin"
+msgstr "اكتشف باتينا قبل وصولك"
+
+#: 360 sanal tur
+msgid "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın."
+msgstr "تجوّل في كل زاوية بزاوية 360°، من المنظر الجوي حتى داخل غرفنا. اختر مشهدًا واسحب للنظر حولك."
+
+#: 360 sanal tur
+msgid "Panorama Noktası"
+msgstr "نقطة بانورامية"
+
+#: 360 sanal tur
+msgid "Gezilebilir Oda"
+msgstr "غرف للاستكشاف"
+
+#: 360 sanal tur
+msgid "Kuşbakışı"
+msgstr "منظر جوي"
+
+#: 360 sanal tur
+msgid "Turu Başlat"
+msgstr "ابدأ الجولة"
+
+#: 360 sanal tur
+msgid "Sürükleyerek etrafınıza bakın"
+msgstr "اسحب للنظر حولك"
+
+#: 360 sanal tur
+msgid "Tam Ekran"
+msgstr "ملء الشاشة"
+
+#: 360 sanal tur
+msgid "Giriş"
+msgstr "المدخل"
+
+#: 360 sanal tur
+msgid "Resepsiyon"
+msgstr "الاستقبال"
+
+#: 360 sanal tur
+msgid "Teras"
+msgstr "التراس"
+
+#: 360 sanal tur
+msgid "Otopark"
+msgstr "موقف السيارات"
+
+#: 360 sanal tur
+msgid "Tur yükleniyor…"
+msgstr "جارٍ تحميل الجولة…"
+
+#: 360 sanal tur
+msgid "Genel Alanlar"
+msgstr "المناطق العامة"
+
+#: 360 sanal tur
+msgid "360° Gez"
+msgstr "شاهد بزاوية 360°"
+
+#: 360 sanal tur
+msgid "Odalarımızı 360° Gezin"
+msgstr "استكشف غرفنا بزاوية 360°"
+
+#: 360 sanal tur
+msgid "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün."
+msgstr "ادخل غرفتك قبل الحجز وشاهد كل زاوية بزاوية 360°."
+
+#: 360 sanal tur
+msgid "Keşfet"
+msgstr "اكتشف"
+
+#: 360 sanal tur
+msgid "Uçhisar · Kapadokya"
+msgstr "أوتشيسار · كابادوكيا"
+
+#: 360 sanal tur
+msgid "Mağara Otel"
+msgstr "فندق كهفي"
+
+#: 360 sanal tur
+msgid "Peri Bacaları Manzarası"
+msgstr "إطلالة على المداخن الخيالية"
+
+#: 360 sanal tur
+msgid "Türk Hamamı"
+msgstr "حمام تركي"

@@ -13,6 +13,7 @@
             <ul>
                 <li><a href="{% url 'index' %}">{% trans "Ana Sayfa" %}</a></li>
                 <li><a href="{% url 'rooms' %}">{% trans "Odalar" %}</a></li>
+                <li><a href="{% url 'virtual_tour' %}" class="nav-360">{% trans "360° Tur" %}</a></li>
                 <li><a href="{% url 'blog' %}">{% trans "Rehber" %}</a></li>
                 <li><a href="{% url 'about' %}">{% trans "Hakkımızda" %}</a></li>
                 <li><a href="{% url 'reviews' %}">{% trans "Yorumlar" %}</a></li>
@@ -50,6 +51,7 @@
             <ul>
                 <li><a href="{% url 'index' %}">{% trans "Ana Sayfa" %}</a></li>
                 <li><a href="{% url 'rooms' %}">{% trans "Odalar" %}</a></li>
+                <li><a href="{% url 'virtual_tour' %}" class="nav-360">{% trans "360° Tur" %}</a></li>
                 <li><a href="{% url 'blog' %}">{% trans "Rehber" %}</a></li>
                 <li><a href="{% url 'about' %}">{% trans "Hakkımızda" %}</a></li>
                 <li><a href="{% url 'reviews' %}">{% trans "Yorumlar" %}</a></li>
@@ -429,8 +431,8 @@ document.addEventListener('DOMContentLoaded', function() {
             mobileMenu.classList.remove('active');
             body.style.overflow = '';
             
-            if (reviewsBadge) {
-                reviewsBadge.style.display = '';
+            if (badgesContainer) {
+                badgesContainer.style.display = '';
             }
         });
     });

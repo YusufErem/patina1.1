@@ -1179,3 +1179,99 @@ msgstr "Book Now"
 #~| msgid "Panoramik Manzara"
 #~ msgid "Patina Cappadocia Manzara"
 #~ msgstr "Panoramic View"
+
+#: 360 sanal tur
+msgid "360° Tur"
+msgstr "360° Tour"
+
+#: 360 sanal tur
+msgid "360° Sanal Tur"
+msgstr "360° Virtual Tour"
+
+#: 360 sanal tur
+msgid "Patina'yı Gelmeden Keşfedin"
+msgstr "Explore Patina Before You Arrive"
+
+#: 360 sanal tur
+msgid "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın."
+msgstr "Tour every corner in 360°, from the aerial view to the inside of our rooms. Pick a scene and drag to look around."
+
+#: 360 sanal tur
+msgid "Panorama Noktası"
+msgstr "Panorama Spots"
+
+#: 360 sanal tur
+msgid "Gezilebilir Oda"
+msgstr "Rooms to Explore"
+
+#: 360 sanal tur
+msgid "Kuşbakışı"
+msgstr "Aerial View"
+
+#: 360 sanal tur
+msgid "Turu Başlat"
+msgstr "Start the Tour"
+
+#: 360 sanal tur
+msgid "Sürükleyerek etrafınıza bakın"
+msgstr "Drag to look around"
+
+#: 360 sanal tur
+msgid "Tam Ekran"
+msgstr "Full Screen"
+
+#: 360 sanal tur
+msgid "Giriş"
+msgstr "Entrance"
+
+#: 360 sanal tur
+msgid "Resepsiyon"
+msgstr "Reception"
+
+#: 360 sanal tur
+msgid "Teras"
+msgstr "Terrace"
+
+#: 360 sanal tur
+msgid "Otopark"
+msgstr "Parking"
+
+#: 360 sanal tur
+msgid "Tur yükleniyor…"
+msgstr "Loading tour…"
+
+#: 360 sanal tur
+msgid "Genel Alanlar"
+msgstr "General Areas"
+
+#: 360 sanal tur
+msgid "360° Gez"
+msgstr "View in 360°"
+
+#: 360 sanal tur
+msgid "Odalarımızı 360° Gezin"
+msgstr "Explore Our Rooms in 360°"
+
+#: 360 sanal tur
+msgid "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün."
+msgstr "Step inside your room before you book and see every corner in 360°."
+
+#: 360 sanal tur
+msgid "Keşfet"
+msgstr "Explore"
+
+#: 360 sanal tur
+msgid "Uçhisar · Kapadokya"
+msgstr "Uçhisar · Cappadocia"
+
+#: 360 sanal tur
+msgid "Mağara Otel"
+msgstr "Cave Hotel"
+
+#: 360 sanal tur
+msgid "Peri Bacaları Manzarası"
+msgstr "Fairy Chimney Views"
+
+#: 360 sanal tur
+msgid "Türk Hamamı"
+msgstr "Turkish Bath"

@@ -19,6 +19,15 @@
     <!-- Rooms Content -->
     <div class="rooms_content">
         <div class="container">
+            <a class="vt-banner" href="{% url 'virtual_tour' %}#node15">
+                <img src="{% static 'img/tour/scene-rooms.webp' %}" alt="" loading="lazy" width="480" height="320">
+                <span class="vt-banner__text">
+                    <span class="vt-eyebrow"><i class="fa-solid fa-street-view" aria-hidden="true"></i> {% trans "360° Sanal Tur" %}</span>
+                    <strong>{% trans "Odalarımızı 360° Gezin" %}</strong>
+                    <span>{% trans "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün." %}</span>
+                </span>
+                <span class="vt-btn vt-btn--gold">{% trans "Turu Başlat" %} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
             {% for room in rooms %}
             <!-- Room Item -->
             <div class="room_item">
@@ -115,6 +124,11 @@
 
                             <div class="room_booking">
                                 <a href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" class="btn btn-primary">{% trans "Rezervasyon Yap" %}</a>
+                                {% if room.tour_node %}
+                                <a href="{% url 'virtual_tour' %}#{{ room.tour_node }}" class="vt-btn vt-btn--outline">
+                                    <i class="fa-solid fa-street-view" aria-hidden="true"></i>{% trans "360° Gez" %}
+                                </a>
+                                {% endif %}
                             </div>
                         </div>
                     </div>

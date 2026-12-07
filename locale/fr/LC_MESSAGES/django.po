@@ -1170,3 +1170,99 @@ msgstr "Réservez Maintenant"
 #~| msgid "Panoramik Manzara"
 #~ msgid "Patina Cappadocia Manzara"
 #~ msgstr "Vue Panoramique"
+
+#: 360 sanal tur
+msgid "360° Tur"
+msgstr "Visite 360°"
+
+#: 360 sanal tur
+msgid "360° Sanal Tur"
+msgstr "Visite virtuelle 360°"
+
+#: 360 sanal tur
+msgid "Patina'yı Gelmeden Keşfedin"
+msgstr "Découvrez Patina avant votre arrivée"
+
+#: 360 sanal tur
+msgid "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın."
+msgstr "Parcourez chaque recoin en 360°, de la vue aérienne jusqu'à l'intérieur de nos chambres. Choisissez une scène et faites glisser pour regarder autour de vous."
+
+#: 360 sanal tur
+msgid "Panorama Noktası"
+msgstr "Points panoramiques"
+
+#: 360 sanal tur
+msgid "Gezilebilir Oda"
+msgstr "Chambres à visiter"
+
+#: 360 sanal tur
+msgid "Kuşbakışı"
+msgstr "Vue aérienne"
+
+#: 360 sanal tur
+msgid "Turu Başlat"
+msgstr "Lancer la visite"
+
+#: 360 sanal tur
+msgid "Sürükleyerek etrafınıza bakın"
+msgstr "Faites glisser pour regarder autour"
+
+#: 360 sanal tur
+msgid "Tam Ekran"
+msgstr "Plein écran"
+
+#: 360 sanal tur
+msgid "Giriş"
+msgstr "Entrée"
+
+#: 360 sanal tur
+msgid "Resepsiyon"
+msgstr "Réception"
+
+#: 360 sanal tur
+msgid "Teras"
+msgstr "Terrasse"
+
+#: 360 sanal tur
+msgid "Otopark"
+msgstr "Parking"
+
+#: 360 sanal tur
+msgid "Tur yükleniyor…"
+msgstr "Chargement de la visite…"
+
+#: 360 sanal tur
+msgid "Genel Alanlar"
+msgstr "Espaces communs"
+
+#: 360 sanal tur
+msgid "360° Gez"
+msgstr "Voir en 360°"
+
+#: 360 sanal tur
+msgid "Odalarımızı 360° Gezin"
+msgstr "Visitez nos chambres en 360°"
+
+#: 360 sanal tur
+msgid "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün."
+msgstr "Entrez dans votre chambre avant de réserver et découvrez chaque recoin en 360°."
+
+#: 360 sanal tur
+msgid "Keşfet"
+msgstr "Découvrir"
+
+#: 360 sanal tur
+msgid "Uçhisar · Kapadokya"
+msgstr "Uçhisar · Cappadoce"
+
+#: 360 sanal tur
+msgid "Mağara Otel"
+msgstr "Hôtel troglodyte"
+
+#: 360 sanal tur
+msgid "Peri Bacaları Manzarası"
+msgstr "Vue sur les cheminées de fées"
+
+#: 360 sanal tur
+msgid "Türk Hamamı"
+msgstr "Hammam turc"

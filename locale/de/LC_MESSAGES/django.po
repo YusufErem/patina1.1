@@ -1172,3 +1172,99 @@ msgstr "Jetzt buchen"
 #~| msgid "Panoramik Manzara"
 #~ msgid "Patina Cappadocia Manzara"
 #~ msgstr "Panoramablick"
+
+#: 360 sanal tur
+msgid "360° Tur"
+msgstr "360°-Tour"
+
+#: 360 sanal tur
+msgid "360° Sanal Tur"
+msgstr "360°-Rundgang"
+
+#: 360 sanal tur
+msgid "Patina'yı Gelmeden Keşfedin"
+msgstr "Entdecken Sie Patina vor Ihrer Ankunft"
+
+#: 360 sanal tur
+msgid "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın."
+msgstr "Erkunden Sie jeden Winkel in 360° – von der Luftansicht bis in unsere Zimmer. Wählen Sie eine Szene und ziehen Sie, um sich umzusehen."
+
+#: 360 sanal tur
+msgid "Panorama Noktası"
+msgstr "Panoramapunkte"
+
+#: 360 sanal tur
+msgid "Gezilebilir Oda"
+msgstr "Zimmer zum Erkunden"
+
+#: 360 sanal tur
+msgid "Kuşbakışı"
+msgstr "Luftansicht"
+
+#: 360 sanal tur
+msgid "Turu Başlat"
+msgstr "Tour starten"
+
+#: 360 sanal tur
+msgid "Sürükleyerek etrafınıza bakın"
+msgstr "Ziehen, um sich umzusehen"
+
+#: 360 sanal tur
+msgid "Tam Ekran"
+msgstr "Vollbild"
+
+#: 360 sanal tur
+msgid "Giriş"
+msgstr "Eingang"
+
+#: 360 sanal tur
+msgid "Resepsiyon"
+msgstr "Rezeption"
+
+#: 360 sanal tur
+msgid "Teras"
+msgstr "Terrasse"
+
+#: 360 sanal tur
+msgid "Otopark"
+msgstr "Parkplatz"
+
+#: 360 sanal tur
+msgid "Tur yükleniyor…"
+msgstr "Tour wird geladen…"
+
+#: 360 sanal tur
+msgid "Genel Alanlar"
+msgstr "Allgemeine Bereiche"
+
+#: 360 sanal tur
+msgid "360° Gez"
+msgstr "In 360° ansehen"
+
+#: 360 sanal tur
+msgid "Odalarımızı 360° Gezin"
+msgstr "Entdecken Sie unsere Zimmer in 360°"
+
+#: 360 sanal tur
+msgid "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün."
+msgstr "Betreten Sie Ihr Zimmer schon vor der Buchung und sehen Sie jeden Winkel in 360°."
+
+#: 360 sanal tur
+msgid "Keşfet"
+msgstr "Entdecken"
+
+#: 360 sanal tur
+msgid "Uçhisar · Kapadokya"
+msgstr "Uçhisar · Kappadokien"
+
+#: 360 sanal tur
+msgid "Mağara Otel"
+msgstr "Höhlenhotel"
+
+#: 360 sanal tur
+msgid "Peri Bacaları Manzarası"
+msgstr "Blick auf die Feenkamine"
+
+#: 360 sanal tur
+msgid "Türk Hamamı"
+msgstr "Türkisches Bad"

@@ -1,191 +1,40 @@
 {% load static %}
 {% load i18n %}
 
-<div class="slider_area">
-    <style>
-        .slider_area {
-            position: relative;
-            height: 100vh;
-        }
-
-        .slider_active {
-            height: 100vh;
-            position: relative;
-        }
-
-        .single_slider {
-            height: 100vh;
-            width: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background-size: cover !important;
-            background-position: center !important;
-            background-repeat: no-repeat !important;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        /* Owl Carousel item'ları için */
-        .owl-item .single_slider {
-            background-size: cover !important;
-            background-position: center !important;
-            background-repeat: no-repeat !important;
-            display: flex !important;
-        }
-        
-        /* Slider görsellerinin görünür olması için */
-        .slider_area .single_slider {
-            min-height: 100vh;
-        }
-        
-        /* Görsel tag'ini gizle, sadece background kullan */
-        .single_slider .slider_bg_img {
-            display: none;
-        }
-
-        .slider_text h3 {
-            font-size: 4.5rem;
-            font-weight: 600;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-            margin-bottom: 20px;
-        }
-        .slider_text p {
-            font-size: 1.8rem;
-            font-weight: 400;
-            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
-            margin-bottom: 30px;
-        }
-        .slider_features {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            flex-wrap: wrap;
-            margin-top: 40px;
-        }
-
-        .feature_badge {
-            background: rgba(255,255,255,0.25);
-            backdrop-filter: blur(5px);
-            padding: 15px 30px;
-            border-radius: 50px;
-            border: 1px solid rgba(255,255,255,0.4);
-            color: #fff;
-            font-size: 1rem;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
-        }
-
-        .feature_badge:hover {
-            background: rgba(255,255,255,0.25);
-            transform: translateY(-3px);
-        }
-
-        .feature_badge i {
-            margin-right: 10px;
-        }
-
-        @media (max-width: 768px) {
-            .slider_active {
-                height: 60vh;
-            }
-
-            .single_slider {
-                height: 60vh;
-            }
-
-            .slider_text h3 {
-                font-size: 2.5rem !important;
-            }
-            .slider_text p {
-                font-size: 1.2rem !important;
-            }
-
-            .slider_features {
-                gap: 15px;
-                margin-top: 20px;
-            }
-
-            .feature_badge {
-                padding: 10px 20px;
-                font-size: 0.85rem;
-            }
-        }
-    </style>
-    <div class="slider_active owl-carousel">
+<section class="hero">
+    <div class="slider_area hero__slides">
+        <div class="slider_active owl-carousel">
             {% for image in slider_images %}
-            <div class="single_slider d-flex align-items-center justify-content-center" style="background-image: url('{{ image.image.url }}'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-            <div class="container" style="position: relative; z-index: 10;">
-                    <div class="row">
-                        <div class="col-xl-12">
-                        <div class="slider_text text-center" style="position: relative; z-index: 11;">
-                            <h3 style="color: #fff; text-shadow: 3px 3px 10px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.5); font-size: 4.5rem; font-weight: 700; margin-bottom: 20px; letter-spacing: 2px;">
-                                {% trans "Patina Cappadocia" %}
-                            </h3>
-                            <p style="color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.9), 0 0 15px rgba(0,0,0,0.4); font-size: 1.8rem; margin-bottom: 30px; font-weight: 400;">
-                                {% trans "Masalsı Kapadokya'nın Kalbinde Eşsiz Bir Konaklama Deneyimi" %}
-                            </p>
-                            <div class="slider_features" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 40px;">
-                                <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                    <i class="fas fa-spa" style="margin-right: 10px;"></i>
-                                    <span>{% trans "Jakuzili Süitler" %}</span>
-                                </div>
-                                <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                    <i class="fas fa-mountain" style="margin-right: 10px;"></i>
-                                    <span>{% trans "Mağara Otel" %}</span>
-                                </div>
-                                <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                    <i class="fas fa-eye" style="margin-right: 10px;"></i>
-                                    <span>{% trans "Peri Bacaları Manzarası" %}</span>
-                                </div>
-                                <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                    <i class="fas fa-fire" style="margin-right: 10px;"></i>
-                                    <span>{% trans "Türk Hamamı" %}</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <div class="single_slider" style="background-image: url('{{ image.image.url }}');" role="img" aria-label="{{ image.title }}"></div>
+            {% empty %}
+            <div class="single_slider slider_bg_1"></div>
+            {% endfor %}
         </div>
-        {% empty %}
-            <!-- Fallback to default slider -->
-            <div class="single_slider d-flex align-items-center justify-content-center slider_bg_1">
-                <div class="container" style="position: relative; z-index: 10;">
-                    <div class="row">
-                        <div class="col-xl-12">
-                            <div class="slider_text text-center" style="position: relative; z-index: 11;">
-                                <h3 style="color: #fff; text-shadow: 3px 3px 10px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.5); font-size: 4.5rem; font-weight: 700; margin-bottom: 20px; letter-spacing: 2px;">
-                                    {% trans "Patina Cappadocia" %}
-                                </h3>
-                                <p style="color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.9), 0 0 15px rgba(0,0,0,0.4); font-size: 1.8rem; margin-bottom: 30px; font-weight: 400;">
-                                    {% trans "Masalsı Kapadokya'nın Kalbinde Eşsiz Bir Konaklama Deneyimi" %}
-                                </p>
-                                <div class="slider_features" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 40px;">
-                                    <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                        <i class="fas fa-spa" style="margin-right: 10px;"></i>
-                                        <span>{% trans "Jakuzili Süitler" %}</span>
-                                    </div>
-                                    <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                        <i class="fas fa-mountain" style="margin-right: 10px;"></i>
-                                        <span>{% trans "Mağara Otel" %}</span>
-                                    </div>
-                                    <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                        <i class="fas fa-eye" style="margin-right: 10px;"></i>
-                                        <span>{% trans "Peri Bacaları Manzarası" %}</span>
-                                    </div>
-                                    <div class="feature_badge" style="background: rgba(255,255,255,0.25); backdrop-filter: blur(5px); padding: 15px 30px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.4); font-weight: 600; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">
-                                        <i class="fas fa-fire" style="margin-right: 10px;"></i>
-                                        <span>{% trans "Türk Hamamı" %}</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        {% endfor %}
     </div>
-</div>
+    <div class="hero__shade" aria-hidden="true"></div>
 
+    <div class="hero__content">
+        <span class="hero__eyebrow">{% trans "Uçhisar · Kapadokya" %}</span>
+        <h1 class="hero__title">{% trans "Patina Cappadocia" %}</h1>
+        <p class="hero__lead">{% trans "Masalsı Kapadokya'nın Kalbinde Eşsiz Bir Konaklama Deneyimi" %}</p>
+        <div class="hero__actions">
+            <a class="vt-btn vt-btn--gold" href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" rel="noopener">
+                <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>{% trans "Rezervasyon Yap" %}
+            </a>
+            <a class="vt-btn vt-btn--glass" href="#virtual-tour">
+                <i class="fa-solid fa-street-view" aria-hidden="true"></i>{% trans "360° Sanal Tur" %}
+            </a>
+        </div>
+        <ul class="hero__badges">
+            <li><i class="fas fa-spa" aria-hidden="true"></i>{% trans "Jakuzili Süitler" %}</li>
+            <li><i class="fas fa-mountain" aria-hidden="true"></i>{% trans "Mağara Otel" %}</li>
+            <li><i class="fas fa-eye" aria-hidden="true"></i>{% trans "Peri Bacaları Manzarası" %}</li>
+            <li><i class="fas fa-fire" aria-hidden="true"></i>{% trans "Türk Hamamı" %}</li>
+        </ul>
+    </div>
+
+    <a href="#virtual-tour" class="hero__scroll" aria-label="{% trans 'Keşfet' %}">
+        <span>{% trans "Keşfet" %}</span>
+        <i aria-hidden="true"></i>
+    </a>
+</section>

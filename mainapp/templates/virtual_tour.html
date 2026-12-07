@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}{% trans "360° Sanal Tur" %} - Patina Cappadocia{% endblock %}
+
+{% block body_class %}page-virtual-tour{% endblock %}
+
+{% block content %}
+<section class="vt-page" data-virtual-tour data-tour-url="{{ VIRTUAL_TOUR_URL }}" data-start-node="node1" data-autoload="1" data-sync-hash="1" data-iframe-title="Patina Cappadocia - {% trans '360° Sanal Tur' %}">
+    <h1 class="visually-hidden">Patina Cappadocia - {% trans "360° Sanal Tur" %}</h1>
+
+    <div class="vt-page__stage" data-tour-stage>
+        <div class="vt-loader" aria-hidden="true"><span class="vt-spinner"></span><span>{% trans "Tur yükleniyor…" %}</span></div>
+    </div>
+
+    <nav class="vt-rail" aria-label="{% trans '360° Sanal Tur' %}">
+        <div class="vt-rail__scroll" data-tour-rail>
+            <span class="vt-rail__label">{% trans "Genel Alanlar" %}</span>
+            {% for scene in tour_scenes %}{% if scene.key != 'rooms' %}
+            <button type="button" class="vt-chip" data-tour-node="{{ scene.node }}" aria-pressed="false">
+                <img src="{% static scene.thumb %}" alt="" loading="lazy" width="64" height="44">
+                <span>{{ scene.label }}</span>
+            </button>
+            {% endif %}{% endfor %}
+
+            {% if tour_rooms %}
+            <span class="vt-rail__divider" aria-hidden="true"></span>
+            <span class="vt-rail__label">{% trans "Odalar" %}</span>
+            {% for room in tour_rooms %}
+            <button type="button" class="vt-chip" data-tour-node="{{ room.tour_node }}" aria-pressed="false">
+                {% with img=room.featured_image %}{% if img %}<img src="{{ img.image.url }}" alt="" loading="lazy" width="64" height="44">{% endif %}{% endwith %}
+                <span>{{ room.display_name }}</span>
+            </button>
+            {% endfor %}
+            {% endif %}
+        </div>
+        <a class="vt-rail__wa" href="https://wa.me/905424685050" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        </a>
+        <a class="vt-btn vt-btn--gold vt-rail__book" href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" rel="noopener">
+            <i class="fa-regular fa-calendar-check" aria-hidden="true"></i><span>{% trans "Rezervasyon Yap" %}</span>
+        </a>
+    </nav>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'js/virtual-tour.js' %}?v=1"></script>
+{% endblock %}

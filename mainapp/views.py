@@ -1,7 +1,9 @@
 from django.shortcuts import render
 from django.http import HttpResponse
 from django.shortcuts import render, redirect, get_object_or_404
+from django.utils.translation import get_language
 from .models import RoomCategory, RoomImage, RoomFeature, GoogleReview, HomePageImage, AboutSection
+from . import tour
 
 # views.py
 def index(request):
@@ -21,7 +23,8 @@ def index(request):
     about_sections = list(AboutSection.objects.filter(is_active=True).order_by('display_order'))
 
     context = {
-        'rooms': rooms,
+        'rooms': tour.attach_tour_info(rooms, get_language()),
+        'tour_scenes': tour.scenes(),
         'reviews': reviews,
         'slider_images': slider_images,
         'about_images': about_images,
@@ -42,9 +45,19 @@ def rooms(request):
         'features'
     ).order_by('display_order')
     context = {
-        'rooms': room_categories
+        'rooms': tour.attach_tour_info(room_categories, get_language())
     }
     return render(request, 'rooms.html', context)
+
+def virtual_tour(request):
+    """360° sanal tur sayfası - tam ekran tur ve sahne seçici"""
+    rooms = RoomCategory.objects.filter(is_active=True).prefetch_related('images').order_by('display_order')
+    tour_rooms = [room for room in tour.attach_tour_info(rooms, get_language()) if room.tour_node]
+    context = {
+        'tour_scenes': tour.scenes(),
+        'tour_rooms': tour_rooms,
+    }
+    return render(request, 'virtual_tour.html', context)
 
 def blog(request):
     return render(request, 'blog.html')

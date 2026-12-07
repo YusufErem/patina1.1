@@ -1,0 +1,723 @@
+/* ==========================================================================
+   Patina Cappadocia - modern katman
+   Eski tema stillerinin üzerine yüklenir (base.html'de en son).
+   İçerik: ortak butonlar, hero, 360° sanal tur (ana sayfa + tur sayfası),
+   oda kartı ve başlık iyileştirmeleri.
+   ========================================================================== */
+
+:root {
+    --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --gold: #9E8B4C;
+    --gold-hover: #7D6E3C;
+    --gold-light: #cdb67c;
+    --night: #16130f;
+    --night-2: #1d1913;
+    --cream: #f3ede2;
+}
+
+html { scroll-behavior: smooth; }
+
+/* Raleway ve Cormorant varsayılan olarak eski stil rakam kullanıyor ("360" -> "36o" gibi görünüyor) */
+.hero, .vt-home, .vt-page, .vt-banner, .main-nav, .mobile-menu, .room-360, .vt-btn, .vt-eyebrow {
+    font-variant-numeric: lining-nums;
+    font-feature-settings: "lnum" 1;
+}
+
+/* ---------- Ortak butonlar ---------- */
+.vt-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: .02em;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform .25s ease, background-color .25s ease, color .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.vt-btn:hover { transform: translateY(-2px); text-decoration: none; }
+.vt-btn--gold { background: var(--gold); color: #fff; box-shadow: 0 12px 30px -12px rgba(158, 139, 76, .9); }
+.vt-btn--gold:hover, .vt-btn--gold:focus { background: var(--gold-hover); color: #fff; }
+.vt-btn--glass { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .5); color: #fff; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.vt-btn--glass:hover, .vt-btn--glass:focus { background: #fff; color: #1d1a16; }
+.vt-btn--outline { background: transparent; border-color: var(--gold); color: var(--gold); }
+.vt-btn--outline:hover, .vt-btn--outline:focus { background: var(--gold); color: #fff; }
+
+.vt-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+}
+
+/* ---------- Bölüm başlıkları ---------- */
+.section_title span { letter-spacing: .24em; text-transform: uppercase; font-size: .78rem; font-weight: 600; }
+.section_title h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 3.6vw, 3rem);
+    letter-spacing: .005em;
+    line-height: 1.1;
+}
+
+/* ---------- Header ---------- */
+/* Not: header'ın kendi <style> bloğu bu dosyadan sonra geldiği için seçiciler .header ile güçlendirildi */
+@media (min-width: 992px) {
+    .header .main-nav ul { gap: clamp(18px, 2.1vw, 36px); }
+    .header .main-nav a { white-space: nowrap; }
+}
+/* 992-1199px arası 7 menü öğesi sığmıyor (Almancada Rezervasyon butonu ekran dışına taşıyordu).
+   Bu aralıkta hamburger menüye geçiyoruz; dil seçici ve Rezervasyon butonu görünür kalıyor. */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .header .main-nav { display: none; }
+    .header .header-right { margin-left: auto; }
+    .header .mobile-menu-btn { display: block; margin-left: 22px; }
+}
+.main-nav a.nav-360::before,
+.mobile-menu a.nav-360::before {
+    content: '';
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: var(--gold-light);
+    box-shadow: 0 0 0 3px rgba(205, 182, 124, .25);
+    vertical-align: middle;
+    position: relative;
+    top: -1px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    position: relative;
+    height: 100vh;
+    height: 100svh;
+    min-height: 620px;
+    overflow: hidden;
+    background: #1b1712;
+    color: #fff;
+}
+.hero .slider_area { position: absolute; inset: 0; height: 100%; }
+.hero .slider_active,
+.hero .owl-stage-outer,
+.hero .owl-stage,
+.hero .owl-item { height: 100%; }
+.hero .owl-item { overflow: hidden; }
+.hero .single_slider {
+    height: 100%;
+    min-height: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero .owl-item.active .single_slider { animation: heroZoom 9s ease-out both; }
+@keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+
+.hero__shade {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(12, 9, 6, .62) 0%, rgba(12, 9, 6, .18) 30%, rgba(12, 9, 6, .22) 58%, rgba(12, 9, 6, .72) 100%);
+}
+.hero__content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 110px 20px 110px;
+    text-align: center;
+    pointer-events: none;
+}
+.hero__content > * { pointer-events: auto; }
+.hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .34em;
+    text-transform: uppercase;
+    color: #eadfc4;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, .5);
+}
+.hero__eyebrow::before,
+.hero__eyebrow::after { content: ''; width: 34px; height: 1px; background: rgba(234, 223, 196, .7); }
+.hero__title {
+    margin: 18px 0 14px;
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7.4vw, 6.4rem);
+    font-weight: 600;
+    line-height: .98;
+    letter-spacing: .01em;
+    color: #fff;
+    text-shadow: 0 6px 36px rgba(0, 0, 0, .45);
+}
+.hero__lead {
+    max-width: 660px;
+    margin: 0 0 32px;
+    font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+    font-weight: 400;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, .94);
+    text-shadow: 0 2px 14px rgba(0, 0, 0, .55);
+}
+.hero__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.hero__badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 38px 0 0;
+    padding: 0;
+    list-style: none;
+}
+.hero__badges li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .28);
+    background: rgba(20, 16, 12, .28);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    font-size: .84rem;
+    font-weight: 500;
+    color: #fff;
+}
+.hero__badges i { color: #eadfc4; font-size: .8rem; }
+.hero__scroll {
+    position: absolute;
+    left: 50%;
+    bottom: 26px;
+    z-index: 3;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, .8);
+    font-size: .68rem;
+    font-weight: 600;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.hero__scroll:hover, .hero__scroll:focus { color: #fff; }
+.hero__scroll i { position: relative; width: 1px; height: 38px; background: rgba(255, 255, 255, .3); overflow: hidden; }
+.hero__scroll i::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: -40%;
+    width: 1px;
+    height: 40%;
+    background: #fff;
+    animation: heroScroll 2s ease-in-out infinite;
+}
+@keyframes heroScroll { to { top: 100%; } }
+
+/* Slider okları: hero'nun sol altında yuvarlak cam butonlar */
+.hero .owl-nav {
+    position: absolute;
+    left: 40px;
+    bottom: 34px;
+    z-index: 3;
+    display: flex;
+    gap: 10px;
+    margin: 0;
+}
+.hero .owl-nav.disabled { display: none; }
+.hero .owl-nav button.owl-prev,
+.hero .owl-nav button.owl-next {
+    width: 46px;
+    height: 46px;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, .4) !important;
+    background: rgba(255, 255, 255, .12) !important;
+    color: #fff !important;
+    font-size: 14px !important;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    transition: background .2s ease, color .2s ease;
+}
+.hero .owl-nav button:hover { background: #fff !important; color: #1d1a16 !important; }
+
+@media (max-width: 767px) {
+    .hero { height: 88svh; min-height: 560px; }
+    .hero__content { padding: 90px 18px 80px; }
+    .hero__eyebrow { font-size: .7rem; letter-spacing: .26em; }
+    .hero__eyebrow::before, .hero__eyebrow::after { width: 20px; }
+    .hero__actions { flex-direction: column; align-items: stretch; width: 100%; max-width: 320px; gap: 10px; }
+    .hero__badges { gap: 8px; margin-top: 26px; }
+    .hero__badges li { padding: 6px 12px; font-size: .74rem; }
+    .hero__badges li:nth-child(n+3) { display: none; }
+    .hero__scroll { display: none; }
+}
+
+/* ---------- 360° Sanal Tur - ana sayfa bölümü ---------- */
+.vt-home {
+    position: relative;
+    padding: 110px 0 100px;
+    overflow: hidden;
+    color: var(--cream);
+    background:
+        radial-gradient(900px 420px at 12% 0%, rgba(158, 139, 76, .2), transparent 65%),
+        radial-gradient(700px 380px at 100% 100%, rgba(158, 139, 76, .12), transparent 60%),
+        linear-gradient(180deg, var(--night) 0%, var(--night-2) 100%);
+    scroll-margin-top: 60px;
+}
+.vt-home__head {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 48px;
+    align-items: end;
+    margin-bottom: 40px;
+}
+.vt-title {
+    margin: 14px 0 0;
+    font-family: var(--font-display);
+    font-size: clamp(2.3rem, 4.6vw, 3.8rem);
+    font-weight: 600;
+    line-height: 1.04;
+    color: #fff;
+}
+.vt-lead { margin: 0 0 24px; font-size: 1.05rem; line-height: 1.75; font-weight: 400; color: rgba(243, 237, 226, .76); }
+.vt-stats { display: flex; flex-wrap: wrap; gap: 36px; }
+.vt-stat strong { display: block; font-family: var(--font-display); font-size: 2.3rem; font-weight: 600; line-height: 1; color: #fff; }
+.vt-stat span { display: block; margin-top: 6px; font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: rgba(243, 237, 226, .58); }
+
+.vt-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 78vh;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #0d0b09;
+    box-shadow: 0 40px 90px -36px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 255, 255, .07);
+    isolation: isolate;
+}
+.vt-frame {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #0d0b09;
+}
+.vt-poster {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #fff;
+    cursor: pointer;
+    overflow: hidden;
+    transition: opacity .6s ease, visibility .6s ease;
+}
+.vt-poster__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform-origin: 62% 42%;
+    animation: vtDrift 26s ease-in-out infinite alternate;
+}
+@keyframes vtDrift {
+    from { transform: scale(1.02) translate3d(0, 0, 0); }
+    to { transform: scale(1.12) translate3d(-2%, -1.5%, 0); }
+}
+.vt-poster__shade {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 50% 46%, rgba(0, 0, 0, .05) 0%, rgba(0, 0, 0, .42) 78%),
+        linear-gradient(180deg, transparent 60%, rgba(0, 0, 0, .45) 100%);
+    transition: background .4s ease;
+}
+.vt-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 116px;
+    height: 116px;
+    transform: translate(-50%, -64%);
+    display: grid;
+    place-items: center;
+}
+.vt-play__ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, .75);
+    animation: vtPulse 2.4s ease-out infinite;
+}
+@keyframes vtPulse { from { transform: scale(.82); opacity: .9; } to { transform: scale(1.5); opacity: 0; } }
+.vt-play__core {
+    width: 88px;
+    height: 88px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, .6);
+    background: rgba(255, 255, 255, .16);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    font-family: var(--font-display);
+    font-size: 1.7rem;
+    font-weight: 700;
+    transition: transform .3s ease, background-color .3s ease, border-color .3s ease;
+}
+.vt-poster:hover .vt-play__core,
+.vt-poster:focus-visible .vt-play__core { transform: scale(1.08); background: var(--gold); border-color: var(--gold); }
+.vt-poster__cta {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, 44px);
+    font-size: .92rem;
+    font-weight: 700;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, .7);
+}
+[data-virtual-tour].is-active .vt-poster { opacity: 0; visibility: hidden; pointer-events: none; }
+[data-virtual-tour].is-active .vt-poster__img { animation: none; }
+
+.vt-loader {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: #0d0b09;
+    color: rgba(255, 255, 255, .72);
+    font-size: .9rem;
+    letter-spacing: .06em;
+}
+[data-virtual-tour].is-active:not(.is-ready) .vt-loader { display: flex; }
+.vt-spinner {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, .18);
+    border-top-color: var(--gold-light);
+    animation: vtSpin 1s linear infinite;
+}
+@keyframes vtSpin { to { transform: rotate(360deg); } }
+
+.vt-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 18px 2px 22px;
+    font-size: .9rem;
+    color: rgba(243, 237, 226, .62);
+}
+.vt-toolbar__hint i { margin-right: 6px; color: var(--gold-light); }
+.vt-full {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .22);
+    color: var(--cream);
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color .2s ease, color .2s ease;
+}
+.vt-full:hover, .vt-full:focus { background: #fff; color: #1d1a16; }
+
+.vt-scenes {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+}
+.vt-scene {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 3;
+    padding: 0;
+    border: 0;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #2a241c;
+    cursor: pointer;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .08);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.vt-scene img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.vt-scene::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 38%, rgba(0, 0, 0, .78) 100%);
+}
+.vt-scene__label {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 10px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+    font-size: .92rem;
+    font-weight: 600;
+    text-align: left;
+}
+.vt-scene__label i { color: var(--gold-light); font-size: .82rem; }
+.vt-scene:hover { transform: translateY(-4px); }
+.vt-scene:hover img { transform: scale(1.07); }
+.vt-scene:focus { outline: none; }
+.vt-scene:focus-visible { box-shadow: 0 0 0 2px #fff; }
+.vt-scene.is-active { box-shadow: 0 0 0 2px var(--gold-light), 0 18px 40px -18px rgba(205, 182, 124, .7); }
+
+@media (max-width: 991px) {
+    .vt-home { padding: 80px 0 70px; }
+    .vt-home__head { grid-template-columns: 1fr; gap: 18px; margin-bottom: 28px; }
+    .vt-stage { aspect-ratio: 4 / 3; border-radius: 18px; }
+    .vt-scenes {
+        display: flex;
+        gap: 12px;
+        margin: 0 -15px;
+        padding: 4px 15px 10px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+    .vt-scenes::-webkit-scrollbar { display: none; }
+    .vt-scene { flex: 0 0 38%; scroll-snap-align: start; }
+}
+@media (max-width: 576px) {
+    .vt-home { padding: 64px 0 56px; }
+    .vt-stats { gap: 26px; }
+    .vt-stat strong { font-size: 1.9rem; }
+    .vt-play { width: 96px; height: 96px; }
+    .vt-play__core { width: 72px; height: 72px; font-size: 1.4rem; }
+    .vt-poster__cta { transform: translate(-50%, 36px); font-size: .8rem; }
+    .vt-toolbar__hint { font-size: .82rem; }
+    .vt-full { padding: 9px 14px; font-size: .85rem; }
+    .vt-scene { flex-basis: 56%; }
+}
+
+/* ---------- 360° Sanal Tur - tam ekran sayfa ---------- */
+.vt-page {
+    --hdr: 100px;
+    --rail: 84px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-top: var(--hdr);
+    background: #0f0d0a;
+}
+.vt-page__stage {
+    position: relative;
+    height: calc(100vh - var(--hdr) - var(--rail));
+    height: calc(100svh - var(--hdr) - var(--rail));
+    min-height: 380px;
+    background: #0d0b09;
+}
+.vt-rail {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: var(--rail);
+    padding: 0 20px;
+    background: var(--night);
+    border-top: 1px solid rgba(255, 255, 255, .07);
+}
+.vt-rail__scroll {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.vt-rail__scroll::-webkit-scrollbar { display: none; }
+.vt-rail__label {
+    flex: 0 0 auto;
+    margin-right: 4px;
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+}
+.vt-rail__divider { flex: 0 0 1px; height: 36px; margin: 0 8px; background: rgba(255, 255, 255, .12); }
+.vt-chip {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 16px 5px 5px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .12);
+    background: rgba(255, 255, 255, .04);
+    color: #efe8db;
+    font-size: .86rem;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+.vt-chip img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.vt-chip:hover { background: rgba(255, 255, 255, .1); }
+.vt-chip:focus { outline: none; }
+.vt-chip:focus-visible { border-color: #fff; }
+.vt-chip.is-active { border-color: var(--gold-light); background: rgba(205, 182, 124, .16); color: #fff; }
+.vt-rail__book { flex: 0 0 auto; padding: 12px 20px; }
+.vt-rail__wa {
+    flex: 0 0 auto;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #25D366;
+    color: #fff;
+    font-size: 22px;
+    text-decoration: none;
+    transition: transform .2s ease;
+}
+.vt-rail__wa:hover, .vt-rail__wa:focus { color: #fff; transform: translateY(-2px); }
+/* Tur sayfasında sağ alttaki sabit WhatsApp/Google kutusu turun kendi butonlarını kapatıyor */
+.page-virtual-tour .badges-container { display: none !important; }
+
+@media (max-width: 991px) { .vt-page { --hdr: 80px; } }
+@media (max-width: 576px) {
+    .vt-page { --hdr: 70px; --rail: 76px; }
+    .vt-rail { padding: 0 10px 0 12px; gap: 10px; }
+    .vt-rail__label { display: none; }
+    .vt-rail__divider { margin: 0 2px; }
+    .vt-chip { padding-right: 12px; font-size: .8rem; }
+    .vt-chip img { width: 38px; height: 38px; }
+    .vt-rail__book { width: 48px; height: 48px; padding: 0; }
+    .vt-rail__book span { display: none; }
+}
+
+/* ---------- Oda kartları (ana sayfa) ---------- */
+.rooms_area .row { --bs-gutter-y: 26px; }
+.rooms_area .room_item {
+    min-height: 0;
+    margin-bottom: 0;
+    border-radius: 18px;
+    box-shadow: 0 18px 40px -24px rgba(31, 26, 18, .45);
+}
+.rooms_area .room_item h4 { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; line-height: 1.15; }
+.room-360 {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    background: rgba(20, 17, 13, .6);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    color: #fff;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-decoration: none;
+    transition: background-color .2s ease;
+}
+.room-360:hover, .room-360:focus { background: var(--gold); color: #fff; }
+
+/* ---------- Odalar sayfası ---------- */
+.vt-banner {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 0 0 56px;
+    padding: 16px 26px 16px 16px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #1b1712 0%, #2b231a 100%);
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 26px 50px -30px rgba(0, 0, 0, .7);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.vt-banner:hover, .vt-banner:focus { transform: translateY(-3px); color: #fff; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .8); }
+.vt-banner img { flex: 0 0 auto; width: 170px; height: 114px; object-fit: cover; border-radius: 14px; }
+.vt-banner__text { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.vt-banner__text strong { font-family: var(--font-display); font-size: 1.8rem; font-weight: 600; line-height: 1.1; }
+.vt-banner__text > span:last-child { color: rgba(255, 255, 255, .72); font-size: .95rem; }
+.rooms_page .room_details h2 { font-family: var(--font-display); font-weight: 600; }
+.room_booking { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.room_booking .vt-btn { padding: 16px 32px; font-size: 1rem; line-height: 1.5; border-width: 2px; }
+@media (max-width: 767px) {
+    .vt-banner { flex-direction: column; align-items: flex-start; gap: 14px; padding: 14px 14px 18px; }
+    .vt-banner img { width: 100%; height: 170px; }
+}
+
+/* ---------- Sabit WhatsApp / Google kutusu (mobil) ----------
+   Mobilde tam genişlikte duruyor ve ekranın dörtte birini kaplıyordu;
+   yuvarlak WhatsApp butonu + küçük puan hapı olarak sadeleştirildi. */
+@media (max-width: 768px) {
+    .badges-container { left: auto !important; right: 14px !important; bottom: 14px !important; align-items: flex-end; gap: 10px !important; }
+    .badges-container .whatsapp-badge { width: 54px !important; height: 54px; padding: 0 !important; justify-content: center; border-radius: 50%; }
+    .badges-container .whatsapp-badge span { display: none; }
+    .badges-container .whatsapp-badge i { font-size: 27px !important; }
+    .badges-container .google-reviews-badge { max-width: none !important; padding: 6px 14px 6px 6px !important; border-radius: 999px !important; }
+    .badges-container .google-reviews-badge .badge-cta,
+    .badges-container .google-reviews-badge .review-count { display: none !important; }
+    .badges-container .badge-content { align-items: center; gap: 8px; margin: 0 !important; }
+    .badges-container .google-logo { width: 30px !important; height: 30px !important; font-size: 15px !important; margin: 0 !important; }
+    .badges-container .rating { gap: 6px; margin: 0 !important; }
+    .badges-container .rating-score { font-size: 15px !important; }
+    .badges-container .stars { font-size: 10px !important; }
+}
+@media (max-width: 576px) {
+    .vt-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .vt-stat span { font-size: .6rem; letter-spacing: .08em; }
+}
+
+/* ---------- Hareket azaltma ---------- */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .hero .owl-item.active .single_slider,
+    .vt-poster__img,
+    .vt-play__ring,
+    .hero__scroll i::after { animation: none; }
+}

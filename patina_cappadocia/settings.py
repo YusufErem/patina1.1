@@ -77,6 +77,7 @@ TEMPLATES = [
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
                 'mainapp.context_processors.google_reviews_context',
+                'mainapp.context_processors.virtual_tour_context',
             ],
         },
     },
@@ -251,3 +252,7 @@ ADMIN_ENABLED = False
 # RapidAPI key'i environment variable'dan al (güvenlik için)
 # Kullanım: export RAPIDAPI_KEY="your-rapidapi-key"
 RAPIDAPI_KEY = os.environ.get('RAPIDAPI_KEY', None)
+
+# 360° Sanal Tur (Pano2VR) adresi. Tur dosyaları kendi sunucumuza taşınırsa
+# VIRTUAL_TOUR_URL ortam değişkeniyle yeni adres verilebilir (sonunda / olmalı).
+VIRTUAL_TOUR_URL = os.environ.get('VIRTUAL_TOUR_URL', 'https://boostcreativedigital.com/360/patina/')

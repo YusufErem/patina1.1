@@ -1137,3 +1137,99 @@ msgstr "Забронировать"
 #~| msgid "Panoramik Manzara"
 #~ msgid "Patina Cappadocia Manzara"
 #~ msgstr "Панорамный вид"
+
+#: 360 sanal tur
+msgid "360° Tur"
+msgstr "Тур 360°"
+
+#: 360 sanal tur
+msgid "360° Sanal Tur"
+msgstr "Виртуальный тур 360°"
+
+#: 360 sanal tur
+msgid "Patina'yı Gelmeden Keşfedin"
+msgstr "Познакомьтесь с Patina до приезда"
+
+#: 360 sanal tur
+msgid "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın."
+msgstr "Осмотрите каждый уголок в формате 360° — от вида с высоты до наших номеров. Выберите сцену и перетаскивайте изображение, чтобы осмотреться."
+
+#: 360 sanal tur
+msgid "Panorama Noktası"
+msgstr "Панорамных точек"
+
+#: 360 sanal tur
+msgid "Gezilebilir Oda"
+msgstr "Номеров для осмотра"
+
+#: 360 sanal tur
+msgid "Kuşbakışı"
+msgstr "Вид с высоты"
+
+#: 360 sanal tur
+msgid "Turu Başlat"
+msgstr "Начать тур"
+
+#: 360 sanal tur
+msgid "Sürükleyerek etrafınıza bakın"
+msgstr "Перетаскивайте, чтобы осмотреться"
+
+#: 360 sanal tur
+msgid "Tam Ekran"
+msgstr "Полный экран"
+
+#: 360 sanal tur
+msgid "Giriş"
+msgstr "Вход"
+
+#: 360 sanal tur
+msgid "Resepsiyon"
+msgstr "Ресепшен"
+
+#: 360 sanal tur
+msgid "Teras"
+msgstr "Терраса"
+
+#: 360 sanal tur
+msgid "Otopark"
+msgstr "Парковка"
+
+#: 360 sanal tur
+msgid "Tur yükleniyor…"
+msgstr "Загрузка тура…"
+
+#: 360 sanal tur
+msgid "Genel Alanlar"
+msgstr "Общие зоны"
+
+#: 360 sanal tur
+msgid "360° Gez"
+msgstr "Смотреть в 360°"
+
+#: 360 sanal tur
+msgid "Odalarımızı 360° Gezin"
+msgstr "Осмотрите наши номера в 360°"
+
+#: 360 sanal tur
+msgid "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün."
+msgstr "Загляните в номер ещё до бронирования и осмотрите каждый уголок в 360°."
+
+#: 360 sanal tur
+msgid "Keşfet"
+msgstr "Смотреть"
+
+#: 360 sanal tur
+msgid "Uçhisar · Kapadokya"
+msgstr "Учхисар · Каппадокия"
+
+#: 360 sanal tur
+msgid "Mağara Otel"
+msgstr "Пещерный отель"
+
+#: 360 sanal tur
+msgid "Peri Bacaları Manzarası"
+msgstr "Вид на «дымоходы фей»"
+
+#: 360 sanal tur
+msgid "Türk Hamamı"
+msgstr "Турецкий хамам"

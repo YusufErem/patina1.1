@@ -265,6 +265,9 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap">
 
     <script>
         function changeLang(lang_code) {
@@ -707,9 +710,10 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="{% static 'css/modern.css' %}?v=1">
 </head>
 
-<body>
+<body class="{% block body_class %}{% endblock %}">
     <!-- header-start -->
     {% include 'partials/_header.html' %}
     <!-- header-end -->
@@ -797,6 +801,7 @@
     <script src="{% static 'js/jquery.validate.min.js' %}"></script>
     <script src="{% static 'js/mail-script.js' %}"></script>
     <script src="{% static 'js/main.js' %}"></script>
+    {% block extra_js %}{% endblock %}
 </body>
 
 </html>

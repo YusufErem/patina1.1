@@ -1,0 +1,54 @@
+{% load static %}
+{% load i18n %}
+
+<section id="virtual-tour" class="vt-home" data-virtual-tour data-tour-url="{{ VIRTUAL_TOUR_URL }}" data-start-node="node1" data-iframe-title="Patina Cappadocia - {% trans '360° Sanal Tur' %}">
+    <div class="container">
+        <div class="vt-home__head">
+            <div class="vt-home__intro">
+                <span class="vt-eyebrow"><i class="fa-solid fa-street-view" aria-hidden="true"></i> {% trans "360° Sanal Tur" %}</span>
+                <h2 class="vt-title">{% trans "Patina'yı Gelmeden Keşfedin" %}</h2>
+            </div>
+            <div class="vt-home__aside">
+                <p class="vt-lead">{% trans "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın." %}</p>
+                <div class="vt-stats">
+                    <div class="vt-stat"><strong>30</strong><span>{% trans "Panorama Noktası" %}</span></div>
+                    <div class="vt-stat"><strong>7</strong><span>{% trans "Gezilebilir Oda" %}</span></div>
+                    <div class="vt-stat"><strong>360°</strong><span>{% trans "Kuşbakışı" %}</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="vt-stage" data-tour-stage>
+            <button type="button" class="vt-poster" data-tour-start aria-label="{% trans 'Turu Başlat' %}">
+                <img class="vt-poster__img"
+                     src="{% static 'img/tour/drone-poster-1280.webp' %}"
+                     srcset="{% static 'img/tour/drone-poster-768.webp' %} 768w, {% static 'img/tour/drone-poster-1280.webp' %} 1280w, {% static 'img/tour/drone-poster-1920.webp' %} 1920w"
+                     sizes="(max-width: 1320px) 100vw, 1290px"
+                     alt="Patina Cappadocia - {% trans 'Kuşbakışı' %}" loading="lazy" decoding="async">
+                <span class="vt-poster__shade" aria-hidden="true"></span>
+                <span class="vt-play" aria-hidden="true">
+                    <span class="vt-play__ring"></span>
+                    <span class="vt-play__core">360°</span>
+                </span>
+                <span class="vt-poster__cta">{% trans "Turu Başlat" %}</span>
+            </button>
+            <div class="vt-loader" aria-hidden="true"><span class="vt-spinner"></span></div>
+        </div>
+
+        <div class="vt-toolbar">
+            <span class="vt-toolbar__hint"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> {% trans "Sürükleyerek etrafınıza bakın" %}</span>
+            <a class="vt-full" data-tour-full data-base="{% url 'virtual_tour' %}" href="{% url 'virtual_tour' %}#node1">
+                <i class="fa-solid fa-expand" aria-hidden="true"></i> {% trans "Tam Ekran" %}
+            </a>
+        </div>
+
+        <div class="vt-scenes" data-tour-rail>
+            {% for scene in tour_scenes %}
+            <button type="button" class="vt-scene" data-tour-node="{{ scene.node }}" aria-pressed="false">
+                <img src="{% static scene.thumb %}" alt="" loading="lazy" decoding="async" width="480" height="320">
+                <span class="vt-scene__label"><i class="{{ scene.icon }}" aria-hidden="true"></i>{{ scene.label }}</span>
+            </button>
+            {% endfor %}
+        </div>
+    </div>
+</section>

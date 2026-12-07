@@ -1132,3 +1132,99 @@ msgstr "Reservar Ahora"
 #~| msgid "Panoramik Manzara"
 #~ msgid "Patina Cappadocia Manzara"
 #~ msgstr "Vista Panorámica"
+
+#: 360 sanal tur
+msgid "360° Tur"
+msgstr "Tour 360°"
+
+#: 360 sanal tur
+msgid "360° Sanal Tur"
+msgstr "Tour virtual 360°"
+
+#: 360 sanal tur
+msgid "Patina'yı Gelmeden Keşfedin"
+msgstr "Descubra Patina antes de llegar"
+
+#: 360 sanal tur
+msgid "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın."
+msgstr "Recorra cada rincón en 360°, desde la vista aérea hasta el interior de nuestras habitaciones. Elija una escena y arrastre para mirar a su alrededor."
+
+#: 360 sanal tur
+msgid "Panorama Noktası"
+msgstr "Puntos panorámicos"
+
+#: 360 sanal tur
+msgid "Gezilebilir Oda"
+msgstr "Habitaciones para recorrer"
+
+#: 360 sanal tur
+msgid "Kuşbakışı"
+msgstr "Vista aérea"
+
+#: 360 sanal tur
+msgid "Turu Başlat"
+msgstr "Iniciar el tour"
+
+#: 360 sanal tur
+msgid "Sürükleyerek etrafınıza bakın"
+msgstr "Arrastre para mirar alrededor"
+
+#: 360 sanal tur
+msgid "Tam Ekran"
+msgstr "Pantalla completa"
+
+#: 360 sanal tur
+msgid "Giriş"
+msgstr "Entrada"
+
+#: 360 sanal tur
+msgid "Resepsiyon"
+msgstr "Recepción"
+
+#: 360 sanal tur
+msgid "Teras"
+msgstr "Terraza"
+
+#: 360 sanal tur
+msgid "Otopark"
+msgstr "Aparcamiento"
+
+#: 360 sanal tur
+msgid "Tur yükleniyor…"
+msgstr "Cargando el tour…"
+
+#: 360 sanal tur
+msgid "Genel Alanlar"
+msgstr "Zonas comunes"
+
+#: 360 sanal tur
+msgid "360° Gez"
+msgstr "Ver en 360°"
+
+#: 360 sanal tur
+msgid "Odalarımızı 360° Gezin"
+msgstr "Recorra nuestras habitaciones en 360°"
+
+#: 360 sanal tur
+msgid "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün."
+msgstr "Entre en su habitación antes de reservar y vea cada rincón en 360°."
+
+#: 360 sanal tur
+msgid "Keşfet"
+msgstr "Descubrir"
+
+#: 360 sanal tur
+msgid "Uçhisar · Kapadokya"
+msgstr "Uçhisar · Capadocia"
+
+#: 360 sanal tur
+msgid "Mağara Otel"
+msgstr "Hotel cueva"
+
+#: 360 sanal tur
+msgid "Peri Bacaları Manzarası"
+msgstr "Vistas a las chimeneas de hadas"
+
+#: 360 sanal tur
+msgid "Türk Hamamı"
+msgstr "Baño turco"

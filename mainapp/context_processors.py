@@ -1,4 +1,5 @@
 from .models import GoogleReview
+from django.conf import settings
 from django.db.models import Avg
 
 def google_reviews_context(request):
@@ -12,3 +13,7 @@ def google_reviews_context(request):
         'avg_rating': avg_rating,
     }
 
+
+def virtual_tour_context(request):
+    """360° tur adresini tüm şablonlara ekler"""
+    return {'VIRTUAL_TOUR_URL': settings.VIRTUAL_TOUR_URL}

@@ -24,11 +24,16 @@ Patina Cappadocia - Cappadocia Hotel
 
 {% block content %}
 {% include 'partials/_sliderHome.html' %}
+{% include 'partials/_virtualTourHome.html' %}
 {% include 'partials/_aboutHome.html' %}
 {% include 'partials/_roomsHome.html' %}
 
 {% include 'partials/_experiences.html' %}
 {% include 'partials/_instagramHome.html' %}
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'js/virtual-tour.js' %}?v=1"></script>
 {% endblock %}
 
 <style>

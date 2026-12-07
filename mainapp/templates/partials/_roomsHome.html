@@ -18,6 +18,11 @@
                         {% else %}
                         <img src="{% static 'img/placeholder.jpg' %}" alt="{{ room.name_tr }}" loading="lazy">
                         {% endif %}
+                        {% if room.tour_node %}
+                        <a class="room-360" href="{% url 'virtual_tour' %}#{{ room.tour_node }}" title="{% trans '360° Gez' %}">
+                            <i class="fa-solid fa-street-view" aria-hidden="true"></i> 360°
+                        </a>
+                        {% endif %}
                         <div class="room_hover">
                             <a href="{% url 'rooms' %}" class="book_now">{% trans "Detayları Gör" %}</a>
                         </div>

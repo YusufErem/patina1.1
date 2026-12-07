@@ -1002,13 +1002,6 @@ msgstr "Special Events"
 msgid "Unutulmaz Anlar İçin"
 msgstr "For Unforgettable Moments"
 
-#, fuzzy
-#| msgid ""
-#| "Balayınızı ve nikah organizasyonunuzu otelimizde balon ve vadi manzaralı "
-#| "terasımızda yapmak isterseniz organizasyonla ilgili otel numaralarından "
-#| "ve mail adresinden lütfen rezervasyon yaptırınız."
-
-
 msgid "Hızlı İletişim"
 msgstr "Quick Contact"
 
@@ -1275,3 +1268,35 @@ msgstr "Fairy Chimney Views"
 #: 360 sanal tur
 msgid "Türk Hamamı"
 msgstr "Turkish Bath"
+
+#: 360 sanal tur
+msgid "Google Yorumu"
+msgstr "Google reviews"
+
+#: 360 sanal tur
+msgid "Google Yorumları"
+msgstr "Google Reviews"
+
+#: 360 sanal tur
+msgid "Misafirlerimiz Ne Diyor?"
+msgstr "What Our Guests Say"
+
+#: 360 sanal tur
+msgid "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun."
+msgstr "See our current rating and every review on Google. If you enjoyed your stay, support us with a review."
+
+#: 360 sanal tur
+msgid "Yorum Yaz"
+msgstr "Write a Review"
+
+#: 360 sanal tur
+msgid "Google'da Tüm Yorumlar"
+msgstr "All Reviews on Google"
+
+#: 360 sanal tur
+msgid "Tüm Yorumlar"
+msgstr "All Reviews"
+
+#: 360 sanal tur
+msgid "%(name)s Detayları"
+msgstr "%(name)s Details"

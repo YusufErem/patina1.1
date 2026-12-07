@@ -1,5 +1,6 @@
 {% load static %}
 {% load i18n %}
+{% load media_thumbs %}
 
 <!-- rooms_area_start -->
 <div class="rooms_area">
@@ -14,7 +15,7 @@
                 <div class="room_item w-100">
                     <div class="room_img">
                         {% if room.featured_image %}
-                        <img src="{{ room.featured_image.image.url }}" alt="{{ room.featured_image.alt_text }}" loading="lazy">
+                        <img src="{{ room.featured_image.image|thumb:640 }}" alt="{{ room.featured_image.alt_text }}" loading="lazy">
                         {% else %}
                         <img src="{% static 'img/placeholder.jpg' %}" alt="{{ room.name_tr }}" loading="lazy">
                         {% endif %}

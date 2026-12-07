@@ -1,11 +1,12 @@
 {% load static %}
 {% load i18n %}
+{% load media_thumbs %}
 
 <section class="hero">
     <div class="slider_area hero__slides">
         <div class="slider_active owl-carousel">
             {% for image in slider_images %}
-            <div class="single_slider" style="background-image: url('{{ image.image.url }}');" role="img" aria-label="{{ image.title }}"></div>
+            <div class="single_slider" style="background-image: url('{{ image.image|thumb:1600 }}');" role="img" aria-label="{{ image.title }}"></div>
             {% empty %}
             <div class="single_slider slider_bg_1"></div>
             {% endfor %}

@@ -1222,3 +1222,35 @@ msgstr "إطلالة على المداخن الخيالية"
 #: 360 sanal tur
 msgid "Türk Hamamı"
 msgstr "حمام تركي"
+
+#: 360 sanal tur
+msgid "Google Yorumu"
+msgstr "تقييم على Google"
+
+#: 360 sanal tur
+msgid "Google Yorumları"
+msgstr "تقييمات Google"
+
+#: 360 sanal tur
+msgid "Misafirlerimiz Ne Diyor?"
+msgstr "ماذا يقول ضيوفنا؟"
+
+#: 360 sanal tur
+msgid "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun."
+msgstr "يمكنك رؤية تقييمنا الحالي وجميع المراجعات على Google. إذا استمتعت بإقامتك، فادعمنا بكتابة مراجعة."
+
+#: 360 sanal tur
+msgid "Yorum Yaz"
+msgstr "اكتب مراجعة"
+
+#: 360 sanal tur
+msgid "Google'da Tüm Yorumlar"
+msgstr "جميع المراجعات على Google"
+
+#: 360 sanal tur
+msgid "Tüm Yorumlar"
+msgstr "جميع المراجعات"
+
+#: 360 sanal tur
+msgid "%(name)s Detayları"
+msgstr "تفاصيل %(name)s"

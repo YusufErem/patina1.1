@@ -1,0 +1,50 @@
+{% load i18n %}
+
+{% if reviews %}
+<section class="rv-home" id="reviews">
+    <div class="container">
+        <div class="rv-home__head">
+            <div>
+                <span class="vt-eyebrow rv-eyebrow"><i class="fab fa-google" aria-hidden="true"></i> {% trans "Google Yorumları" %}</span>
+                <h2 class="rv-title">{% trans "Misafirlerimiz Ne Diyor?" %}</h2>
+            </div>
+            <div class="rv-home__summary">
+                <div class="rv-score">
+                    <strong>{{ google_reviews_label }}</strong>
+                    <span>
+                        <span class="rv-stars" aria-hidden="true"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                        <small>{% trans "Google Yorumu" %}</small>
+                    </span>
+                </div>
+                <div class="rv-actions">
+                    <a class="vt-btn vt-btn--outline" href="{% url 'reviews' %}">{% trans "Tüm Yorumlar" %}</a>
+                    <a class="vt-btn vt-btn--gold" href="{{ google_review_url }}" target="_blank" rel="noopener"><i class="fab fa-google" aria-hidden="true"></i>{% trans "Yorum Yaz" %}</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="rv-track">
+            {% for review in reviews %}
+            <article class="rv-card">
+                <div class="rv-card__stars" aria-label="{{ review.rating }}/5">
+                    {% for i in "12345"|make_list %}<i class="{% if forloop.counter <= review.rating %}fas{% else %}far{% endif %} fa-star" aria-hidden="true"></i>{% endfor %}
+                </div>
+                <p class="rv-card__text">{{ review.text|truncatechars:300 }}</p>
+                <footer class="rv-card__author">
+                    {% if review.profile_photo_url %}
+                    <img src="{{ review.profile_photo_url }}" alt="" width="40" height="40" loading="lazy" referrerpolicy="no-referrer">
+                    {% else %}
+                    <span class="rv-avatar" aria-hidden="true">{{ review.author_name|first|upper }}</span>
+                    {% endif %}
+                    <span class="rv-card__who">
+                        <strong>{{ review.author_name }}</strong>
+                        <small>{{ review.published_at|date:"F Y" }}</small>
+                    </span>
+                    <i class="fab fa-google rv-card__g" aria-hidden="true"></i>
+                </footer>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}

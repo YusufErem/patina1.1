@@ -256,3 +256,13 @@ RAPIDAPI_KEY = os.environ.get('RAPIDAPI_KEY', None)
 # 360° Sanal Tur (Pano2VR) adresi. Tur dosyaları kendi sunucumuza taşınırsa
 # VIRTUAL_TOUR_URL ortam değişkeniyle yeni adres verilebilir (sonunda / olmalı).
 VIRTUAL_TOUR_URL = os.environ.get('VIRTUAL_TOUR_URL', 'https://boostcreativedigital.com/360/patina/')
+
+# Google İşletme Profili
+# Canlı puan ve yorum sayısını Google'ın kendi harita kartı gösteriyor (API anahtarı gerekmez).
+# GOOGLE_REVIEWS_FLOOR: rozetteki "180+" ifadesi için alt sınır. Google'daki sayı arttıkça
+# elle yükseltilebilir; veritabanındaki yorum sayısı daha büyükse o kullanılır.
+GOOGLE_PLACE_CID = '1980618692490107209'
+GOOGLE_REVIEW_URL = 'https://g.page/r/CRvHwSQUxJ7CEBE/review'
+GOOGLE_REVIEWS_FLOOR = int(os.environ.get('GOOGLE_REVIEWS_FLOOR', '180'))
+# Yapılandırılmış veride (JSON-LD) kullanılan Google puanı; Google'daki puan değişirse güncelleyin.
+GOOGLE_RATING = os.environ.get('GOOGLE_RATING', '4.9')

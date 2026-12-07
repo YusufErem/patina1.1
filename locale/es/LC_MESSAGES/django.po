@@ -1228,3 +1228,35 @@ msgstr "Vistas a las chimeneas de hadas"
 #: 360 sanal tur
 msgid "Türk Hamamı"
 msgstr "Baño turco"
+
+#: 360 sanal tur
+msgid "Google Yorumu"
+msgstr "reseñas en Google"
+
+#: 360 sanal tur
+msgid "Google Yorumları"
+msgstr "Reseñas de Google"
+
+#: 360 sanal tur
+msgid "Misafirlerimiz Ne Diyor?"
+msgstr "Lo que dicen nuestros huéspedes"
+
+#: 360 sanal tur
+msgid "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun."
+msgstr "Consulte nuestra puntuación actual y todas las reseñas en Google. Si disfrutó de su estancia, apóyenos con una reseña."
+
+#: 360 sanal tur
+msgid "Yorum Yaz"
+msgstr "Escribir una reseña"
+
+#: 360 sanal tur
+msgid "Google'da Tüm Yorumlar"
+msgstr "Todas las reseñas en Google"
+
+#: 360 sanal tur
+msgid "Tüm Yorumlar"
+msgstr "Todas las reseñas"
+
+#: 360 sanal tur
+msgid "%(name)s Detayları"
+msgstr "%(name)s – Detalles"

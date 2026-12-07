@@ -164,8 +164,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "{{ total_reviews_count|default:0 }}"
+        "ratingValue": "{{ google_rating }}",
+        "reviewCount": "{{ google_reviews_count }}"
       },
       "priceRange": "₺₺₺₺",
       "address": {
@@ -267,7 +267,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Raleway:wght@300;400;500;600;700;800;900&display=swap">
 
     <script>
         function changeLang(lang_code) {
@@ -734,31 +734,26 @@
         </a>
 
         <!-- Google Reviews Badge -->
-        <a href="{% url 'reviews' %}" class="google-reviews-badge">
-            <div class="badge-content">
+        <div class="google-reviews-badge">
+            <a href="{% url 'reviews' %}" class="badge-content">
                 <div class="google-logo">
                     <i class="fab fa-google"></i>
                 </div>
                 <div class="rating-info">
                     <div class="rating">
-                        <span class="rating-score">{{ avg_rating|default:"5.0" }}</span>
+                        <span class="rating-score">{{ google_reviews_label }}</span>
                         <div class="stars">
-                            {% for i in "12345"|make_list %}
-                            {% if forloop.counter <= avg_rating|floatformat:0|add:"0" %} <i class="fas fa-star"></i>
-                                {% else %}
-                                <i class="far fa-star"></i>
-                                {% endif %}
-                                {% endfor %}
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
                     </div>
-                    <div class="review-count"> {% trans "Değerlendirme" %}: {{ total_reviews_count|default:0 }}</div>
+                    <div class="review-count">{% trans "Google Yorumu" %}</div>
                 </div>
-            </div>
-            <div class="badge-cta">
+            </a>
+            <a href="{{ google_review_url }}" class="badge-cta" target="_blank" rel="noopener">
                 {% trans "Değerlendir" %}
                 <i class="fas fa-chevron-right"></i>
-            </div>
-        </a>
+            </a>
+        </div>
     </div>
 
     <!-- JS here -->
@@ -776,7 +771,6 @@
             document.head.appendChild(script);
         }
     </script>
-    <script src="{% static 'js/popper.min.js' %}"></script>
     <!-- Owl Carousel JS from CDN -->
     <script src="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/owl.carousel.min.js"></script>
     <script src="{% static 'js/isotope.pkgd.min.js' %}"></script>
@@ -802,6 +796,10 @@
     <script src="{% static 'js/mail-script.js' %}"></script>
     <script src="{% static 'js/main.js' %}"></script>
     {% block extra_js %}{% endblock %}
+    <!-- Linkin üzerine gelince sonraki sayfayı önceden indir (destekleyen tarayıcılarda anında açılış) -->
+    <script type="speculationrules">
+    {"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/i18n/*"}}, {"not": {"href_matches": "/media/*"}}, {"not": {"href_matches": "/static/*"}}]}, "eagerness": "moderate"}]}
+    </script>
 </body>
 
 </html>

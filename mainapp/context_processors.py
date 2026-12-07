@@ -1,16 +1,22 @@
 from .models import GoogleReview
 from django.conf import settings
-from django.db.models import Avg
 
 def google_reviews_context(request):
-    """Tüm template'lere Google yorum sayısını ve ortalama rating'i ekler"""
-    total_count = GoogleReview.objects.count()
-    avg_rating = GoogleReview.objects.aggregate(Avg('rating'))['rating__avg'] or 0
-    avg_rating = round(avg_rating, 1)
-    
+    """Google yorum rozeti ve harita kartı için ortak değerler.
+
+    Puan/yorum sayısı artık veritabanındaki eski kopyadan gösterilmiyor (bir yıl geride kalmıştı).
+    Canlı rakamları Google'ın harita kartı gösteriyor; rozet sadece "180+" gibi eskimeyen bir alt sınır yazar.
+    """
+    count = max(GoogleReview.objects.count(), settings.GOOGLE_REVIEWS_FLOOR)
+    lang = (getattr(request, 'LANGUAGE_CODE', None) or 'tr')[:2]
+    cid = settings.GOOGLE_PLACE_CID
     return {
-        'total_reviews_count': total_count,
-        'avg_rating': avg_rating,
+        'google_reviews_count': count,
+        'google_reviews_label': f'{count // 10 * 10}+' if count >= 10 else str(count),
+        'google_rating': settings.GOOGLE_RATING,
+        'google_review_url': settings.GOOGLE_REVIEW_URL,
+        'google_maps_url': f'https://www.google.com/maps?cid={cid}',
+        'google_maps_embed_url': f'https://maps.google.com/maps?cid={cid}&hl={lang}&output=embed',
     }
 
 

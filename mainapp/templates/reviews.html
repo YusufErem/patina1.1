@@ -16,49 +16,28 @@
         </div>
     </div>
 
-    <!-- Summary Section -->
+    <!-- Google canlı puan: rakamları Google'ın kendi harita kartı gösteriyor -->
     <div class="reviews_summary_section">
         <div class="container">
-            <div class="summary_card">
-                <div class="summary_item">
-                    <div class="summary_value">{{ avg_rating|default:"5.0" }}</div>
-                    <div class="summary_stars">
-                        {% for i in "12345"|make_list %}
-                            {% if forloop.counter <= avg_rating|floatformat:0|add:"0" %}
-                            <i class="fas fa-star"></i>
-                            {% else %}
-                            <i class="far fa-star"></i>
-                            {% endif %}
-                        {% endfor %}
+            <div class="g-live">
+                <div class="g-live__text">
+                    <span class="vt-eyebrow"><i class="fab fa-google" aria-hidden="true"></i> {% trans "Google Yorumları" %}</span>
+                    <h2 class="g-live__title">{% trans "Misafirlerimiz Ne Diyor?" %}</h2>
+                    <div class="g-live__score">
+                        <strong>{{ google_reviews_label }}</strong>
+                        <span class="g-live__stars" aria-hidden="true"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                        <small>{% trans "Google Yorumu" %}</small>
                     </div>
-                    <div class="summary_label">{% trans "Ortalama Puan" %}</div>
+                    <p>{% trans "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun." %}</p>
+                    <div class="g-live__actions">
+                        <a class="vt-btn vt-btn--gold" href="{{ google_review_url }}" target="_blank" rel="noopener"><i class="fab fa-google" aria-hidden="true"></i>{% trans "Yorum Yaz" %}</a>
+                        <a class="vt-btn vt-btn--outline" href="{{ google_maps_url }}" target="_blank" rel="noopener">{% trans "Google'da Tüm Yorumlar" %}</a>
+                    </div>
                 </div>
-                <div class="summary_item">
-                    <div class="summary_value">{{ total_count|default:0 }}</div>
-                    <div class="summary_label">{% trans "Toplam Yorum" %}</div>
-                </div>
-                <div class="summary_item">
-                    <a href="https://g.page/r/CRvHwSQUxJ7CEBE/review" target="_blank" class="review_btn_primary">
-                        <i class="fab fa-google"></i>
-                        {% trans "Google'da Değerlendir" %}
-                    </a>
+                <div class="g-live__map">
+                    <iframe src="{{ google_maps_embed_url }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Patina Cappadocia - Google Maps"></iframe>
                 </div>
             </div>
-
-            <!-- Rating Distribution -->
-            {% if rating_distribution %}
-            <div class="rating_distribution">
-                {% for dist in rating_distribution %}
-                <div class="rating_bar_item">
-                    <div class="rating_label">{{ dist.rating }} {% trans "Yıldız" %}</div>
-                    <div class="rating_bar">
-                        <div class="rating_bar_fill" style="width: {% widthratio dist.count total_count 100 %}%"></div>
-                    </div>
-                    <div class="rating_count">{{ dist.count }}</div>
-                </div>
-                {% endfor %}
-            </div>
-            {% endif %}
         </div>
     </div>
 
@@ -71,7 +50,7 @@
                 <div class="review_card_full" data-review-id="{{ review.id }}">
                     <div class="review_header_full">
                         {% if review.profile_photo_url %}
-                        <img src="{{ review.profile_photo_url }}" alt="{{ review.author_name }}" class="reviewer_photo_full">
+                        <img src="{{ review.profile_photo_url }}" alt="{{ review.author_name }}" class="reviewer_photo_full" loading="lazy" referrerpolicy="no-referrer">
                         {% else %}
                         <div class="reviewer_avatar_full">{{ review.author_name|make_list|first }}</div>
                         {% endif %}
@@ -103,7 +82,7 @@
                         <div class="photos_grid">
                             {% for photo_url in review.review_photos|slice:":4" %}
                             <div class="photo_item">
-                                <img src="{{ photo_url }}" alt="{% trans 'Yorum fotoğrafı' %}" onclick="openPhotoModal('{{ photo_url }}')">
+                                <img src="{{ photo_url }}" alt="{% trans 'Yorum fotoğrafı' %}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" onclick="openPhotoModal('{{ photo_url }}')">
                             </div>
                             {% endfor %}
                             {% if review.review_photos|length > 4 %}

@@ -1233,3 +1233,35 @@ msgstr "Вид на «дымоходы фей»"
 #: 360 sanal tur
 msgid "Türk Hamamı"
 msgstr "Турецкий хамам"
+
+#: 360 sanal tur
+msgid "Google Yorumu"
+msgstr "отзывов в Google"
+
+#: 360 sanal tur
+msgid "Google Yorumları"
+msgstr "Отзывы в Google"
+
+#: 360 sanal tur
+msgid "Misafirlerimiz Ne Diyor?"
+msgstr "Что говорят наши гости"
+
+#: 360 sanal tur
+msgid "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun."
+msgstr "Актуальную оценку и все отзывы можно посмотреть в Google. Если вам понравилось у нас, поддержите нас отзывом."
+
+#: 360 sanal tur
+msgid "Yorum Yaz"
+msgstr "Оставить отзыв"
+
+#: 360 sanal tur
+msgid "Google'da Tüm Yorumlar"
+msgstr "Все отзывы в Google"
+
+#: 360 sanal tur
+msgid "Tüm Yorumlar"
+msgstr "Все отзывы"
+
+#: 360 sanal tur
+msgid "%(name)s Detayları"
+msgstr "%(name)s — подробнее"

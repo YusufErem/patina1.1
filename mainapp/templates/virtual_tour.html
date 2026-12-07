@@ -1,6 +1,7 @@
 {% extends 'base.html' %}
 {% load static %}
 {% load i18n %}
+{% load media_thumbs %}
 
 {% block title %}{% trans "360° Sanal Tur" %} - Patina Cappadocia{% endblock %}
 
@@ -29,7 +30,7 @@
             <span class="vt-rail__label">{% trans "Odalar" %}</span>
             {% for room in tour_rooms %}
             <button type="button" class="vt-chip" data-tour-node="{{ room.tour_node }}" aria-pressed="false">
-                {% with img=room.featured_image %}{% if img %}<img src="{{ img.image.url }}" alt="" loading="lazy" width="64" height="44">{% endif %}{% endwith %}
+                {% with img=room.featured_image %}{% if img %}<img src="{{ img.image|thumb:320 }}" alt="" loading="lazy" width="64" height="44">{% endif %}{% endwith %}
                 <span>{{ room.display_name }}</span>
             </button>
             {% endfor %}

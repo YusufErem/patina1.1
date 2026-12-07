@@ -1,6 +1,7 @@
 {% extends 'base.html' %}
 {% load static %}
 {% load i18n %}
+{% load media_thumbs %}
 
 {% block title %}{% trans "Patina Cappadocia Rooms - Turkey Cave Hotels | Turkish Bath Suites | All Room Types" %}{% endblock %}
 
@@ -39,7 +40,7 @@
                                 <img src="{{ main_image.image.url }}" alt="{{ main_image.alt_text }}" class="main_image">
                                 <div class="image_gallery">
                                     {% for image in room.images.all %}
-                                    <img src="{{ image.image.url }}" alt="{{ image.alt_text }}" loading="lazy">
+                                    <img src="{{ image.image|thumb:320 }}" data-full="{{ image.image.url }}" alt="{{ image.alt_text }}" loading="lazy">
                                     {% endfor %}
                                 </div>
                                 {% endwith %}
@@ -70,7 +71,7 @@
                                         {{ room.name_tr }}
                                     {% endif %}
                                 </span>
-                                <h2>{% if LANGUAGE_CODE == 'tr' %}{{ room.name_tr }} Detayları{% else %}{{ room.name_en }} Details{% endif %}</h2>
+                                <h2>{% blocktrans with name=room.display_name %}{{ name }} Detayları{% endblocktrans %}</h2>
                             </div>
                             <p>
                                 {% if LANGUAGE_CODE == 'tr' %}
@@ -393,7 +394,7 @@ document.addEventListener('DOMContentLoaded', function() {
     galleryImages.forEach(img => {
         img.addEventListener('click', function() {
             const mainImage = this.closest('.room_image').querySelector('.main_image');
-            mainImage.src = this.src;
+            mainImage.src = this.dataset.full || this.src;
             mainImage.alt = this.alt;
         });
     });

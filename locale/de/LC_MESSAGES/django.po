@@ -1268,3 +1268,35 @@ msgstr "Blick auf die Feenkamine"
 #: 360 sanal tur
 msgid "Türk Hamamı"
 msgstr "Türkisches Bad"
+
+#: 360 sanal tur
+msgid "Google Yorumu"
+msgstr "Google-Bewertungen"
+
+#: 360 sanal tur
+msgid "Google Yorumları"
+msgstr "Google-Bewertungen"
+
+#: 360 sanal tur
+msgid "Misafirlerimiz Ne Diyor?"
+msgstr "Was unsere Gäste sagen"
+
+#: 360 sanal tur
+msgid "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun."
+msgstr "Unsere aktuelle Bewertung und alle Rezensionen finden Sie auf Google. Wenn Ihnen Ihr Aufenthalt gefallen hat, unterstützen Sie uns mit einer Bewertung."
+
+#: 360 sanal tur
+msgid "Yorum Yaz"
+msgstr "Bewertung schreiben"
+
+#: 360 sanal tur
+msgid "Google'da Tüm Yorumlar"
+msgstr "Alle Bewertungen auf Google"
+
+#: 360 sanal tur
+msgid "Tüm Yorumlar"
+msgstr "Alle Bewertungen"
+
+#: 360 sanal tur
+msgid "%(name)s Detayları"
+msgstr "%(name)s – Details"

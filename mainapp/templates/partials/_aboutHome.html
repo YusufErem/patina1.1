@@ -1,5 +1,6 @@
 {% load static %}
 {% load i18n %}
+{% load media_thumbs %}
 
 {% if about_sections %}
     {% for section in about_sections %}
@@ -10,32 +11,32 @@
                     <div class="col-xl-6 col-lg-6 col-md-6">
                         <div class="about_thumb">
                             <div class="main_img">
-                                <img src="/media/gallery/patina-1.jpg" alt="{% if LANGUAGE_CODE == 'tr' %}{{ section.title_tr }}{% elif LANGUAGE_CODE == 'en' %}{{ section.title_en }}{% else %}Patina Cappadocia{% endif %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-1.jpg'|thumb:1200 }}" alt="{% if LANGUAGE_CODE == 'tr' %}{{ section.title_tr }}{% elif LANGUAGE_CODE == 'en' %}{{ section.title_en }}{% else %}Patina Cappadocia{% endif %}" class="img-fluid">
                             </div>
                             <div class="gallery_grid">
                                 <div class="gallery_item">
-                                    <img src="{{ section.image.url }}" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ section.image|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                                 <div class="gallery_item">
-                                    <img src="/media/gallery/patina-2.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ '/media/gallery/patina-2.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                                 <div class="gallery_item">
-                                    <img src="/media/gallery/patina-3.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ '/media/gallery/patina-3.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                                 <div class="gallery_item">
-                                    <img src="/media/gallery/patina-4.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ '/media/gallery/patina-4.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                                 <div class="gallery_item">
-                                    <img src="/media/gallery/patina-5.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ '/media/gallery/patina-5.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                                 <div class="gallery_item">
-                                    <img src="/media/gallery/patina-6.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ '/media/gallery/patina-6.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                                 <div class="gallery_item">
-                                    <img src="/media/gallery/patina-7.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ '/media/gallery/patina-7.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                                 <div class="gallery_item">
-                                    <img src="/media/gallery/patina-8.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                    <img src="{{ '/media/gallery/patina-8.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                                 </div>
                             </div>
                         </div>
@@ -110,32 +111,32 @@
                 <div class="col-xl-6 col-lg-6 col-md-6">
                     <div class="about_thumb">
                         <div class="main_img">
-                            <img src="/media/gallery/patina-1.jpg" alt="{% trans 'Patina Cappadocia Dış Görünüm' %}" class="img-fluid">
+                            <img src="{{ '/media/gallery/patina-1.jpg'|thumb:1200 }}" alt="{% trans 'Patina Cappadocia Dış Görünüm' %}" class="img-fluid">
                         </div>
                         <div class="gallery_grid">
                             <div class="gallery_item">
                                 <img src="{% static 'img/about/51.jpg' %}" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                             <div class="gallery_item">
-                                <img src="/media/gallery/patina-2.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-2.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                             <div class="gallery_item">
-                                <img src="/media/gallery/patina-3.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-3.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                             <div class="gallery_item">
-                                <img src="/media/gallery/patina-4.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-4.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                             <div class="gallery_item">
-                                <img src="/media/gallery/patina-5.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-5.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                             <div class="gallery_item">
-                                <img src="/media/gallery/patina-6.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-6.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                             <div class="gallery_item">
-                                <img src="/media/gallery/patina-7.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-7.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                             <div class="gallery_item">
-                                <img src="/media/gallery/patina-8.jpg" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
+                                <img src="{{ '/media/gallery/patina-8.jpg'|thumb:640 }}" loading="lazy" alt="{% trans 'Patina Cappadocia Galeri' %}" class="img-fluid">
                             </div>
                         </div>
                     </div>

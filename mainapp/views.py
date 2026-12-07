@@ -10,10 +10,11 @@ def index(request):
     """Ana sayfa - Dinamik odaları, resimleri ve yorumları göster"""
     rooms = RoomCategory.objects.filter(is_active=True).prefetch_related('images', 'features').order_by('display_order')
 
-    # Google reviews (featured olanları göster, yoksa hepsi)
-    reviews = GoogleReview.objects.filter(is_featured=True).order_by('display_order')[:5]
+    # Ana sayfa yorum bölümü: öne çıkarılanlar, yoksa en yeniler (yorum metni olanlar)
+    with_text = GoogleReview.objects.exclude(text='')
+    reviews = list(with_text.filter(is_featured=True).order_by('display_order')[:6])
     if not reviews:
-        reviews = GoogleReview.objects.all().order_by('-published_at')[:5]
+        reviews = list(with_text.order_by('-published_at')[:6])
 
     # Ana sayfa resimleri (bölüm bazında)
     slider_images = list(HomePageImage.objects.filter(section='slider', is_active=True).order_by('display_order'))
@@ -64,20 +65,10 @@ def blog(request):
 
 def reviews(request):
     """Yorumlar sayfası - Tüm yorumları göster (pagination ile)"""
-    from django.db.models import Avg, Count
     from django.core.paginator import Paginator, EmptyPage, PageNotAnInteger
     
     # Tüm yorumları al
     all_reviews = GoogleReview.objects.all().order_by('-published_at')
-    
-    # Ortalama rating hesapla
-    avg_rating = GoogleReview.objects.aggregate(Avg('rating'))['rating__avg'] or 0
-    avg_rating = round(avg_rating, 1)
-    
-    # Rating dağılımı
-    rating_distribution = GoogleReview.objects.values('rating').annotate(
-        count=Count('id')
-    ).order_by('-rating')
     
     # Toplam yorum sayısı
     total_count = all_reviews.count()
@@ -95,9 +86,7 @@ def reviews(request):
     
     context = {
         'reviews': reviews,
-        'avg_rating': avg_rating,
         'total_count': total_count,
-        'rating_distribution': rating_distribution,
     }
     return render(request, 'reviews.html', context)
 

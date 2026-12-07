@@ -1266,3 +1266,35 @@ msgstr "Vue sur les cheminées de fées"
 #: 360 sanal tur
 msgid "Türk Hamamı"
 msgstr "Hammam turc"
+
+#: 360 sanal tur
+msgid "Google Yorumu"
+msgstr "avis Google"
+
+#: 360 sanal tur
+msgid "Google Yorumları"
+msgstr "Avis Google"
+
+#: 360 sanal tur
+msgid "Misafirlerimiz Ne Diyor?"
+msgstr "Ce que disent nos clients"
+
+#: 360 sanal tur
+msgid "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun."
+msgstr "Retrouvez notre note actuelle et tous les avis sur Google. Si vous avez apprécié votre séjour, soutenez-nous en laissant un avis."
+
+#: 360 sanal tur
+msgid "Yorum Yaz"
+msgstr "Laisser un avis"
+
+#: 360 sanal tur
+msgid "Google'da Tüm Yorumlar"
+msgstr "Tous les avis sur Google"
+
+#: 360 sanal tur
+msgid "Tüm Yorumlar"
+msgstr "Tous les avis"
+
+#: 360 sanal tur
+msgid "%(name)s Detayları"
+msgstr "%(name)s – Détails"

@@ -23,7 +23,7 @@
 
         <div class="header-right">
             <div class="lang-select">
-                <select onchange="changeLang(this.value)">
+                <select onchange="changeLang(this.value)" aria-label="{% trans 'Dil seçin' %}">
                     {% get_current_language as CURRENT_LANGUAGE %}
                     {% get_available_languages as AVAILABLE_LANGUAGES %}
                     {% get_language_info_list for AVAILABLE_LANGUAGES as languages %}
@@ -34,12 +34,12 @@
                     {% endfor %}
                 </select>
             </div>
-            <a href="https://www.reseliva.com/booknow/patina-cappadocia/" class="book-btn" target="_blank">
+            <a href="https://www.reseliva.com/booknow/patina-cappadocia/" class="book-btn" target="_blank" rel="noopener">
                 {% trans "Rezervasyon" %}
             </a>
         </div>
 
-        <button class="mobile-menu-btn">
+        <button class="mobile-menu-btn" type="button" aria-label="{% trans 'Menü' %}">
             <span></span>
             <span></span>
             <span></span>
@@ -60,7 +60,7 @@
         </nav>
         <div class="mobile-bottom">
             <div class="lang-select">
-                <select onchange="changeLang(this.value)">
+                <select onchange="changeLang(this.value)" aria-label="{% trans 'Dil seçin' %}">
                     {% get_current_language as CURRENT_LANGUAGE %}
                     {% get_available_languages as AVAILABLE_LANGUAGES %}
                     {% get_language_info_list for AVAILABLE_LANGUAGES as languages %}
@@ -71,7 +71,7 @@
                     {% endfor %}
                 </select>
             </div>
-            <a href="https://www.reseliva.com/booknow/patina-cappadocia/" class="book-btn" target="_blank">
+            <a href="https://www.reseliva.com/booknow/patina-cappadocia/" class="book-btn" target="_blank" rel="noopener">
                 {% trans "Rezervasyon" %}
             </a>
         </div>

@@ -4,6 +4,8 @@
 Tarayıcı testleri (360° tur, menü, mobil görünüm) ayrı dosyada: mainapp/tests_e2e.py
 """
 import filecmp
+import html as htmllib
+import json
 import os
 import re
 import sqlite3
@@ -34,7 +36,9 @@ NEW_STRINGS = [
     'Odalarımızı 360° Gezin', 'Keşfet', 'Uçhisar · Kapadokya', 'Mağara Otel',
     'Peri Bacaları Manzarası', 'Türk Hamamı', 'Google Yorumu', 'Google Yorumları',
     'Misafirlerimiz Ne Diyor?', 'Yorum Yaz', "Google'da Tüm Yorumlar", 'Tüm Yorumlar',
-    '%(name)s Detayları',
+    '%(name)s Detayları', "Uçhisar'da Butik Mağara Otel", 'Mağara Odalar ve Jakuzili Süitler', 'İletişim ve Konum',
+    'Kapadokya Otel ve Gezi Rehberi', 'Sayfa Bulunamadı', 'Dil seçin', 'İçeriğe geç', 'Otelimizi 360° Gezin',
+    'Odaları İncele',
 ]
 
 
@@ -167,6 +171,107 @@ class ReviewTests(SiteTestCase):
         self.assertIn('output=embed', self.get('reviews', 'en'))
         self.assertIn('hl=en&amp;output=embed', self.get('reviews', 'en'))
         self.assertIn('hl=de&amp;output=embed', self.get('index', 'de'))  # footer haritası
+
+
+class SeoTests(SiteTestCase):
+    SITE = 'https://patinacappadocia.com'
+
+    def parts(self, page, lang):
+        html = self.get(page, lang)
+        return html, html[:html.index('</head>')]
+
+    def test_head_on_every_page_and_language(self):
+        for lang in LANGS:
+            for page in PAGES:
+                with self.subTest(lang=lang, page=page):
+                    html, head = self.parts(page, lang)
+                    self.assertNotIn('<input', head, '<input> <head>i erken kapatır, SEO etiketleri gövdeye düşer')
+                    self.assertEqual(head.count('<title>'), 1)
+                    self.assertEqual(head.count('name="description"'), 1)
+                    self.assertNotIn('name="keywords"', head)
+                    title = htmllib.unescape(re.search(r'<title>(.*?)</title>', head).group(1))
+                    desc = htmllib.unescape(re.search(r'name="description" content="([^"]*)"', head).group(1))
+                    self.assertLessEqual(len(title), 70, title)
+                    self.assertTrue(80 <= len(desc) <= 170, f'{len(desc)}: {desc}')
+                    canonical = re.search(r'rel="canonical" href="([^"]+)"', head).group(1)
+                    self.assertTrue(canonical.startswith(f'{self.SITE}/{lang}/'), canonical)
+                    self.assertIn(f'property="og:url" content="{canonical}"', head)
+                    self.assertIn(f'property="og:image" content="{self.SITE}/static/img/og-cover.jpg"', head)
+                    codes = dict(re.findall(r'hreflang="([^"]+)" href="([^"]+)"', head))
+                    self.assertEqual(set(codes), set(LANGS) | {'x-default'})
+                    self.assertTrue(all(url.startswith(self.SITE + '/') for url in codes.values()))
+                    self.assertEqual(codes[lang], canonical)
+                    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+                        json.loads(block)
+
+    def test_titles_and_descriptions_unique(self):
+        for lang in LANGS:
+            heads = [self.parts(page, lang)[1] for page in PAGES]
+            titles = {re.search(r'<title>(.*?)</title>', h).group(1) for h in heads}
+            descs = {re.search(r'name="description" content="([^"]*)"', h).group(1) for h in heads}
+            self.assertEqual((len(titles), len(descs)), (len(PAGES), len(PAGES)), lang)
+
+    def test_breadcrumbs_only_on_inner_pages(self):
+        self.assertNotIn('BreadcrumbList', self.get('index'))
+        self.assertIn('BreadcrumbList', self.get('rooms'))
+
+    def test_footer_links_every_language_version(self):
+        html = self.get('rooms', 'fr')
+        for lang in LANGS:
+            self.assertIn(f'href="{self.SITE}/{lang}/rooms/" hreflang="{lang}"', html)
+
+    def test_sitemap_has_every_page_with_alternates(self):
+        xml = self.client.get('/sitemap.xml').content.decode()
+        self.assertEqual(xml.count('<loc>'), len(PAGES) * len(LANGS))
+        self.assertEqual(xml.count('<xhtml:link'), len(PAGES) * len(LANGS) * (len(LANGS) + 1))
+        self.assertNotIn('<lastmod>', xml)
+
+    def test_robots(self):
+        txt = self.client.get('/robots.txt').content.decode()
+        self.assertIn('Disallow: /i18n/', txt)
+        self.assertIn(f'Sitemap: {self.SITE}/sitemap.xml', txt)
+        self.assertNotIn('Crawl-delay', txt)
+        self.assertNotIn('Disallow: /*?*', txt)
+
+    def test_llms_txt(self):
+        response = self.client.get('/llms.txt')
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response['Content-Type'].startswith('text/plain'))
+        body = response.content.decode()
+        self.assertIn("- Lover's Cave with Jacuzzi", body)  # HTML kaçışı olmamalı
+        self.assertIn('Uçhisar', body)
+
+    def test_www_redirects_permanently(self):
+        response = self.client.get('/tr/rooms/?a=1', HTTP_HOST='www.patinacappadocia.com')
+        self.assertEqual(response.status_code, 301)
+        self.assertEqual(response['Location'], f'{self.SITE}/tr/rooms/?a=1')
+
+    def test_security_headers(self):
+        response = self.client.get('/tr/')
+        csp = response['Content-Security-Policy']
+        for part in ("frame-ancestors 'none'", "object-src 'none'", "base-uri 'self'"):
+            self.assertIn(part, csp)
+        # script-src eklenirse Google Ads betikleri engellenmemeli (reklam takibi bozulur)
+        if 'script-src' in csp:
+            self.assertIn('googleads.g.doubleclick.net', csp)
+        self.assertNotIn('upgrade-insecure-requests', csp)  # http'de eklenmez
+        self.assertIn('upgrade-insecure-requests', self.client.get('/tr/', secure=True)['Content-Security-Policy'])
+        self.assertIn('camera=()', response['Permissions-Policy'])
+
+    def test_404_is_noindex(self):
+        response = self.client.get('/tr/olmayan-bir-sayfa/')
+        self.assertEqual(response.status_code, 404)
+        self.assertIn('content="noindex, follow"', response.content.decode())
+
+    def test_cdn_assets_have_integrity(self):
+        head_and_body = re.sub(r'<!--.*?-->', '', self.get('index'), flags=re.S)
+        cdn = r'https://(?:cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|code\.jquery\.com)/'
+        tags = re.findall(rf'<script\b[^>]*src="{cdn}[^>]*>', head_and_body)
+        tags += [t for t in re.findall(rf'<link\b[^>]*href="{cdn}[^>]*>', head_and_body) if 'stylesheet' in t]
+        self.assertGreaterEqual(len(tags), 9)
+        for tag in tags:
+            self.assertIn('integrity="sha384-', tag)
+            self.assertIn('crossorigin="anonymous"', tag)
 
 
 class TranslationTests(TestCase):

@@ -23,3 +23,9 @@ def google_reviews_context(request):
 def virtual_tour_context(request):
     """360° tur adresini tüm şablonlara ekler"""
     return {'VIRTUAL_TOUR_URL': settings.VIRTUAL_TOUR_URL}
+
+
+def seo_context(request):
+    """Başlık, açıklama, canonical, hreflang ve Open Graph değerleri (mainapp/seo.py)."""
+    from . import seo
+    return {'seo': seo.build(request)}

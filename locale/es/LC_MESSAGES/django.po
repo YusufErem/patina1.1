@@ -1260,3 +1260,91 @@ msgstr "Todas las reseñas"
 #: 360 sanal tur
 msgid "%(name)s Detayları"
 msgstr "%(name)s – Detalles"
+
+#: 360 sanal tur
+msgid "Uçhisar'da Butik Mağara Otel"
+msgstr "Hotel cueva boutique en Uçhisar"
+
+#: 360 sanal tur
+msgid "Uçhisar Kalesi'nin eteğinde butik mağara otel. Jakuzili ve Türk hamamlı odalar, balon manzaralı teras. Odalarımızı 360° sanal turla gezin."
+msgstr "Hotel cueva boutique al pie del castillo de Uçhisar. Habitaciones con jacuzzi o baño turco y terraza con vistas a los globos. Recórralas en un tour virtual 360°."
+
+#: 360 sanal tur
+msgid "Mağara Odalar ve Jakuzili Süitler"
+msgstr "Habitaciones cueva y suites con jacuzzi"
+
+#: 360 sanal tur
+msgid "Superior, jakuzili ve Türk hamamlı mağara odalarımızı keşfedin. Balon ve vadi manzaralı 7 oda tipini fotoğraflar ve 360° turla inceleyin."
+msgstr "Descubra nuestras habitaciones cueva Superior, con jacuzzi o baño turco. 7 tipos de habitación con vistas a los globos y al valle, en fotos y en 360°."
+
+#: 360 sanal tur
+msgid "Patina Cappadocia'yı gelmeden gezin: kuşbakışı görünüm, giriş, resepsiyon, teras ve 7 oda tipi 360° sanal turda. Sürükleyin, keşfedin."
+msgstr "Recorra Patina Cappadocia antes de llegar: vista aérea, entrada, recepción, terraza y 7 tipos de habitación en un tour virtual 360°."
+
+#: 360 sanal tur
+msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi, misafirperverliğimizi ve Kapadokya'daki konumumuzu tanıyın."
+msgstr "Conozca nuestro hotel cueva boutique en Uçhisar, donde la piedra histórica se une al confort moderno, nuestra hospitalidad y nuestra ubicación en Capadocia."
+
+#: 360 sanal tur
+msgid "Misafirlerimizin Patina Cappadocia deneyimleri ve Google yorumları: odalar, hizmet ve Uçhisar'da konaklama hakkında gerçek görüşler."
+msgstr "Las experiencias de nuestros huéspedes en Patina Cappadocia y sus reseñas de Google: opiniones reales sobre habitaciones, servicio y estancia en Uçhisar."
+
+#: 360 sanal tur
+msgid "İletişim ve Konum"
+msgstr "Contacto y ubicación"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia iletişim bilgileri: telefon, WhatsApp, e-posta ve Uçhisar'daki konumumuz. Rezervasyon ve sorularınız için bize ulaşın."
+msgstr "Datos de contacto de Patina Cappadocia: teléfono, WhatsApp, correo y nuestra ubicación en Uçhisar. Escríbanos para reservas y consultas."
+
+#: 360 sanal tur
+msgid "Kapadokya Otel ve Gezi Rehberi"
+msgstr "Guía de hoteles y viajes por Capadocia"
+
+#: 360 sanal tur
+msgid "Kapadokya gezi rehberi: balon turu, vadi yürüyüşleri, peri bacaları ve Uçhisar, Göreme çevresinde konaklama önerileri ile yerel ipuçları."
+msgstr "Guía de Capadocia: vuelos en globo, rutas por los valles, chimeneas de hadas, dónde alojarse en Uçhisar y Göreme y consejos locales."
+
+#: 360 sanal tur
+msgid "Sayfa Bulunamadı"
+msgstr "Página no encontrada"
+
+#: 360 sanal tur
+msgid "Dil seçin"
+msgstr "Elegir idioma"
+
+#: 360 sanal tur
+msgid "Menü"
+msgstr "Menú"
+
+#: 360 sanal tur
+msgid "İçeriğe geç"
+msgstr "Saltar al contenido"
+
+#: 360 sanal tur
+msgid "Uçhisar, Nevşehir, Türkiye"
+msgstr "Uçhisar, Nevşehir, Turquía"
+
+#: 360 sanal tur
+msgid "Otelimizi 360° Gezin"
+msgstr "Recorra nuestro hotel en 360°"
+
+#: 360 sanal tur
+msgid "Sanal turumuz otelimizi 30 farklı noktadan 360° gösteriyor: kuşbakışı görünümde Uçhisar Kalesi'nin hemen yanındaki konumumuzu, ardından girişi, resepsiyonu, balon manzaralı terasımızı ve otoparkı görebilirsiniz. Odalar bölümünde Superior odadan Türk hamamlı mağara odaya, jakuzili süitlerden vadi manzaralı odaya kadar yedi oda tipinin içini ve banyolarını gezebilirsiniz."
+msgstr "Nuestro tour virtual muestra el hotel en 360° desde 30 puntos: la vista aérea revela nuestra ubicación junto al castillo de Uçhisar y después la entrada, la recepción, la terraza con vistas a los globos y el aparcamiento. En la sección de habitaciones puede entrar en los siete tipos de habitación y sus baños, desde la habitación Superior y la habitación cueva con baño turco hasta las suites con jacuzzi y la habitación con vistas al valle."
+
+#: 360 sanal tur
+msgid "Alanlar arasında geçmek için yukarıdaki sahne çubuğuna ya da turdaki noktalara tıklayın, etrafınıza bakmak için sürükleyin. Beğendiğiniz odayı seçtikten sonra rezervasyonunuzu doğrudan yapabilirsiniz."
+msgstr "Haga clic en la barra de escenas de arriba o en los puntos del tour para pasar de un espacio a otro y arrastre para mirar alrededor. Cuando encuentre su habitación, puede reservarla directamente."
+
+#: 360 sanal tur
+msgid "Odaları İncele"
+msgstr "Ver habitaciones"
+
+#: 360 sanal tur
+msgid "Uçhisar Kalesi'nin eteğinde butik mağara otel: jakuzili ve Türk hamamlı odalar, balon manzaralı teras ve 360° sanal tur."
+msgstr "Hotel cueva boutique al pie del castillo de Uçhisar: habitaciones con jacuzzi o baño turco, terraza con vistas a los globos y tour 360°."
+
+#: 360 sanal tur
+msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
+msgstr "Conozca nuestro hotel cueva boutique en Uçhisar, donde la piedra histórica se une al confort moderno."

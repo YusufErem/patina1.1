@@ -1,0 +1,22 @@
+{% autoescape off %}# Patina Cappadocia
+
+> Boutique cave hotel in Uçhisar, Cappadocia (Nevşehir, Türkiye), at the foot of Uçhisar Castle. Cave rooms and suites with jacuzzi or Turkish bath, a balloon-view terrace and a 360° virtual tour of the whole hotel.
+
+- Address: Tekelli, Koyun Yolu Sk. No:19/1, 50240 Uçhisar, Nevşehir, Türkiye
+- Phone: +90 384 219 38 37 · WhatsApp: +90 542 468 50 50
+- Email: info@patinacappadocia.com
+- Online booking: https://www.reseliva.com/booknow/patina-cappadocia/
+- Site languages: Turkish (/tr/), English (/en/), German (/de/), French (/fr/), Spanish (/es/), Russian (/ru/), Arabic (/ar/)
+
+## Rooms
+{% for name in rooms %}- {{ name }}
+{% endfor %}
+## Pages
+- [Home]({{ site_url }}/en/): overview, 360° tour, rooms and guest reviews
+- [Rooms]({{ site_url }}/en/rooms/): every room type with photos, features and its own 360° view
+- [360° Virtual Tour]({{ site_url }}/en/virtual-tour/): aerial view, entrance, reception, terrace, parking and all rooms
+- [Guest Reviews]({{ site_url }}/en/reviews/): guest reviews and the live Google rating
+- [About]({{ site_url }}/en/about/)
+- [Cappadocia Guide]({{ site_url }}/en/blog/): balloon rides, valleys and where to stay
+- [Contact]({{ site_url }}/en/contact/): phone, WhatsApp, email and location
+{% endautoescape %}

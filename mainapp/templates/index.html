@@ -3,25 +3,6 @@
 {% load i18n %}
 {% load media_thumbs %}
 
-{% block title %}
-{% if LANGUAGE_CODE == 'tr' %}
-Patina Cappadocia - Kapadokya Otel
-{% elif LANGUAGE_CODE == 'en' %}
-Patina Cappadocia - Cappadocia Hotel
-{% elif LANGUAGE_CODE == 'de' %}
-Patina Cappadocia - Kappadokien Hotel
-{% elif LANGUAGE_CODE == 'fr' %}
-Patina Cappadocia - Hôtel Cappadoce
-{% elif LANGUAGE_CODE == 'es' %}
-Patina Cappadocia - Hotel Capadocia
-{% elif LANGUAGE_CODE == 'ru' %}
-Patina Cappadocia - Отель Каппадокия
-{% elif LANGUAGE_CODE == 'ar' %}
-Patina Cappadocia - فندق كابادوكيا
-{% else %}
-Patina Cappadocia - Cappadocia Hotel
-{% endif %}
-{% endblock %}
 
 {% block extra_head %}
 {% with first_slide=slider_images.0 %}{% if first_slide %}

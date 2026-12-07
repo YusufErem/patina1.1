@@ -64,10 +64,17 @@ class BrowserTests(StaticLiveServerTestCase):
         self.errors = []
         self.page = self.browser.new_page(viewport={'width': 1280, 'height': 800})
         self.page.on('pageerror', lambda exc: self.errors.append(str(exc)))
+        self.page.on('console', self._console)
         self.page.route('**/*', self._route)
 
     def tearDown(self):
         self.page.close()
+
+    def _console(self, msg):
+        # CSP'nin engellediği ya da SRI hash'i tutmayan dosyalar konsola hata olarak düşer
+        text = msg.text
+        if msg.type == 'error' and any(k in text for k in ('Content Security Policy', 'Refused to', 'integrity')):
+            self.errors.append(text[:200])
 
     @staticmethod
     def _route(route):
@@ -83,10 +90,18 @@ class BrowserTests(StaticLiveServerTestCase):
         for _ in range(50):
             frame = next((f for f in self.page.frames if f.url.startswith('data:')), None)
             if frame:
-                frame.wait_for_function('window.__h !== undefined')
+                self.wait_in_frame(frame, 'window.__h !== undefined')
                 return frame
             self.page.wait_for_timeout(100)
         self.fail('Tur iframe\'i yüklenmedi')
+
+    def wait_in_frame(self, frame, expression, timeout_ms=5000):
+        """frame.wait_for_function yerine: o yöntem eval kullanıyor ve sitenin CSP'si (doğru olarak) eval'i engelliyor."""
+        for _ in range(timeout_ms // 100):
+            if frame.evaluate(expression):
+                return
+            self.page.wait_for_timeout(100)
+        self.fail(f'Beklenen durum oluşmadı: {expression}')
 
     def active_nodes(self):
         return self.page.eval_on_selector_all('[data-tour-node].is-active', 'els => els.map(e => e.dataset.tourNode)')
@@ -99,7 +114,7 @@ class BrowserTests(StaticLiveServerTestCase):
         self.page.click('.vt-poster')
         frame = self.tour_frame()
         self.page.click('.vt-scene[data-tour-node="node8"]')
-        frame.wait_for_function('window.__h.includes("#node8")')
+        self.wait_in_frame(frame, 'window.__h.includes("#node8")')
         self.assertEqual(frame.evaluate('window.__h')[0], '#node1', 'Sahne değişirken tur yeniden yüklenmemeli')
         self.assertEqual(self.active_nodes(), ['node8'])
         self.assertTrue(self.page.get_attribute('[data-tour-full]', 'href').endswith('/tr/virtual-tour/#node8'))
@@ -111,7 +126,7 @@ class BrowserTests(StaticLiveServerTestCase):
         self.assertEqual(frame.evaluate('window.__h')[0], '#node20')
         self.assertEqual(self.active_nodes(), ['node20'])
         self.page.click('.vt-chip[data-tour-node="node1"]')
-        frame.wait_for_function('window.__h.includes("#node1")')
+        self.wait_in_frame(frame, 'window.__h.includes("#node1")')
         self.assertTrue(self.page.url.endswith('#node1'))
         self.assertEqual(self.errors, [])
 

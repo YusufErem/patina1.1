@@ -2,62 +2,8 @@
 {% load static %}
 {% load i18n %}
 
-{% block title %}
-    {% if LANGUAGE_CODE == 'tr' %}
-        Nevşehir Otelleri Rehberi - En İyi Kapadokya Otelleri | Uçhisar Cave Otelleri | Patina Cappadocia
-    {% elif LANGUAGE_CODE == 'en' %}
-        Cappadocia Hotels Guide - Best Cave Hotels Turkey | Balloon Tour Hotels | Patina Cappadocia
-    {% elif LANGUAGE_CODE == 'de' %}
-        Kappadokien Hotels Reiseführer - Beste Höhlenhotels Türkei | Ballonfahrt Hotels | Patina Cappadocia
-    {% elif LANGUAGE_CODE == 'fr' %}
-        Guide Hôtels Cappadoce - Meilleurs Hôtels Troglodytes Turquie | Tours Montgolfière | Patina Cappadocia
-    {% elif LANGUAGE_CODE == 'es' %}
-        Guía Hoteles Capadocia - Mejores Hoteles Cueva Turquía | Tours Globo | Patina Cappadocia
-    {% elif LANGUAGE_CODE == 'ru' %}
-        Путеводитель Отели Каппадокия - Лучшие Пещерные Отели Турции | Туры Воздушный Шар | Patina Cappadocia
-    {% elif LANGUAGE_CODE == 'ar' %}
-        دليل فنادق كابادوكيا - أفضل الفنادق الكهفية تركيا | جولات المنطاد | Patina Cappadocia
-    {% else %}
-        Cappadocia Hotels Guide - Best Cave Hotels Turkey | Patina Cappadocia
-    {% endif %}
-{% endblock %}
 
 {% block extra_head %}
-    <!-- Blog Page Specific Meta Tags -->
-    {% if LANGUAGE_CODE == 'tr' %}
-    <meta name="description" content="⭐ Nevşehir Otelleri Rehberi - En İyi Kapadokya Otelleri | Uçhisar Cave Otelleri | Nevşehir Jakuzili Otel | Nevşehir Otelleri En Yüksek Puan | Mağara Otel Kapadokya | Türk Hamamlı Suit Odalar | Balon Turu Otelleri | Kapadokya Konaklama Rehberi">
-    <meta name="keywords" content="nevşehir otelleri rehberi, kapadokya otelleri rehberi, uçhisar otelleri, nevşehir jakuzili otel, nevşehir otelleri en yüksek puan, nevşehir cave oteller, uçhisar cave otelleri, kapadokya jakuzili oteller, nevşehir butik otel, uçhisar butik otelleri, nevşehir mağara otel, nevşehir balayı otelleri, uçhisar jakuzili oteller, kapadokya otelleri uçhisar, nevşehir konaklama, kapadokya rehber, balon turu otelleri, türk hamamlı oteller, kapadokya turizm rehberi">
-    {% elif LANGUAGE_CODE == 'en' %}
-    <meta name="description" content="⭐ Complete Cappadocia Hotels Guide - Best Cave Hotels Turkey | Balloon Tour Hotels | Turkish Bath Suite Rooms | Luxury Cave Accommodations | Cappadocia Travel Guide | Best Hotels in Cappadocia | Nevşehir Hotels | Uçhisar Hotels | Göreme Hotels">
-    <meta name="keywords" content="cappadocia hotels guide, cave hotels turkey, cappadocia travel guide, balloon tour hotels, turkish bath hotels, luxury cave hotels, nevşehir hotels, uçhisar hotels, göreme hotels, cappadocia accommodation, best hotels cappadocia, cappadocia tourism, cave suite turkey, jacuzzi hotels cappadocia, honeymoon hotels cappadocia, fairy chimney hotels, cappadocia boutique hotels">
-    {% elif LANGUAGE_CODE == 'de' %}
-    <meta name="description" content="⭐ Kompletter Kappadokien Hotels Reiseführer - Beste Höhlenhotels Türkei | Ballonfahrt Hotels | Türkisches Bad Suiten | Luxus Höhlenhotels | Kappadokien Reiseführer | Beste Hotels Kappadokien | Nevşehir Hotels | Uçhisar Hotels | Göreme Hotels">
-    <meta name="keywords" content="kappadokien hotels reiseführer, höhlenhotels türkei, kappadokien reiseführer, ballonfahrt hotels, türkisches bad hotels, luxus höhlenhotels, nevşehir hotels, uçhisar hotels, göreme hotels, kappadokien unterkünfte, beste hotels kappadokien, kappadokien tourismus, höhlen suite türkei, jacuzzi hotels kappadokien, flitterwochen hotels kappadokien, feenkamin hotels">
-    {% elif LANGUAGE_CODE == 'fr' %}
-    <meta name="description" content="⭐ Guide Complet Hôtels Cappadoce - Meilleurs Hôtels Troglodytes Turquie | Tours Montgolfière | Suites Bain Turc | Hôtels Troglodytes Luxe | Guide Voyage Cappadoce | Meilleurs Hôtels Cappadoce | Hôtels Nevşehir | Hôtels Uçhisar | Hôtels Göreme">
-    <meta name="keywords" content="guide hôtels cappadoce, hôtels troglodytes turquie, guide voyage cappadoce, hôtels montgolfière, bain turc hôtels, hôtels troglodytes luxe, hôtels nevşehir, hôtels uçhisar, hôtels göreme, hébergement cappadoce, meilleurs hôtels cappadoce, tourisme cappadoce, suite troglodyte turquie, hôtels jacuzzi cappadoce">
-    {% elif LANGUAGE_CODE == 'es' %}
-    <meta name="description" content="⭐ Guía Completa Hoteles Capadocia - Mejores Hoteles Cueva Turquía | Tours Globo | Suites Baño Turco | Hoteles Cueva Lujo | Guía Viaje Capadocia | Mejores Hoteles Capadocia | Hoteles Nevşehir | Hoteles Uçhisar | Hoteles Göreme">
-    <meta name="keywords" content="guía hoteles capadocia, hoteles cueva turquía, guía viaje capadocia, hoteles globo, baño turco hoteles, hoteles cueva lujo, hoteles nevşehir, hoteles uçhisar, hoteles göreme, alojamiento capadocia, mejores hoteles capadocia, turismo capadocia, suite cueva turquía, hoteles jacuzzi capadocia">
-    {% elif LANGUAGE_CODE == 'ru' %}
-    <meta name="description" content="⭐ Полный Путеводитель Отели Каппадокия - Лучшие Пещерные Отели Турции | Туры Воздушный Шар | Люксы Турецкая Баня | Роскошные Пещерные Отели | Путеводитель Каппадокия | Лучшие Отели Каппадокия | Отели Невшехир | Отели Учхисар | Отели Гёреме">
-    <meta name="keywords" content="путеводитель отели каппадокия, пещерные отели турция, путеводитель каппадокия, отели воздушный шар, турецкая баня отели, роскошные пещерные отели, отели невшехир, отели учхисар, отели гёреме, размещение каппадокия, лучшие отели каппадокия, туризм каппадокия, пещерный люкс турция, отели джакузи каппадокия">
-    {% elif LANGUAGE_CODE == 'ar' %}
-    <meta name="description" content="⭐ دليل شامل فنادق كابادوكيا - أفضل الفنادق الكهفية تركيا | جولات المنطاد | أجنحة حمام تركي | فنادق كهفية فاخرة | دليل سفر كابادوكيا | أفضل فنادق كابادوكيا | فنادق نوشهر | فنادق أوتشهيسار | فنادق جوريمي">
-    <meta name="keywords" content="دليل فنادق كابادوكيا، فنادق كهفية تركيا، دليل سفر كابادوكيا، فنادق المنطاد، حمام تركي فنادق، فنادق كهفية فاخرة، فنادق نوشهر، فنادق أوتشهيسار، فنادق جوريمي، إقامة كابادوكيا، أفضل فنادق كابادوكيا، سياحة كابادوكيا، جناح كهفي تركيا، فنادق جاكوزي كابادوكيا">
-    {% endif %}
-    
-    <!-- Open Graph for Blog -->
-    {% if LANGUAGE_CODE == 'tr' %}
-    <meta property="og:title" content="Nevşehir Otelleri Rehberi - En İyi Kapadokya Otelleri | Patina Cappadocia">
-    <meta property="og:description" content="Kapadokya'nın en kapsamlı otel rehberi. Cave oteller, jakuzili odalar, balon turu otelleri ve daha fazlası hakkında detaylı bilgiler.">
-    {% elif LANGUAGE_CODE == 'en' %}
-    <meta property="og:title" content="Complete Cappadocia Hotels Guide - Best Cave Hotels | Patina Cappadocia">
-    <meta property="og:description" content="The most comprehensive hotel guide for Cappadocia. Detailed information about cave hotels, jacuzzi rooms, balloon tour hotels and more.">
-    {% endif %}
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="{{ request.build_absolute_uri }}">
-    
     <!-- Structured Data for Blog -->
     <script type="application/ld+json">
     {
@@ -377,7 +323,7 @@
                         <div class="sidebar_widget cta_widget">
                             <h4>{% trans "Book Turkey Hotel Experience" %}</h4>
                             <p>{% trans "Experience authentic cave hotel with Turkish hamam suite - unique in Turkey!" %}</p>
-                            <a href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" class="cta_btn">
+                            <a href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" rel="noopener" class="cta_btn">
                                 {% trans "Book Now" %}
                             </a>
                         </div>

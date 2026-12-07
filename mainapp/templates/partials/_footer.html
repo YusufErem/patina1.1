@@ -12,7 +12,7 @@
                             {% trans "İletişim" %}
                         </h3>
                         <ul class="address_line">
-                            <li>{% trans "Göreme, Nevşehir, Türkiye" %}</li>
+                            <li>{% trans "Uçhisar, Nevşehir, Türkiye" %}</li>
                             <li><a href="tel:+90-384-219-3837">+90 384 219 38 37</a></li>
                             <li><a href="tel:+90-542-468-50-50">+90 542 468 50 50</a></li>
                             <li><a href="mailto:info@patinacappadocia.com">info@patinacappadocia.com</a></li>
@@ -41,8 +41,8 @@
                             {% trans "Sosyal Medya" %}
                         </h3>
                         <ul class="social_links">
-                            <li><a href="https://www.facebook.com/people/Patina-Cappadocia/61568159080036/?_rdr" target="_blank" rel="noopener noreferrer" title="{% trans 'Facebook' %}"><i class="fab fa-facebook"></i></a></li>
-                            <li><a href="https://www.instagram.com/patinacappadocia/" target="_blank" rel="noopener noreferrer" title="{% trans 'Instagram' %}"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="https://www.facebook.com/people/Patina-Cappadocia/61568159080036/?_rdr" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a></li>
+                            <li><a href="https://www.instagram.com/patinacappadocia/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
                         </ul>
                     </div>
                 </div>
@@ -71,6 +71,11 @@
             <div class="footer_border"></div>
             <div class="row">
                 <div class="col-xl-12">
+                    {% if seo.alternates %}
+                    <nav class="footer-langs" aria-label="{% trans 'Dil seçin' %}">
+                        {% for alt in seo.alternates %}<a href="{{ alt.url }}" hreflang="{{ alt.code }}" lang="{{ alt.code }}"{% if alt.code == LANGUAGE_CODE %} aria-current="true"{% endif %}>{% get_language_info for alt.code as li %}{{ li.name_local|capfirst }}</a>{% endfor %}
+                    </nav>
+                    {% endif %}
                     <p class="copy_right text-center">
                         {% trans "Copyright" %} &copy; {% now "Y" %} {% trans "Tüm hakları saklıdır" %} | Patina Cappadocia
                     </p>

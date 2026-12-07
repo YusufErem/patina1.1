@@ -31,11 +31,24 @@ from django.contrib.staticfiles.storage import staticfiles_storage
 from django.views.static import serve
 import os
 
+SITEMAP_PAGES = ['index', 'rooms', 'virtual_tour', 'about', 'reviews', 'blog', 'contact']
+
+
 @cache_page(60 * 15)  # Cache for 15 minutes
 def sitemap_view(request):
-    response = render(request, 'sitemap.xml', {
-        'request': request,
-    })
+    """Her sayfa x her dil; her girdide diğer dillerdeki karşılıkları (hreflang) da var."""
+    from django.urls import reverse
+    from mainapp import seo
+
+    entries = []
+    for name in SITEMAP_PAGES:
+        alternates = []
+        for code, _name in settings.LANGUAGES:
+            with translation.override(code):
+                alternates.append((code, seo.absolute(reverse(name))))
+        x_default = dict(alternates)[seo.X_DEFAULT_LANGUAGE]
+        entries += [{'loc': url, 'alternates': alternates, 'x_default': x_default} for _code, url in alternates]
+    response = render(request, 'sitemap.xml', {'entries': entries})
     response['Content-Type'] = 'application/xml; charset=utf-8'
     return response
 
@@ -60,6 +73,16 @@ def custom_500(request, exception=None):
     return render(request, '404.html', {
         'LANGUAGE_CODE': current_language,
     }, status=500)
+
+def llms_txt_view(request):
+    """/llms.txt: yapay zekâ asistanları için kısa site özeti (llmstxt.org biçimi)."""
+    from mainapp.models import RoomCategory
+    from mainapp import seo
+    rooms = RoomCategory.objects.filter(is_active=True).order_by('display_order').values_list('name_en', flat=True)
+    response = render(request, 'llms.txt', {'rooms': list(rooms), 'site_url': seo.absolute('')})
+    response['Content-Type'] = 'text/plain; charset=utf-8'
+    return response
+
 
 # Favicon view - serve patina_logo.png
 def favicon_view(request):
@@ -88,6 +111,7 @@ urlpatterns = [
     path('i18n/', include('django.conf.urls.i18n')),
     path('robots.txt', TemplateView.as_view(template_name="robots.txt", content_type="text/plain")),
     path('sitemap.xml', sitemap_view, name='sitemap'),
+    path('llms.txt', llms_txt_view, name='llms_txt'),
 ]
 
 # Static ve media dosyaları için development modunda

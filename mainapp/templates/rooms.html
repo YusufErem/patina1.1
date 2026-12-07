@@ -3,7 +3,6 @@
 {% load i18n %}
 {% load media_thumbs %}
 
-{% block title %}{% trans "Patina Cappadocia Rooms - Turkey Cave Hotels | Turkish Bath Suites | All Room Types" %}{% endblock %}
 
 {% block content %}
 <div class="rooms_page">
@@ -124,7 +123,7 @@
                             {% endif %}
 
                             <div class="room_booking">
-                                <a href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" class="btn btn-primary">{% trans "Rezervasyon Yap" %}</a>
+                                <a href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" rel="noopener" class="btn btn-primary">{% trans "Rezervasyon Yap" %}</a>
                                 {% if room.tour_node %}
                                 <a href="{% url 'virtual_tour' %}#{{ room.tour_node }}" class="vt-btn vt-btn--outline">
                                     <i class="fa-solid fa-street-view" aria-hidden="true"></i>{% trans "360° Gez" %}

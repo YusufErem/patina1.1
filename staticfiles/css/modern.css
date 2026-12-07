@@ -827,6 +827,36 @@ html { scroll-behavior: smooth; }
     .vt-stat span { font-size: .6rem; letter-spacing: .08em; }
 }
 
+/* ---------- Erişilebilirlik: içeriğe geç linki ---------- */
+.skip-link {
+    position: absolute;
+    left: 12px;
+    top: -60px;
+    z-index: 2000;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #fff;
+    color: #1d1a16;
+    font-weight: 700;
+    text-decoration: none;
+    transition: top .2s ease;
+}
+.skip-link:focus { top: 12px; color: #1d1a16; }
+
+/* ---------- Footer dil linkleri ---------- */
+.footer-langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin: 0 0 18px; }
+.footer-langs a { color: rgba(255, 255, 255, .62); font-size: .88rem; text-decoration: none; }
+.footer-langs a:hover, .footer-langs a:focus, .footer-langs a[aria-current] { color: #fff; }
+
+/* ---------- Tur sayfası: açıklama ---------- */
+.vt-about { padding: 72px 0 84px; background: var(--night-2); color: var(--cream); }
+.vt-about .container { max-width: 860px; }
+.vt-about h2 { margin: 12px 0 18px; font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 600; color: #fff; }
+.vt-about p { color: rgba(243, 237, 226, .78); font-size: 1.05rem; line-height: 1.8; }
+.vt-about__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.vt-about .vt-btn--outline { border-color: rgba(255, 255, 255, .4); color: #fff; }
+.vt-about .vt-btn--outline:hover { background: #fff; color: #1d1a16; }
+
 /* ---------- Hareket azaltma ---------- */
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }

@@ -2,7 +2,6 @@
 {% load static %}
 {% load i18n %}
 
-{% block title %}{% trans "Patina Cappadocia Yorumları - Misafir Değerlendirmeleri" %}{% endblock %}
 
 {% block content %}
 <div class="reviews_page">
@@ -97,7 +96,7 @@
                     {% endif %}
                     {% if review.author_url %}
                     <div class="review_footer_full">
-                        <a href="{{ review.author_url }}" target="_blank" class="review_link">
+                        <a href="{{ review.author_url }}" target="_blank" rel="noopener" class="review_link">
                             <i class="fab fa-google"></i> {% trans "Google'da Görüntüle" %}
                         </a>
                     </div>

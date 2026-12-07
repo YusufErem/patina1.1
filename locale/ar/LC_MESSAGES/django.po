@@ -1254,3 +1254,91 @@ msgstr "جميع المراجعات"
 #: 360 sanal tur
 msgid "%(name)s Detayları"
 msgstr "تفاصيل %(name)s"
+
+#: 360 sanal tur
+msgid "Uçhisar'da Butik Mağara Otel"
+msgstr "فندق كهفي بوتيك في أوتشيسار"
+
+#: 360 sanal tur
+msgid "Uçhisar Kalesi'nin eteğinde butik mağara otel. Jakuzili ve Türk hamamlı odalar, balon manzaralı teras. Odalarımızı 360° sanal turla gezin."
+msgstr "فندق كهفي بوتيك عند سفح قلعة أوتشيسار. غرف مع جاكوزي أو حمام تركي وتراس يطل على المناطيد. تجوّل في غرفنا عبر جولة افتراضية 360°."
+
+#: 360 sanal tur
+msgid "Mağara Odalar ve Jakuzili Süitler"
+msgstr "غرف كهفية وأجنحة مع جاكوزي"
+
+#: 360 sanal tur
+msgid "Superior, jakuzili ve Türk hamamlı mağara odalarımızı keşfedin. Balon ve vadi manzaralı 7 oda tipini fotoğraflar ve 360° turla inceleyin."
+msgstr "اكتشف غرفنا الكهفية من فئة سوبيريور ومع جاكوزي أو حمام تركي. 7 أنواع غرف بإطلالة على المناطيد والوادي بالصور وبجولة 360°."
+
+#: 360 sanal tur
+msgid "Patina Cappadocia'yı gelmeden gezin: kuşbakışı görünüm, giriş, resepsiyon, teras ve 7 oda tipi 360° sanal turda. Sürükleyin, keşfedin."
+msgstr "تجوّل في باتينا كابادوكيا قبل وصولك: منظر جوي والمدخل والاستقبال والتراس و7 أنواع غرف في جولة افتراضية 360°."
+
+#: 360 sanal tur
+msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi, misafirperverliğimizi ve Kapadokya'daki konumumuzu tanıyın."
+msgstr "تعرّف على فندقنا الكهفي البوتيكي في أوتشيسار، حيث يلتقي الحجر التاريخي بالراحة العصرية، وعلى كرم ضيافتنا وموقعنا في كابادوكيا."
+
+#: 360 sanal tur
+msgid "Misafirlerimizin Patina Cappadocia deneyimleri ve Google yorumları: odalar, hizmet ve Uçhisar'da konaklama hakkında gerçek görüşler."
+msgstr "تجارب ضيوفنا في باتينا كابادوكيا ومراجعاتهم على Google: آراء حقيقية حول الغرف والخدمة والإقامة في أوتشيسار."
+
+#: 360 sanal tur
+msgid "İletişim ve Konum"
+msgstr "التواصل والموقع"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia iletişim bilgileri: telefon, WhatsApp, e-posta ve Uçhisar'daki konumumuz. Rezervasyon ve sorularınız için bize ulaşın."
+msgstr "معلومات التواصل مع باتينا كابادوكيا: الهاتف وواتساب والبريد الإلكتروني وموقعنا في أوتشيسار. تواصل معنا للحجز والاستفسارات."
+
+#: 360 sanal tur
+msgid "Kapadokya Otel ve Gezi Rehberi"
+msgstr "دليل الفنادق والسفر في كابادوكيا"
+
+#: 360 sanal tur
+msgid "Kapadokya gezi rehberi: balon turu, vadi yürüyüşleri, peri bacaları ve Uçhisar, Göreme çevresinde konaklama önerileri ile yerel ipuçları."
+msgstr "دليل السفر إلى كابادوكيا: رحلات المنطاد والمشي في الوديان والمداخن الخيالية وأماكن الإقامة حول أوتشيسار وغوريمه ونصائح محلية."
+
+#: 360 sanal tur
+msgid "Sayfa Bulunamadı"
+msgstr "الصفحة غير موجودة"
+
+#: 360 sanal tur
+msgid "Dil seçin"
+msgstr "اختر اللغة"
+
+#: 360 sanal tur
+msgid "Menü"
+msgstr "القائمة"
+
+#: 360 sanal tur
+msgid "İçeriğe geç"
+msgstr "انتقل إلى المحتوى"
+
+#: 360 sanal tur
+msgid "Uçhisar, Nevşehir, Türkiye"
+msgstr "أوتشيسار، نوشهر، تركيا"
+
+#: 360 sanal tur
+msgid "Otelimizi 360° Gezin"
+msgstr "تجوّل في فندقنا بزاوية 360°"
+
+#: 360 sanal tur
+msgid "Sanal turumuz otelimizi 30 farklı noktadan 360° gösteriyor: kuşbakışı görünümde Uçhisar Kalesi'nin hemen yanındaki konumumuzu, ardından girişi, resepsiyonu, balon manzaralı terasımızı ve otoparkı görebilirsiniz. Odalar bölümünde Superior odadan Türk hamamlı mağara odaya, jakuzili süitlerden vadi manzaralı odaya kadar yedi oda tipinin içini ve banyolarını gezebilirsiniz."
+msgstr "تعرض جولتنا الافتراضية الفندق بزاوية 360° من 30 نقطة مختلفة: يُظهر المنظر الجوي موقعنا بجوار قلعة أوتشيسار مباشرة، ثم المدخل والاستقبال والتراس المطل على المناطيد وموقف السيارات. وفي قسم الغرف يمكنك الدخول إلى أنواع الغرف السبعة وحماماتها، من غرفة سوبيريور والغرفة الكهفية مع الحمام التركي إلى الأجنحة مع الجاكوزي والغرفة المطلة على الوادي."
+
+#: 360 sanal tur
+msgid "Alanlar arasında geçmek için yukarıdaki sahne çubuğuna ya da turdaki noktalara tıklayın, etrafınıza bakmak için sürükleyin. Beğendiğiniz odayı seçtikten sonra rezervasyonunuzu doğrudan yapabilirsiniz."
+msgstr "انقر على شريط المشاهد أعلاه أو على النقاط داخل الجولة للتنقل بين المساحات، واسحب للنظر حولك. وبعد اختيار غرفتك يمكنك الحجز مباشرة."
+
+#: 360 sanal tur
+msgid "Odaları İncele"
+msgstr "عرض الغرف"
+
+#: 360 sanal tur
+msgid "Uçhisar Kalesi'nin eteğinde butik mağara otel: jakuzili ve Türk hamamlı odalar, balon manzaralı teras ve 360° sanal tur."
+msgstr "فندق كهفي بوتيك عند سفح قلعة أوتشيسار: غرف مع جاكوزي أو حمام تركي، وتراس يطل على المناطيد، وجولة افتراضية 360°."
+
+#: 360 sanal tur
+msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
+msgstr "تعرّف على فندقنا الكهفي البوتيكي في أوتشيسار، حيث يلتقي الحجر التاريخي بالراحة العصرية، وعلى كرم ضيافتنا."

@@ -52,6 +52,8 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'mainapp.middleware.CanonicalHostMiddleware',
+    'mainapp.middleware.SecurityHeadersMiddleware',
     'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.locale.LocaleMiddleware',
@@ -78,6 +80,7 @@ TEMPLATES = [
                 'django.contrib.messages.context_processors.messages',
                 'mainapp.context_processors.google_reviews_context',
                 'mainapp.context_processors.virtual_tour_context',
+                'mainapp.context_processors.seo_context',
             ],
         },
     },
@@ -176,17 +179,8 @@ else:
 SECURE_BROWSER_XSS_FILTER = True
 SECURE_CONTENT_TYPE_NOSNIFF = True
 
-# Content Security Policy (disabled in development for easier debugging)
-if not DEBUG:
-    SECURE_CONTENT_SECURITY_POLICY = {
-        'default-src': ("'self'",),
-        'script-src': ("'self'", "https://cdn.jsdelivr.net", "https://code.jquery.com", "https://www.googletagmanager.com", "https://www.google-analytics.com"),
-        'style-src': ("'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net", "https://fonts.googleapis.com"),
-        'font-src': ("'self'", "https://fonts.gstatic.com", "data:"),
-        'img-src': ("'self'", "data:", "https:", "blob:"),
-        'connect-src': ("'self'", "https:", "wss:"),
-        'frame-ancestors': ("'none'",),
-    }
+# Content-Security-Policy ve Permissions-Policy başlıkları mainapp/middleware.py içinde ekleniyor.
+# (Eski SECURE_CONTENT_SECURITY_POLICY ayarı Django 4.2'de hiç uygulanmıyordu; kaldırıldı.)
 
 X_FRAME_OPTIONS = 'DENY'
 
@@ -266,3 +260,6 @@ GOOGLE_REVIEW_URL = 'https://g.page/r/CRvHwSQUxJ7CEBE/review'
 GOOGLE_REVIEWS_FLOOR = int(os.environ.get('GOOGLE_REVIEWS_FLOOR', '180'))
 # Yapılandırılmış veride (JSON-LD) kullanılan Google puanı; Google'daki puan değişirse güncelleyin.
 GOOGLE_RATING = os.environ.get('GOOGLE_RATING', '4.9')
+
+# Sitenin tek resmi adresi (canonical, hreflang, sitemap, og:url bu adresle üretilir; www buraya yönlenir)
+SITE_URL = os.environ.get('SITE_URL', 'https://patinacappadocia.com')

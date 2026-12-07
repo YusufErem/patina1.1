@@ -3,7 +3,6 @@
 {% load i18n %}
 {% load media_thumbs %}
 
-{% block title %}{% trans "360° Sanal Tur" %} - Patina Cappadocia{% endblock %}
 
 {% block body_class %}page-virtual-tour{% endblock %}
 
@@ -43,6 +42,19 @@
             <i class="fa-regular fa-calendar-check" aria-hidden="true"></i><span>{% trans "Rezervasyon Yap" %}</span>
         </a>
     </nav>
+</section>
+
+<section class="vt-about">
+    <div class="container">
+        <span class="vt-eyebrow"><i class="fa-solid fa-street-view" aria-hidden="true"></i> {% trans "360° Sanal Tur" %}</span>
+        <h2>{% trans "Otelimizi 360° Gezin" %}</h2>
+        <p>{% trans "Sanal turumuz otelimizi 30 farklı noktadan 360° gösteriyor: kuşbakışı görünümde Uçhisar Kalesi'nin hemen yanındaki konumumuzu, ardından girişi, resepsiyonu, balon manzaralı terasımızı ve otoparkı görebilirsiniz. Odalar bölümünde Superior odadan Türk hamamlı mağara odaya, jakuzili süitlerden vadi manzaralı odaya kadar yedi oda tipinin içini ve banyolarını gezebilirsiniz." %}</p>
+        <p>{% trans "Alanlar arasında geçmek için yukarıdaki sahne çubuğuna ya da turdaki noktalara tıklayın, etrafınıza bakmak için sürükleyin. Beğendiğiniz odayı seçtikten sonra rezervasyonunuzu doğrudan yapabilirsiniz." %}</p>
+        <div class="vt-about__actions">
+            <a class="vt-btn vt-btn--gold" href="https://www.reseliva.com/booknow/patina-cappadocia/" target="_blank" rel="noopener"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i>{% trans "Rezervasyon Yap" %}</a>
+            <a class="vt-btn vt-btn--outline" href="{% url 'rooms' %}">{% trans "Odaları İncele" %}</a>
+        </div>
+    </div>
 </section>
 {% endblock %}
 

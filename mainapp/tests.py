@@ -263,15 +263,17 @@ class SeoTests(SiteTestCase):
         self.assertEqual(response.status_code, 404)
         self.assertIn('content="noindex, follow"', response.content.decode())
 
-    def test_cdn_assets_have_integrity(self):
-        head_and_body = re.sub(r'<!--.*?-->', '', self.get('index'), flags=re.S)
-        cdn = r'https://(?:cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|code\.jquery\.com)/'
-        tags = re.findall(rf'<script\b[^>]*src="{cdn}[^>]*>', head_and_body)
-        tags += [t for t in re.findall(rf'<link\b[^>]*href="{cdn}[^>]*>', head_and_body) if 'stylesheet' in t]
-        self.assertGreaterEqual(len(tags), 9)
-        for tag in tags:
-            self.assertIn('integrity="sha384-', tag)
-            self.assertIn('crossorigin="anonymous"', tag)
+    def test_no_third_party_cdn_assets(self):
+        """jQuery, Bootstrap, Swiper, Owl ve Font Awesome kendi sunucumuzdan gelmeli (CDN takılmaları sayfayı bekletiyordu)."""
+        html = re.sub(r'<!--.*?-->', '', self.get('index'), flags=re.S)
+        for host in ('cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'code.jquery.com', 'fonts.googleapis.com'):
+            self.assertNotIn(host, html)
+        for asset in ('vendor/jquery/jquery-3.6.0.min.js', 'vendor/bootstrap/bootstrap.min.css',
+                      'vendor/bootstrap/bootstrap.bundle.min.js', 'vendor/swiper/swiper-bundle.min.js',
+                      'vendor/owl.carousel/owl.carousel.min.js', 'vendor/fontawesome/css/all.min.css',
+                      'vendor/fontawesome/webfonts/fa-solid-900.woff2', 'vendor/fontawesome/webfonts/fa-brands-400.woff2'):
+            self.assertIn(asset.split('/webfonts/')[0] if 'webfonts' in asset else asset, html if 'webfonts' not in asset else asset)
+            self.assertTrue(finders.find(asset), asset)
 
 
 class ConsentTests(SiteTestCase):
@@ -458,6 +460,20 @@ class StaticAndTemplateTests(TestCase):
         for path in root.rglob('*.html'):
             with self.subTest(template=path.name):
                 get_template(str(path.relative_to(root)))
+
+    def test_fonts_are_self_hosted(self):
+        """Google Fonts sunucusuna bağlanılmamalı (takılma + KVKK/GDPR); yerel font dosyaları mevcut olmalı."""
+        html = self.client.get('/tr/').content.decode()
+        self.assertNotIn('fonts.googleapis.com', html)
+        self.assertNotIn('fonts.gstatic.com', html)
+        self.assertIn('css/fonts.css', html)
+        css_path = finders.find('css/fonts.css')
+        css = Path(css_path).read_text(encoding='utf-8')
+        self.assertNotIn('fonts.gstatic.com', css)
+        fonts = re.findall(r'url\(\.\./(fonts/google/[\w.-]+\.woff2)\)', css)
+        self.assertGreaterEqual(len(fonts), 8)
+        for font in fonts:
+            self.assertTrue(finders.find(font), font)
 
     def test_static_references_exist(self):
         """Şablonlardaki {% static %} yolları gerçekten var mı (yorum satırları hariç)."""

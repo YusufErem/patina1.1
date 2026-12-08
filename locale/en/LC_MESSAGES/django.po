@@ -1388,3 +1388,31 @@ msgstr "Boutique cave hotel at the foot of Uçhisar Castle: rooms with jacuzzi o
 #: 360 sanal tur
 msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
 msgstr "Get to know our boutique cave hotel in Uçhisar, where historic stonework meets modern comfort, and our hospitality."
+
+#: 360 sanal tur
+msgid "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir."
+msgstr "We use cookies that are necessary for our site to work. Cookies for visit statistics and advertising measurement are only activated with your consent."
+
+#: 360 sanal tur
+msgid "Ayrıntılar"
+msgstr "Details"
+
+#: 360 sanal tur
+msgid "Reddet"
+msgstr "Reject"
+
+#: 360 sanal tur
+msgid "Kabul Et"
+msgstr "Accept"
+
+#: 360 sanal tur
+msgid "Çerez Tercihleri"
+msgstr "Cookie Settings"
+
+#: 360 sanal tur
+msgid "Gizlilik ve Çerez Politikası"
+msgstr "Privacy & Cookie Policy"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
+msgstr "Which personal data and cookies the Patina Cappadocia website uses and why, your rights under KVKK and GDPR, and your cookie settings."

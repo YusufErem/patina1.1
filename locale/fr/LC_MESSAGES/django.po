@@ -1386,3 +1386,31 @@ msgstr "Hôtel troglodyte de charme au pied du château d'Uçhisar : chambres av
 #: 360 sanal tur
 msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
 msgstr "Découvrez notre hôtel troglodyte de charme à Uçhisar, où la pierre historique rencontre le confort moderne."
+
+#: 360 sanal tur
+msgid "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir."
+msgstr "Nous utilisons les cookies nécessaires au fonctionnement de notre site. Les cookies de statistiques de visite et de mesure publicitaire ne sont activés qu'avec votre accord."
+
+#: 360 sanal tur
+msgid "Ayrıntılar"
+msgstr "En savoir plus"
+
+#: 360 sanal tur
+msgid "Reddet"
+msgstr "Refuser"
+
+#: 360 sanal tur
+msgid "Kabul Et"
+msgstr "Accepter"
+
+#: 360 sanal tur
+msgid "Çerez Tercihleri"
+msgstr "Paramètres des cookies"
+
+#: 360 sanal tur
+msgid "Gizlilik ve Çerez Politikası"
+msgstr "Politique de confidentialité et cookies"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
+msgstr "Quelles données personnelles et quels cookies le site de Patina Cappadocia utilise et pourquoi, vos droits (KVKK, RGPD) et vos préférences de cookies."

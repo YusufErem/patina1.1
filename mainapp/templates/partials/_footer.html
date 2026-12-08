@@ -76,6 +76,10 @@
                         {% for alt in seo.alternates %}<a href="{{ alt.url }}" hreflang="{{ alt.code }}" lang="{{ alt.code }}"{% if alt.code == LANGUAGE_CODE %} aria-current="true"{% endif %}>{% get_language_info for alt.code as li %}{{ li.name_local|capfirst }}</a>{% endfor %}
                     </nav>
                     {% endif %}
+                    <p class="footer-legal text-center">
+                        <a href="{% url 'privacy' %}">{% trans "Gizlilik ve Çerez Politikası" %}</a>
+                        <a href="#" data-cookie-settings>{% trans "Çerez Tercihleri" %}</a>
+                    </p>
                     <p class="copy_right text-center">
                         {% trans "Copyright" %} &copy; {% now "Y" %} {% trans "Tüm hakları saklıdır" %} | Patina Cappadocia
                     </p>

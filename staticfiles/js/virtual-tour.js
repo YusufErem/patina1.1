@@ -51,11 +51,21 @@
             rail.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
         }
 
+        var trackArea = root.classList.contains('vt-page') ? 'tour_page' : 'home';
+
+        function track(name) {
+            if (typeof window.patinaTrack === 'function') {
+                window.patinaTrack(name, { tour_location: trackArea, scene: current });
+            }
+        }
+
         function load(node) {
+            var changed = node && NODE_RE.test(node) && node !== current;
             if (node && NODE_RE.test(node)) { current = node; }
             var src = base + '#' + current;
 
             if (!iframe) {
+                track('tour_start');
                 iframe = document.createElement('iframe');
                 iframe.className = 'vt-frame';
                 iframe.title = root.getAttribute('data-iframe-title') || '360°';
@@ -67,6 +77,7 @@
                 root.classList.add('is-active');
             } else {
                 iframe.src = src;
+                if (changed) { track('tour_scene'); }
             }
 
             setActive(current);

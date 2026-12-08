@@ -1348,3 +1348,31 @@ msgstr "Hotel cueva boutique al pie del castillo de Uçhisar: habitaciones con j
 #: 360 sanal tur
 msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
 msgstr "Conozca nuestro hotel cueva boutique en Uçhisar, donde la piedra histórica se une al confort moderno."
+
+#: 360 sanal tur
+msgid "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir."
+msgstr "Utilizamos las cookies necesarias para el funcionamiento de nuestro sitio. Las cookies de estadísticas de visitas y medición publicitaria solo se activan con su consentimiento."
+
+#: 360 sanal tur
+msgid "Ayrıntılar"
+msgstr "Más información"
+
+#: 360 sanal tur
+msgid "Reddet"
+msgstr "Rechazar"
+
+#: 360 sanal tur
+msgid "Kabul Et"
+msgstr "Aceptar"
+
+#: 360 sanal tur
+msgid "Çerez Tercihleri"
+msgstr "Configuración de cookies"
+
+#: 360 sanal tur
+msgid "Gizlilik ve Çerez Politikası"
+msgstr "Política de privacidad y cookies"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
+msgstr "Qué datos personales y cookies utiliza el sitio web de Patina Cappadocia y para qué, sus derechos según la KVKK y el RGPD y sus preferencias de cookies."

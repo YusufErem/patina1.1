@@ -1353,3 +1353,31 @@ msgstr "Бутик-отель в пещерах у крепости Учхиса
 #: 360 sanal tur
 msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
 msgstr "Наш бутик-отель в Учхисаре: историческая каменная архитектура, современный комфорт и гостеприимство."
+
+#: 360 sanal tur
+msgid "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir."
+msgstr "Мы используем файлы cookie, необходимые для работы сайта. Cookie для статистики посещений и измерения рекламы включаются только с вашего согласия."
+
+#: 360 sanal tur
+msgid "Ayrıntılar"
+msgstr "Подробнее"
+
+#: 360 sanal tur
+msgid "Reddet"
+msgstr "Отклонить"
+
+#: 360 sanal tur
+msgid "Kabul Et"
+msgstr "Принять"
+
+#: 360 sanal tur
+msgid "Çerez Tercihleri"
+msgstr "Настройки cookie"
+
+#: 360 sanal tur
+msgid "Gizlilik ve Çerez Politikası"
+msgstr "Политика конфиденциальности и cookie"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
+msgstr "Какие персональные данные и cookie использует сайт Patina Cappadocia и зачем, ваши права по KVKK и GDPR и настройки cookie."

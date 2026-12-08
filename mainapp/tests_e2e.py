@@ -136,10 +136,54 @@ class BrowserTests(StaticLiveServerTestCase):
         self.page.wait_for_url('**/tr/virtual-tour/#node20')
         self.assertEqual(self.tour_frame().evaluate('window.__h')[0], '#node20')
 
+    # --- Çerez onayı ve tıklama ölçümü ----------------------------------------
+
+    def data_layer(self):
+        return self.page.evaluate(
+            'window.dataLayer.filter(x => x && x.length !== undefined).map(x => Array.prototype.slice.call(x).map(String))')
+
+    def consent_updates(self):
+        return [e for e in self.data_layer() if e[:2] == ['consent', 'update']]
+
+    def test_cookie_consent_reject_accept_and_remember(self):
+        self.open('/tr/')
+        self.assertTrue(self.page.is_visible('#cookie-banner'))
+        self.page.click('[data-consent="denied"]')
+        self.assertFalse(self.page.is_visible('#cookie-banner'))
+        self.assertEqual(self.consent_updates()[-1:], [['consent', 'update', '[object Object]']])
+        self.assertEqual(self.page.evaluate("JSON.parse(localStorage.patina_consent).choice"), 'denied')
+        self.assertEqual(self.page.evaluate("dataLayer.filter(x => x[0]==='consent' && x[1]==='update').pop()[2].analytics_storage"), 'denied')
+        self.open('/tr/rooms/')
+        self.assertFalse(self.page.is_visible('#cookie-banner'), 'Karar hatırlanmalı')
+        self.assertEqual(self.consent_updates(), [], 'Ret sonrası onay güncellemesi gönderilmemeli')
+        self.page.click('footer [data-cookie-settings]')
+        self.assertTrue(self.page.is_visible('#cookie-banner'))
+        self.page.click('[data-consent="granted"]')
+        self.open('/tr/')
+        granted = self.page.evaluate("dataLayer.filter(x => x[0]==='consent' && x[1]==='update').map(x => x[2].analytics_storage)")
+        self.assertEqual(granted, ['granted'], 'Kabul sonrası her sayfada onay, config öncesi güncellenmeli')
+        self.assertFalse(self.page.is_visible('#cookie-banner'))
+        self.assertEqual(self.errors, [])
+
+    def test_key_clicks_are_tracked(self):
+        self.open('/tr/')
+        self.page.evaluate("document.addEventListener('click', e => e.preventDefault())")  # yeni sekme açılmasın
+        self.page.click('.hero .vt-btn--gold')           # Rezervasyon (hero)
+        self.page.click('.badges-container .whatsapp-badge')
+        self.page.click('.vt-poster')                      # 360° tur
+        self.page.click('.vt-scene[data-tour-node="node4"]')
+        events = {e[1]: e[2] for e in self.data_layer() if e[0] == 'event'}
+        for name in ('booking_click', 'whatsapp_click', 'tour_start', 'tour_scene'):
+            self.assertIn(name, events)
+        loc = self.page.evaluate("dataLayer.find(x => x[0]==='event' && x[1]==='booking_click')[2].link_location")
+        self.assertEqual(loc, 'hero')
+        scene = self.page.evaluate("dataLayer.find(x => x[0]==='event' && x[1]==='tour_scene')[2].scene")
+        self.assertEqual(scene, 'node4')
+
     # --- Sayfalar, menü, mobil -------------------------------------------------
 
     def test_no_js_errors_on_any_page(self):
-        for path in ('/tr/', '/tr/rooms/', '/tr/reviews/', '/tr/about/', '/tr/contact/', '/tr/blog/', '/tr/virtual-tour/'):
+        for path in ('/tr/', '/tr/rooms/', '/tr/reviews/', '/tr/about/', '/tr/contact/', '/tr/blog/', '/tr/virtual-tour/', '/tr/privacy/'):
             with self.subTest(path=path):
                 self.errors.clear()
                 self.open(path)

@@ -60,6 +60,10 @@ def virtual_tour(request):
     }
     return render(request, 'virtual_tour.html', context)
 
+def privacy(request):
+    """Gizlilik ve çerez politikası (KVKK aydınlatma metni)"""
+    return render(request, 'privacy.html')
+
 def blog(request):
     return render(request, 'blog.html')
 

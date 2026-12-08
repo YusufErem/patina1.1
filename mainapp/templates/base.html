@@ -4,14 +4,27 @@
 <html class="no-js" lang="{{ LANGUAGE_CODE }}">
 
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BBZC3F6HCG"></script>
+    <!-- Google tag (gtag.js) + Consent Mode v2 (KVKK/GDPR): onay verilene kadar analitik ve reklam çerezleri kapalı -->
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', {
+            ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+            analytics_storage: 'denied', wait_for_update: 500
+        });
+        gtag('set', 'ads_data_redaction', true);
+        try {
+            var savedConsent = JSON.parse(localStorage.getItem('patina_consent') || 'null');
+            if (savedConsent && savedConsent.v === 1 && savedConsent.choice === 'granted') {
+                gtag('consent', 'update', {
+                    ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'
+                });
+            }
+        } catch (e) {}
         gtag('js', new Date());
         gtag('config', 'G-BBZC3F6HCG');
     </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BBZC3F6HCG"></script>
 
     {% block extra_head %}{% endblock %}
 
@@ -577,7 +590,7 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="{% static 'css/modern.css' %}?v=1">
+    <link rel="stylesheet" href="{% static 'css/modern.css' %}?v=3">
 </head>
 
 <body class="{% block body_class %}{% endblock %}">
@@ -626,6 +639,16 @@
         </div>
     </div>
 
+    <!-- Çerez onayı (static/js/consent.js gösterir; JS yoksa Google etiketi de çalışmaz) -->
+    <div class="cookie-banner" id="cookie-banner" role="region" aria-label="{% trans 'Çerez Tercihleri' %}" hidden>
+        <p>{% trans "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir." %}
+            <a href="{% url 'privacy' %}">{% trans "Ayrıntılar" %}</a></p>
+        <div class="cookie-banner__actions">
+            <button type="button" class="cookie-btn" data-consent="denied">{% trans "Reddet" %}</button>
+            <button type="button" class="cookie-btn" data-consent="granted">{% trans "Kabul Et" %}</button>
+        </div>
+    </div>
+
     <!-- JS here -->
     <!-- jQuery MUST be loaded first for all other scripts -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha384-vtXRMe3mGCbOeY7l30aIg8H9p3GdeSe4IFlP6G8JMa7o7lXvnz3GFKzPxzJdPfGK" crossorigin="anonymous"></script>
@@ -665,6 +688,7 @@
     <script src="{% static 'js/jquery.validate.min.js' %}"></script>
     <script src="{% static 'js/mail-script.js' %}"></script>
     <script src="{% static 'js/main.js' %}"></script>
+    <script src="{% static 'js/consent.js' %}?v=1"></script>
     {% block extra_js %}{% endblock %}
     <!-- Linkin üzerine gelince sonraki sayfayı önceden indir (destekleyen tarayıcılarda anında açılış) -->
     <script type="speculationrules">

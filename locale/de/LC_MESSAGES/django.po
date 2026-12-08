@@ -1388,3 +1388,31 @@ msgstr "Boutique-Höhlenhotel am Fuße der Burg Uçhisar: Zimmer mit Jacuzzi ode
 #: 360 sanal tur
 msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
 msgstr "Lernen Sie unser Boutique-Höhlenhotel in Uçhisar kennen, wo historisches Mauerwerk auf modernen Komfort trifft."
+
+#: 360 sanal tur
+msgid "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir."
+msgstr "Wir verwenden Cookies, die für den Betrieb unserer Website erforderlich sind. Cookies für Besuchsstatistiken und Werbemessung werden nur mit Ihrer Zustimmung aktiviert."
+
+#: 360 sanal tur
+msgid "Ayrıntılar"
+msgstr "Details"
+
+#: 360 sanal tur
+msgid "Reddet"
+msgstr "Ablehnen"
+
+#: 360 sanal tur
+msgid "Kabul Et"
+msgstr "Akzeptieren"
+
+#: 360 sanal tur
+msgid "Çerez Tercihleri"
+msgstr "Cookie-Einstellungen"
+
+#: 360 sanal tur
+msgid "Gizlilik ve Çerez Politikası"
+msgstr "Datenschutz- & Cookie-Richtlinie"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
+msgstr "Welche personenbezogenen Daten und Cookies die Website von Patina Cappadocia wofür nutzt, Ihre Rechte nach KVKK und DSGVO sowie Ihre Cookie-Einstellungen."

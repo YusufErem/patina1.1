@@ -31,7 +31,7 @@ from django.contrib.staticfiles.storage import staticfiles_storage
 from django.views.static import serve
 import os
 
-SITEMAP_PAGES = ['index', 'rooms', 'virtual_tour', 'about', 'reviews', 'blog', 'contact']
+SITEMAP_PAGES = ['index', 'rooms', 'virtual_tour', 'about', 'reviews', 'blog', 'contact', 'privacy']
 
 
 @cache_page(60 * 15)  # Cache for 15 minutes

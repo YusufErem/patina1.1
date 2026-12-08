@@ -1342,3 +1342,31 @@ msgstr "فندق كهفي بوتيك عند سفح قلعة أوتشيسار: غ
 #: 360 sanal tur
 msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
 msgstr "تعرّف على فندقنا الكهفي البوتيكي في أوتشيسار، حيث يلتقي الحجر التاريخي بالراحة العصرية، وعلى كرم ضيافتنا."
+
+#: 360 sanal tur
+msgid "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir."
+msgstr "نستخدم ملفات تعريف الارتباط الضرورية لعمل موقعنا. أما ملفات إحصاءات الزيارات وقياس الإعلانات فلا تُفعَّل إلا بموافقتك."
+
+#: 360 sanal tur
+msgid "Ayrıntılar"
+msgstr "التفاصيل"
+
+#: 360 sanal tur
+msgid "Reddet"
+msgstr "رفض"
+
+#: 360 sanal tur
+msgid "Kabul Et"
+msgstr "قبول"
+
+#: 360 sanal tur
+msgid "Çerez Tercihleri"
+msgstr "إعدادات ملفات تعريف الارتباط"
+
+#: 360 sanal tur
+msgid "Gizlilik ve Çerez Politikası"
+msgstr "سياسة الخصوصية وملفات تعريف الارتباط"
+
+#: 360 sanal tur
+msgid "Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
+msgstr "ما البيانات الشخصية وملفات تعريف الارتباط التي يستخدمها موقع باتينا كابادوكيا ولماذا، وحقوقك وفق KVKK واللائحة العامة لحماية البيانات، وإعدادات ملفات تعريف الارتباط."

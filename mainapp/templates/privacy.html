@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block content %}
+<section class="legal-page"{% if LANGUAGE_CODE != 'tr' %} lang="en"{% endif %}>
+    <div class="container">
+        {% if LANGUAGE_CODE == 'tr' %}
+        <h1>Gizlilik ve Çerez Politikası</h1>
+        <p class="legal-page__date">Son güncelleme: 8 Aralık 2026</p>
+
+        <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında, patinacappadocia.com web sitesini ziyaret ettiğinizde ve bizimle iletişime geçtiğinizde kişisel verilerinizin nasıl işlendiğini açıklar.</p>
+
+        <h2>1. Veri sorumlusu</h2>
+        <p>Patina Cappadocia — Tekelli, Koyun Yolu Sk. No:19/1, 50240 Uçhisar, Nevşehir, Türkiye<br>
+            E-posta: <a href="mailto:info@patinacappadocia.com">info@patinacappadocia.com</a> · Telefon: <a href="tel:+903842193837">+90 384 219 38 37</a></p>
+
+        <h2>2. İşlenen veriler ve amaçları</h2>
+        <ul>
+            <li><strong>Site kullanımı:</strong> IP adresi, tarayıcı ve cihaz bilgisi, ziyaret edilen sayfalar. Sitenin güvenli ve doğru çalışması için sunucu kayıtlarında tutulur (meşru menfaat).</li>
+            <li><strong>Ziyaret istatistikleri (onayınızla):</strong> Google Analytics ile hangi sayfaların ne kadar ziyaret edildiği, ziyaretçilerin hangi ülke ve kanallardan geldiği gibi bilgiler (açık rıza).</li>
+            <li><strong>Reklam ölçümü (onayınızla):</strong> Google Ads ile reklamlarımızın etkisinin ölçülmesi ve size ilgili reklamların gösterilmesi (açık rıza).</li>
+            <li><strong>İletişim:</strong> WhatsApp, telefon veya e-postayla bize ulaştığınızda paylaştığınız ad, iletişim bilgileri ve mesaj içeriği; talebinizi yanıtlamak ve konaklamanızı planlamak için kullanılır (sözleşmenin kurulması ve ifası).</li>
+            <li><strong>Rezervasyon:</strong> Online rezervasyonlar Reseliva altyapısı üzerinden yapılır. Rezervasyon ve ödeme bilgileriniz Reseliva tarafından işlenir ve Reseliva'nın gizlilik politikasına tabidir.</li>
+        </ul>
+
+        <h2>3. Çerezler</h2>
+        <ul>
+            <li><strong>Zorunlu çerezler</strong> (onay gerekmez): <code>django_language</code> dil tercihinizi, <code>csrftoken</code> güvenliği, <code>sessionid</code> oturumu sağlar. Onay tercihiniz tarayıcınızda (<code>localStorage</code>) saklanır.</li>
+            <li><strong>Analitik çerezler</strong> (yalnızca onayla): Google Analytics (<code>_ga</code>, <code>_ga_*</code>).</li>
+            <li><strong>Reklam çerezleri</strong> (yalnızca onayla): Google Ads ve Google'ın reklam çerezleri (ör. <code>_gcl_*</code>).</li>
+            <li><strong>Gömülü içerikler:</strong> Sayfalarımızda Google Haritalar ve Boost Creative Digital tarafından sunulan 360° sanal tur yer alır. Bu hizmetler kendi çerezlerini kullanabilir.</li>
+        </ul>
+        <p>Onay vermezseniz analitik ve reklam çerezleri yerleştirilmez; Google'a yalnızca çerezsiz, kimliksiz sinyaller gönderilir. Tercihinizi istediğiniz zaman <a href="#" data-cookie-settings>Çerez Tercihleri</a> bağlantısından değiştirebilir, çerezleri tarayıcı ayarlarınızdan silebilirsiniz.</p>
+
+        <h2>4. Verilerin aktarılması</h2>
+        <p>Onayınıza bağlı olarak analitik ve reklam verileri, sunucuları Türkiye dışında (ABD dahil) bulunan Google'a aktarılır. Site, yurt dışında sunucuları bulunan barındırma ve içerik dağıtım hizmeti sağlayıcıları üzerinden yayınlanmaktadır. Rezervasyon verileri Reseliva ile paylaşılır.</p>
+
+        <h2>5. Saklama süresi</h2>
+        <p>Veriler, işlendikleri amaç için gerekli olan süre ve ilgili mevzuatta öngörülen süreler boyunca saklanır; ardından silinir, yok edilir veya anonim hale getirilir.</p>
+
+        <h2>6. Haklarınız</h2>
+        <p>KVKK'nın 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, aktarıldığı üçüncü kişileri öğrenme, işlemeye itiraz etme ve zararın giderilmesini talep etme haklarına sahipsiniz. Başvurularınızı <a href="mailto:info@patinacappadocia.com">info@patinacappadocia.com</a> adresine iletebilirsiniz.</p>
+        {% else %}
+        <h1>Privacy &amp; Cookie Policy</h1>
+        <p class="legal-page__date">Last updated: 8 December 2026</p>
+
+        <p>This policy explains how your personal data is processed when you visit patinacappadocia.com or contact us, in line with the Turkish Personal Data Protection Law No. 6698 (KVKK) and, for visitors from the European Union, the GDPR.</p>
+
+        <h2>1. Data controller</h2>
+        <p>Patina Cappadocia — Tekelli, Koyun Yolu Sk. No:19/1, 50240 Uçhisar, Nevşehir, Türkiye<br>
+            Email: <a href="mailto:info@patinacappadocia.com">info@patinacappadocia.com</a> · Phone: <a href="tel:+903842193837">+90 384 219 38 37</a></p>
+
+        <h2>2. What we process and why</h2>
+        <ul>
+            <li><strong>Using the site:</strong> IP address, browser and device information, pages visited. Kept in server logs so the site runs securely and correctly (legitimate interest).</li>
+            <li><strong>Visit statistics (with your consent):</strong> Google Analytics shows which pages are visited and which countries and channels visitors come from (consent).</li>
+            <li><strong>Advertising measurement (with your consent):</strong> Google Ads measures the effect of our ads and shows you relevant ads (consent).</li>
+            <li><strong>Contact:</strong> when you reach us via WhatsApp, phone or email, the name, contact details and message you share are used to answer you and plan your stay (performance of a contract).</li>
+            <li><strong>Bookings:</strong> online bookings are made through Reseliva. Your booking and payment details are processed by Reseliva and are subject to Reseliva's privacy policy.</li>
+        </ul>
+
+        <h2>3. Cookies</h2>
+        <ul>
+            <li><strong>Essential cookies</strong> (no consent needed): <code>django_language</code> keeps your language, <code>csrftoken</code> provides security, <code>sessionid</code> keeps your session. Your consent choice is stored in your browser (<code>localStorage</code>).</li>
+            <li><strong>Analytics cookies</strong> (only with consent): Google Analytics (<code>_ga</code>, <code>_ga_*</code>).</li>
+            <li><strong>Advertising cookies</strong> (only with consent): Google Ads and Google's advertising cookies (e.g. <code>_gcl_*</code>).</li>
+            <li><strong>Embedded content:</strong> our pages include Google Maps and a 360° virtual tour provided by Boost Creative Digital. These services may set their own cookies.</li>
+        </ul>
+        <p>If you do not consent, no analytics or advertising cookies are set and Google only receives cookieless, anonymous signals. You can change your choice at any time via <a href="#" data-cookie-settings>Cookie Settings</a> and delete cookies in your browser settings.</p>
+
+        <h2>4. Transfers</h2>
+        <p>Subject to your consent, analytics and advertising data are transferred to Google, whose servers are located outside Türkiye (including the United States). The site is served through hosting and content delivery providers with servers abroad. Booking data is shared with Reseliva.</p>
+
+        <h2>5. Retention</h2>
+        <p>Data is kept for as long as needed for the purpose it was collected for and for the periods required by law, after which it is deleted, destroyed or anonymised.</p>
+
+        <h2>6. Your rights</h2>
+        <p>You have the right to learn whether your personal data is processed, request information, ask for correction or deletion, learn which third parties it was shared with, object to processing and claim compensation for damages (KVKK Art. 11; GDPR Art. 15–22). Please send your requests to <a href="mailto:info@patinacappadocia.com">info@patinacappadocia.com</a>.</p>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

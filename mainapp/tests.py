@@ -25,7 +25,7 @@ from .templatetags.media_thumbs import thumb, thumb_relpath
 
 BASE_DIR = Path(settings.BASE_DIR)
 LANGS = [code for code, _name in settings.LANGUAGES]
-PAGES = ['index', 'rooms', 'about', 'contact', 'blog', 'reviews', 'virtual_tour']
+PAGES = ['index', 'rooms', 'about', 'contact', 'blog', 'reviews', 'virtual_tour', 'privacy']
 NODE_RE = re.compile(r'^node\d+$')
 SHIPPED_DB = BASE_DIR / 'db.sqlite3'
 
@@ -38,7 +38,7 @@ NEW_STRINGS = [
     'Misafirlerimiz Ne Diyor?', 'Yorum Yaz', "Google'da Tüm Yorumlar", 'Tüm Yorumlar',
     '%(name)s Detayları', "Uçhisar'da Butik Mağara Otel", 'Mağara Odalar ve Jakuzili Süitler', 'İletişim ve Konum',
     'Kapadokya Otel ve Gezi Rehberi', 'Sayfa Bulunamadı', 'Dil seçin', 'İçeriğe geç', 'Otelimizi 360° Gezin',
-    'Odaları İncele',
+    'Odaları İncele', 'Reddet', 'Kabul Et', 'Çerez Tercihleri', 'Gizlilik ve Çerez Politikası', 'Ayrıntılar',
 ]
 
 
@@ -272,6 +272,35 @@ class SeoTests(SiteTestCase):
         for tag in tags:
             self.assertIn('integrity="sha384-', tag)
             self.assertIn('crossorigin="anonymous"', tag)
+
+
+class ConsentTests(SiteTestCase):
+    def test_consent_defaults_to_denied_before_google_tag(self):
+        html = self.get('index')
+        default = html.index("gtag('consent', 'default'")
+        self.assertLess(default, html.index("gtag('config'"))
+        self.assertLess(default, html.index('googletagmanager.com/gtag/js'))
+        block = html[default:html.index("gtag('config'")]
+        for key in ('ad_storage', 'ad_user_data', 'ad_personalization', 'analytics_storage'):
+            self.assertIn(f"{key}: 'denied'", block)
+
+    def test_banner_and_footer_links(self):
+        for lang in LANGS:
+            with self.subTest(lang=lang):
+                html = self.get('rooms', lang)
+                self.assertIn('id="cookie-banner"', html)
+                self.assertIn('data-consent="denied"', html)
+                self.assertIn('data-consent="granted"', html)
+                self.assertIn(f'href="/{lang}/privacy/"', html)
+                self.assertIn('data-cookie-settings', html)
+                self.assertIn('js/consent.js', html)
+
+    def test_privacy_page_content(self):
+        self.assertIn('KVKK', self.get('privacy', 'tr'))
+        self.assertIn('Kişisel Verilerin Korunması Kanunu', self.get('privacy', 'tr'))
+        en = self.get('privacy', 'de')  # Türkçe dışındaki dillerde İngilizce metin, doğru dil etiketiyle
+        self.assertIn('class="legal-page" lang="en"', en)
+        self.assertIn('GDPR', en)
 
 
 class TranslationTests(TestCase):

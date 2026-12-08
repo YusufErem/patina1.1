@@ -48,6 +48,11 @@ PAGES = {
         _('Kapadokya gezi rehberi: balon turu, vadi yürüyüşleri, peri bacaları ve Uçhisar, Göreme '
           'çevresinde konaklama önerileri ile yerel ipuçları.'),
     ),
+    'privacy': (
+        _('Gizlilik ve Çerez Politikası'),
+        _('Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, '
+          'KVKK kapsamındaki haklarınız ve çerez tercihleriniz.'),
+    ),
 }
 NOT_FOUND_TITLE = _('Sayfa Bulunamadı')
 

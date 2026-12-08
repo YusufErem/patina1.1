@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-12 23:28+0000\n"
+"POT-Creation-Date: 2026-12-08 11:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,13 +18,111 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-# Error Pages
-msgid "Sayfa Bulunamadı - 404"
-msgstr "Página No Encontrada - 404"
+#: mainapp/seo.py:17
+msgid "Uçhisar'da Butik Mağara Otel"
+msgstr "Hotel cueva boutique en Uçhisar"
 
+#: mainapp/seo.py:18
+msgid ""
+"Uçhisar Kalesi'nin eteğinde butik mağara otel: jakuzili ve Türk hamamlı "
+"odalar, balon manzaralı teras ve 360° sanal tur."
+msgstr ""
+"Hotel cueva boutique al pie del castillo de Uçhisar: habitaciones con "
+"jacuzzi o baño turco, terraza con vistas a los globos y tour 360°."
+
+#: mainapp/seo.py:22
+msgid "Mağara Odalar ve Jakuzili Süitler"
+msgstr "Habitaciones cueva y suites con jacuzzi"
+
+#: mainapp/seo.py:23
+msgid ""
+"Superior, jakuzili ve Türk hamamlı mağara odalarımızı keşfedin. Balon ve "
+"vadi manzaralı 7 oda tipini fotoğraflar ve 360° turla inceleyin."
+msgstr "Habitaciones cueva Superior, con jacuzzi o baño turco: 7 tipos con vistas a los globos y al valle, en fotos y en 360°."
+
+#: mainapp/seo.py:27 mainapp/templates/partials/_sliderHome.html:26
+#: mainapp/templates/partials/_virtualTourHome.html:4
+#: mainapp/templates/partials/_virtualTourHome.html:8
+#: mainapp/templates/rooms.html:25 mainapp/templates/virtual_tour.html:10
+#: mainapp/templates/virtual_tour.html:11
+#: mainapp/templates/virtual_tour.html:17
+#: mainapp/templates/virtual_tour.html:49
+msgid "360° Sanal Tur"
+msgstr "Tour virtual 360°"
+
+#: mainapp/seo.py:28
+msgid ""
+"Patina Cappadocia'yı gelmeden gezin: kuşbakışı görünüm, giriş, resepsiyon, "
+"teras ve 7 oda tipi 360° sanal turda. Sürükleyin, keşfedin."
+msgstr ""
+"Recorra Patina Cappadocia antes de llegar: vista aérea, entrada, recepción, "
+"terraza y 7 tipos de habitación en un tour virtual 360°."
+
+#: mainapp/seo.py:32 mainapp/templates/partials/_aboutHome.html:47
+#: mainapp/templates/partials/_aboutHome.html:147
+#: mainapp/templates/partials/_footer.html:32
+#: mainapp/templates/partials/_header.html:18
+#: mainapp/templates/partials/_header.html:56
+msgid "Hakkımızda"
+msgstr "Sobre Nosotros"
+
+#: mainapp/seo.py:33
+msgid ""
+"Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara "
+"otelimizi ve misafirperverliğimizi tanıyın."
+msgstr ""
+"Conozca nuestro hotel cueva boutique en Uçhisar, donde la piedra histórica "
+"se une al confort moderno."
+
+# Reviews
+#: mainapp/seo.py:37 mainapp/templates/partials/_reviews.html:7
+#: mainapp/templates/reviews.html:12
+msgid "Misafir Yorumları"
+msgstr "Opiniones de los Huéspedes"
+
+#: mainapp/seo.py:38
+msgid ""
+"Misafirlerimizin Patina Cappadocia deneyimleri ve Google yorumları: odalar, "
+"hizmet ve Uçhisar'da konaklama hakkında gerçek görüşler."
+msgstr "Experiencias de nuestros huéspedes y reseñas de Google: opiniones reales sobre habitaciones, servicio y estancia en Uçhisar."
+
+#: mainapp/seo.py:42
+msgid "İletişim ve Konum"
+msgstr "Contacto y ubicación"
+
+#: mainapp/seo.py:43
+msgid ""
+"Patina Cappadocia iletişim bilgileri: telefon, WhatsApp, e-posta ve "
+"Uçhisar'daki konumumuz. Rezervasyon ve sorularınız için bize ulaşın."
+msgstr ""
+"Datos de contacto de Patina Cappadocia: teléfono, WhatsApp, correo y nuestra "
+"ubicación en Uçhisar. Escríbanos para reservas y consultas."
+
+#: mainapp/seo.py:47
+msgid "Kapadokya Otel ve Gezi Rehberi"
+msgstr "Guía de hoteles y viajes por Capadocia"
+
+#: mainapp/seo.py:48
+msgid ""
+"Kapadokya gezi rehberi: balon turu, vadi yürüyüşleri, peri bacaları ve "
+"Uçhisar, Göreme çevresinde konaklama önerileri ile yerel ipuçları."
+msgstr ""
+"Guía de Capadocia: vuelos en globo, rutas por los valles, chimeneas de "
+"hadas, dónde alojarse en Uçhisar y Göreme y consejos locales."
+
+#: mainapp/seo.py:52 mainapp/templates/partials/_footer.html:80
+msgid "Gizlilik ve Çerez Politikası"
+msgstr "Política de privacidad y cookies"
+
+#: mainapp/seo.py:57
+msgid "Sayfa Bulunamadı"
+msgstr "Página no encontrada"
+
+#: mainapp/templates/404.html:49
 msgid "Aradığınız Sayfa Bulunamadı"
 msgstr "La Página Que Estás Buscando No Se Puede Encontrar"
 
+#: mainapp/templates/404.html:50
 msgid ""
 "Üzgünüz, aradığınız sayfaya ulaşılamıyor. Ana sayfaya dönüp tekrar "
 "deneyebilirsiniz."
@@ -32,51 +130,55 @@ msgstr ""
 "Lo sentimos, no se puede acceder a la página que estás buscando. Puedes "
 "regresar a la página de inicio e intentarlo de nuevo."
 
+#: mainapp/templates/404.html:53
 msgid "Ana Sayfaya Dön"
 msgstr "Regresar a la Página de Inicio"
 
-msgid ""
-"Patina Cappadocia About - Turkey Cave Hotels Reviews | Turkish Bath Hotel "
-"Experience"
-msgstr ""
-"Patina Cappadocia Acerca - Reseñas Hoteles Cueva Turquía | Experiencia Hotel "
-"Baño Turco"
-
 # Contact Page
-#, fuzzy
-#| msgid "İletişim - Patina Cappadocia"
+#: mainapp/templates/about.html:12
+#: mainapp/templates/partials/_aboutHome.html:148
+#: mainapp/templates/partials/_header.html:8
+#: mainapp/templates/partials/_sliderHome.html:19
 msgid "Patina Cappadocia"
-msgstr "Contacto - Patina Cappadocia"
+msgstr "Patina Cappadocia"
 
+#: mainapp/templates/about.html:13
 msgid "Kapadokya'nın Kalbinde Eşsiz Bir Konaklama Deneyimi"
 msgstr "Una Estancia Única en el Corazón de Capadocia"
 
+#: mainapp/templates/about.html:25
 msgid "Tarihçemiz"
 msgstr "Nuestra Historia"
 
+#: mainapp/templates/about.html:26
 msgid "Geleneksel Mimarinin Modern Yorumu"
 msgstr "Interpretación Moderna de la Arquitectura Tradicional"
 
+#: mainapp/templates/about.html:28
 msgid ""
 "Patina Cappadocia, Uçhisar'ın tarihi dokusunu modern konforla buluşturan "
 "özel bir butik oteldir. Bölgenin doğal taş yapılarını koruyarak restore "
 "edilen otelimiz, misafirlerine özgün bir konaklama deneyimi sunmaktadır."
-msgstr ""
+msgstr "Patina Cappadocia es un hotel boutique singular que une el carácter histórico de Uçhisar con el confort moderno. Restaurado conservando las construcciones de piedra natural de la región, nuestro hotel ofrece a sus huéspedes una estancia auténtica."
 
+#: mainapp/templates/about.html:29
 msgid ""
 "Her odamız, Kapadokya'nın eşsiz manzarasına açılan özel terasları ve "
 "geleneksel mimariyi yansıtan detaylarıyla benzersiz bir atmosfer "
 "yaratmaktadır. Modern konfor ve lüks anlayışını, bölgenin otantik ruhuyla "
 "harmanlayan tasarım anlayışımız, size unutulmaz bir konaklama deneyimi vaat "
 "ediyor."
-msgstr ""
+msgstr "Cada una de nuestras habitaciones crea un ambiente único gracias a sus terrazas privadas con vistas al incomparable paisaje de Capadocia y a los detalles que evocan la arquitectura tradicional. Nuestro diseño, que combina el confort y el lujo modernos con el espíritu auténtico de la región, le promete una estancia inolvidable."
 
+#: mainapp/templates/about.html:43
 msgid "Misyonumuz"
 msgstr "Nuestra Misión"
 
+#: mainapp/templates/about.html:44
 msgid "Benzersiz Deneyimler Sunuyoruz"
 msgstr "Ofrecemos Experiencias Únicas"
 
+#: mainapp/templates/about.html:46
 msgid ""
 "Misafirlerimize sadece bir konaklama değil, Kapadokya'nın büyülü atmosferini "
 "tam anlamıyla yaşayabilecekleri özel bir deneyim sunmayı hedefliyoruz. "
@@ -91,24 +193,31 @@ msgstr ""
 "mientras que nuestras cómodas habitaciones y servicios cuidadosamente "
 "preparados le ayudarán a crear recuerdos inolvidables."
 
+#: mainapp/templates/about.html:48
 msgid "Özel Tasarlanmış Odalar"
 msgstr "Habitaciones Diseñadas a Medida"
 
+#: mainapp/templates/about.html:49
 msgid "Panoramik Manzara"
 msgstr "Vista Panorámica"
 
+#: mainapp/templates/about.html:50
 msgid "Profesyonel Hizmet"
 msgstr "Servicio Profesional"
 
+#: mainapp/templates/about.html:51
 msgid "Bölge Rehberliği"
 msgstr "Guía Regional"
 
+#: mainapp/templates/about.html:66
 msgid "Hizmetlerimiz"
 msgstr "Nuestros Servicios"
 
+#: mainapp/templates/about.html:67
 msgid "Size Özel Ayrıcalıklar"
 msgstr "Privilegios Exclusivos para Usted"
 
+#: mainapp/templates/about.html:69
 msgid ""
 "Patina Cappadocia'da konaklama deneyiminizi özel kılan pek çok hizmet "
 "sunuyoruz. Balon turlarından vadi yürüyüşlerine, özel restoran "
@@ -119,46 +228,109 @@ msgstr ""
 "desde reservas en restaurantes exclusivos hasta tours regionales, cubrimos "
 "todas sus necesidades."
 
+#: mainapp/templates/about.html:73
 msgid "7/24 Concierge"
 msgstr "Conserjería 24/7"
 
+#: mainapp/templates/about.html:77
 msgid "Özel Restoran"
 msgstr "Restaurante Privado"
 
+#: mainapp/templates/about.html:81
 msgid "Transfer Hizmeti"
 msgstr "Servicio de Traslados"
 
+#: mainapp/templates/about.html:85
 msgid "Tur Organizasyonu"
 msgstr "Organización de Tours"
 
+#: mainapp/templates/about.html:103
 msgid "Galeri"
 msgstr "Galería"
 
+#: mainapp/templates/about.html:104
 msgid "Patina'dan Kareler"
 msgstr "Momentos de Patina"
 
+#: mainapp/templates/base.html:63
+#: mainapp/templates/partials/_virtualTourHome.html:16
+#: mainapp/templates/partials/_virtualTourHome.html:27 mainapp/tour.py:13
+msgid "Kuşbakışı"
+msgstr "Vista aérea"
+
+#: mainapp/templates/base.html:100
+#: mainapp/templates/partials/_sliderHome.html:31
+msgid "Mağara Otel"
+msgstr "Hotel cueva"
+
+#: mainapp/templates/base.html:101
+#: mainapp/templates/partials/_sliderHome.html:30
+msgid "Jakuzili Süitler"
+msgstr "Suites con Jacuzzi"
+
+#: mainapp/templates/base.html:102
+#: mainapp/templates/partials/_sliderHome.html:33
+msgid "Türk Hamamı"
+msgstr "Baño turco"
+
+#: mainapp/templates/base.html:103
+#: mainapp/templates/partials/_sliderHome.html:32
+msgid "Peri Bacaları Manzarası"
+msgstr "Vistas a las chimeneas de hadas"
+
+#: mainapp/templates/base.html:597
+msgid "İçeriğe geç"
+msgstr "Saltar al contenido"
+
+#: mainapp/templates/base.html:614
 msgid "WhatsApp ile Hızlı İletişim"
 msgstr "Contacto Rápido por WhatsApp"
 
+#: mainapp/templates/base.html:616
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-msgid "Değerlendirme"
-msgstr "Reseñas"
+#: mainapp/templates/base.html:632
+#: mainapp/templates/partials/_reviewsHome.html:16
+#: mainapp/templates/reviews.html:28
+msgid "Google Yorumu"
+msgstr "reseñas en Google"
 
+#: mainapp/templates/base.html:636
 msgid "Değerlendir"
 msgstr "Calificar"
 
-# Navigation
-msgid "Ana Sayfa"
-msgstr "Inicio"
+#: mainapp/templates/base.html:643 mainapp/templates/partials/_footer.html:81
+msgid "Çerez Tercihleri"
+msgstr "Configuración de cookies"
 
-msgid "Rehber"
-msgstr "Guía"
+#: mainapp/templates/base.html:644
+msgid ""
+"Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret "
+"istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay "
+"verirseniz etkinleşir."
+msgstr ""
+"Utilizamos las cookies necesarias para el funcionamiento de nuestro sitio. "
+"Las cookies de estadísticas de visitas y medición publicitaria solo se "
+"activan con su consentimiento."
 
+#: mainapp/templates/base.html:645
+msgid "Ayrıntılar"
+msgstr "Más información"
+
+#: mainapp/templates/base.html:647
+msgid "Reddet"
+msgstr "Rechazar"
+
+#: mainapp/templates/base.html:648
+msgid "Kabul Et"
+msgstr "Aceptar"
+
+#: mainapp/templates/blog.html:77
 msgid "Turkey Hotels Complete Guide - Best Accommodation Turkey"
 msgstr "Guía Completa Hoteles Turquía - Mejor Alojamiento Turquía"
 
+#: mainapp/templates/blog.html:78
 msgid ""
 "Cave Hotels, Turkish Bath Suites, Balloon Tour Hotels - Complete Turkey "
 "Tourism Guide"
@@ -166,591 +338,719 @@ msgstr ""
 "Hoteles Cueva, Suites Baño Turco, Hoteles Tours Globo - Guía Completa "
 "Turismo Turquía"
 
+#: mainapp/templates/blog.html:90
 msgid "Best Hotels in Turkey - Complete Tourism Guide"
 msgstr "Mejores Hoteles en Turquía - Guía Turismo Completa"
 
+#: mainapp/templates/blog.html:91
 msgid ""
 "Turkey offers some of the world's most unique accommodation experiences. "
 "From cave hotels in Cappadocia to luxury beach resorts in Antalya, boutique "
 "hotels in Istanbul to thermal spa hotels - Turkey tourism has it all. This "
 "comprehensive guide covers the best hotel experiences across Turkey."
-msgstr ""
+msgstr "Turquía ofrece algunas de las experiencias de alojamiento más singulares del mundo. Desde hoteles cueva en Capadocia hasta lujosos resorts de playa en Antalya, pasando por hoteles boutique en Estambul y hoteles termales con spa, el turismo en Turquía lo tiene todo. Esta guía completa recorre las mejores experiencias hoteleras de Turquía."
 
+#: mainapp/templates/blog.html:93
 msgid "Why Choose Turkey for Your Next Holiday?"
-msgstr ""
+msgstr "¿Por qué elegir Turquía para sus próximas vacaciones?"
 
+#: mainapp/templates/blog.html:95
 msgid "Unique cave hotel experiences in Cappadocia"
-msgstr ""
+msgstr "Experiencias únicas en hoteles cueva de Capadocia"
 
+#: mainapp/templates/blog.html:96
 msgid "Turkish bath and spa hotel traditions"
-msgstr ""
+msgstr "La tradición de los baños turcos y los hoteles con spa"
 
+#: mainapp/templates/blog.html:97
 msgid "Hot air balloon tours from luxury hotels"
-msgstr ""
+msgstr "Paseos en globo aerostático desde hoteles de lujo"
 
+#: mainapp/templates/blog.html:98
 msgid "Historic boutique hotels in Istanbul and Ankara"
-msgstr ""
+msgstr "Hoteles boutique históricos en Estambul y Ankara"
 
+#: mainapp/templates/blog.html:99
 msgid "Beach resort hotels in Mediterranean coast"
-msgstr ""
+msgstr "Resorts de playa en la costa mediterránea"
 
+#: mainapp/templates/blog.html:100
 msgid "Thermal spa hotels for wellness tourism"
-msgstr ""
+msgstr "Hoteles termales para el turismo de bienestar"
 
+#: mainapp/templates/blog.html:106
 msgid "Cave Hotels Turkey - Unique Accommodation Experience"
-msgstr ""
+msgstr "Hoteles cueva en Turquía - Una experiencia de alojamiento única"
 
+#: mainapp/templates/blog.html:107
 msgid ""
 "Cave hotels in Turkey, particularly in Cappadocia region, offer visitors a "
 "once-in-a-lifetime accommodation experience. These hotels are carved into "
 "natural rock formations, providing authentic atmosphere while maintaining "
 "modern luxury standards."
-msgstr ""
+msgstr "Los hoteles cueva de Turquía, sobre todo en la región de Capadocia, ofrecen a los visitantes una experiencia de alojamiento única en la vida. Excavados en formaciones rocosas naturales, estos hoteles brindan un ambiente auténtico sin renunciar a los estándares del lujo moderno."
 
+#: mainapp/templates/blog.html:109
 msgid "Types of Cave Hotels in Turkey"
-msgstr ""
+msgstr "Tipos de hoteles cueva en Turquía"
 
+#: mainapp/templates/blog.html:111
 msgid "Superior Cave Rooms - Modern comfort in traditional settings"
-msgstr ""
+msgstr "Habitaciones cueva Superior - Confort moderno en un entorno tradicional"
 
+#: mainapp/templates/blog.html:112
 msgid "King Suite Cave Rooms - Spacious luxury with private terraces"
-msgstr ""
+msgstr "Habitaciones cueva King Suite - Amplitud y lujo con terrazas privadas"
 
+#: mainapp/templates/blog.html:113
 msgid "Queen Cave Rooms - Elegant design with authentic features"
-msgstr ""
+msgstr "Habitaciones cueva Queen - Diseño elegante con detalles auténticos"
 
+#: mainapp/templates/blog.html:114
 msgid "Executive Cave Rooms - Business travel meets historic charm"
-msgstr ""
+msgstr "Habitaciones cueva Executive - Viajes de negocios con encanto histórico"
 
+#: mainapp/templates/blog.html:115
 msgid "Presidential Suite - Ultimate luxury cave experience"
-msgstr ""
+msgstr "Suite Presidencial - La máxima experiencia de lujo en una cueva"
 
+#: mainapp/templates/blog.html:116
 msgid "Cave Honeymoon Suites - Romantic getaway accommodations"
-msgstr ""
+msgstr "Suites cueva de luna de miel - Alojamiento para una escapada romántica"
 
+#: mainapp/templates/blog.html:117
 msgid "Turkish Hamam Cave Rooms - Traditional bath culture experience"
 msgstr "Habitaciones Cueva Hamam Turco - Experiencia cultura baño tradicional"
 
+#: mainapp/templates/blog.html:123
 msgid "Nevşehir Otelleri Rehberi - En İyi Konaklama Seçenekleri"
-msgstr ""
+msgstr "Guía de hoteles en Nevşehir - Las mejores opciones de alojamiento"
 
+#: mainapp/templates/blog.html:124
 msgid ""
 "Nevşehir, Kapadokya bölgesinin kalbinde yer alan ve en iyi cave hotel "
 "deneyimlerini sunan şehirdir. Nevşehir otelleri, jakuzili odalardan termal "
 "olanaklara kadar geniş bir yelpazede hizmet vermektedir."
-msgstr ""
+msgstr "Nevşehir, situada en el corazón de la región de Capadocia, es la ciudad que ofrece las mejores experiencias en hoteles cueva. Los hoteles de Nevşehir brindan una amplia gama de opciones, desde habitaciones con jacuzzi hasta instalaciones termales."
 
+#: mainapp/templates/blog.html:126
 msgid "Nevşehir Otel Kategorileri"
-msgstr ""
+msgstr "Categorías de hoteles en Nevşehir"
 
+#: mainapp/templates/blog.html:128
 msgid "Nevşehir Jakuzili Oteller - Romantik konaklama deneyimi"
-msgstr ""
+msgstr "Hoteles con jacuzzi en Nevşehir - Una estancia romántica"
 
+#: mainapp/templates/blog.html:129
 msgid "Uçhisar Cave Otelleri - Tarihi mağara mimarisi"
-msgstr ""
+msgstr "Hoteles cueva en Uçhisar - Arquitectura histórica en cuevas"
 
+#: mainapp/templates/blog.html:130
 msgid "Nevşehir Butik Otelleri - Özel tasarım ve lüks hizmet"
-msgstr ""
+msgstr "Hoteles boutique en Nevşehir - Diseño exclusivo y servicio de lujo"
 
+#: mainapp/templates/blog.html:131
 msgid "Nevşehir Termal Oteller - Sağlık ve dinlenme"
-msgstr ""
+msgstr "Hoteles termales en Nevşehir - Salud y descanso"
 
+#: mainapp/templates/blog.html:132
 msgid "Nevşehir Bungalov Evleri - Aile dostu konaklama"
-msgstr ""
+msgstr "Bungalós en Nevşehir - Alojamiento pensado para familias"
 
-#, fuzzy
-#| msgid "Balayı çiftleri için özel tasarlanmış suit odamız"
+#: mainapp/templates/blog.html:133
 msgid "Nevşehir Balayı Otelleri - Özel çiftler için tasarlanmış"
-msgstr "Nuestra suite especialmente diseñada para parejas en luna de miel"
+msgstr "Hoteles para luna de miel en Nevşehir - Diseñados especialmente para parejas"
 
+#: mainapp/templates/blog.html:136
 msgid "Nevşehir Otelleri En Yüksek Puan"
-msgstr ""
+msgstr "Hoteles de Nevşehir mejor valorados"
 
+#: mainapp/templates/blog.html:137
 msgid ""
 "Patina Cappadocia, Google yorumlarında 5.0 puan ile Nevşehir'in en yüksek "
 "puanlı oteli olarak öne çıkmaktadır. Misafirlerimizin yorumları, mükemmel "
 "hizmet kalitemizi ve eşsiz konaklama deneyimimizi doğrulamaktadır."
-msgstr ""
+msgstr "Patina Cappadocia destaca como el hotel mejor valorado de Nevşehir, con una puntuación de 5.0 en las reseñas de Google. Las opiniones de nuestros huéspedes avalan la excelente calidad de nuestro servicio y nuestra experiencia de alojamiento única."
 
+#: mainapp/templates/blog.html:142
 msgid "Uçhisar Otelleri - Kapadokya'nın En Güzel Manzarası"
-msgstr ""
+msgstr "Hoteles en Uçhisar - Las vistas más bellas de Capadocia"
 
+#: mainapp/templates/blog.html:143
 msgid ""
 "Uçhisar, Kapadokya'nın en yüksek noktasında yer alan ve panoramik peri "
 "bacası manzaraları sunan bölgedir. Uçhisar otelleri, cave mimari ve modern "
 "lüksü birleştiren özgün tasarımlarıyla tanınır."
-msgstr ""
+msgstr "Uçhisar, situado en el punto más alto de Capadocia, ofrece vistas panorámicas de las chimeneas de hadas. Los hoteles de Uçhisar son conocidos por sus diseños originales, que combinan la arquitectura en cueva con el lujo moderno."
 
 # Room Features
-#, fuzzy
-#| msgid "Oda Özellikleri"
+#: mainapp/templates/blog.html:145
 msgid "Uçhisar Otel Özellikleri"
-msgstr "Características de la Habitación"
+msgstr "Características de los hoteles de Uçhisar"
 
-#, fuzzy
-#| msgid "Panoramik Manzara"
+#: mainapp/templates/blog.html:147
 msgid "Panoramik balon izleme terasları"
-msgstr "Vista Panorámica"
+msgstr "Terrazas panorámicas para contemplar los globos"
 
+#: mainapp/templates/blog.html:148
 msgid "Doğal kaya formasyonları içinde odalar"
-msgstr ""
+msgstr "Habitaciones en formaciones rocosas naturales"
 
+#: mainapp/templates/blog.html:149
 msgid "Peri bacaları manzaralı jakuzili süitler"
-msgstr ""
+msgstr "Suites con jacuzzi y vistas a las chimeneas de hadas"
 
+#: mainapp/templates/blog.html:150
 msgid "Sunrise balloon tour organizasyonu"
-msgstr ""
+msgstr "Organización de paseos en globo al amanecer"
 
+#: mainapp/templates/blog.html:151
 msgid "Cave restaurant deneyimi"
-msgstr ""
+msgstr "Experiencia gastronómica en un restaurante cueva"
 
+#: mainapp/templates/blog.html:152
 msgid "Fotoğraf safari rehberliği"
-msgstr ""
+msgstr "Safaris fotográficos guiados"
 
+#: mainapp/templates/blog.html:158
 msgid "Turkish Bath Hotels - Wellness and Cultural Experience"
 msgstr "Hoteles Baño Turco - Experiencia Bienestar y Cultural"
 
+#: mainapp/templates/blog.html:159
 msgid ""
 "Turkish bath (hamam) hotels offer guests an authentic cultural experience "
 "combined with luxury accommodation. These hotels feature traditional Turkish "
 "baths integrated into modern hotel facilities, providing unique wellness "
 "experiences."
-msgstr ""
+msgstr "Los hoteles con hamam (baño turco) ofrecen a sus huéspedes una auténtica experiencia cultural unida a un alojamiento de lujo. Estos hoteles integran baños turcos tradicionales en instalaciones hoteleras modernas y brindan experiencias de bienestar únicas."
 
-#, fuzzy
-#| msgid "Turkish Hamam Suites"
+#: mainapp/templates/blog.html:161
 msgid "Turkish Hamam Hotel Features"
-msgstr "Suites Hamam Turco"
+msgstr "Características de los hoteles con hamam turco"
 
+#: mainapp/templates/blog.html:163
 msgid "Authentic marble hamam with heated stone floors"
-msgstr ""
+msgstr "Auténtico hamam de mármol con suelos de piedra calefactados"
 
+#: mainapp/templates/blog.html:164
 msgid "Professional hamam massage services"
-msgstr ""
+msgstr "Masajes profesionales en el hamam"
 
+#: mainapp/templates/blog.html:165
 msgid "Traditional exfoliation (kese) and foam treatments"
-msgstr ""
+msgstr "Exfoliación tradicional (kese) y tratamientos con espuma"
 
+#: mainapp/templates/blog.html:166
 msgid "Private hamam suites for couples"
-msgstr ""
+msgstr "Suites privadas con hamam para parejas"
 
+#: mainapp/templates/blog.html:167
 msgid "Modern spa facilities with traditional elements"
-msgstr ""
+msgstr "Instalaciones de spa modernas con elementos tradicionales"
 
-#, fuzzy
-#| msgid "Turkish Bath Hotels - Wellness and Cultural Experience"
+#: mainapp/templates/blog.html:168
 msgid "Turkish bath culture education and experiences"
-msgstr "Hoteles Baño Turco - Experiencia Bienestar y Cultural"
+msgstr "Experiencias para conocer la cultura del baño turco"
 
-#, fuzzy
-#| msgid "Turkey Tourism Information"
+#: mainapp/templates/blog.html:174
 msgid "Turkey Tourism Hotels by Region"
-msgstr "Información Turismo Turquía"
+msgstr "Hoteles en Turquía por regiones"
 
+#: mainapp/templates/blog.html:175
 msgid ""
 "Turkey's diverse geography offers different hotel experiences in each "
 "region. From historic city hotels to beach resorts, mountain lodges to cave "
 "accommodations."
-msgstr ""
+msgstr "La diversa geografía de Turquía ofrece experiencias hoteleras distintas en cada región: desde hoteles históricos en la ciudad hasta resorts de playa, y desde refugios de montaña hasta alojamientos en cueva."
 
-#, fuzzy
-#| msgid "Turkey Tourism Information"
+#: mainapp/templates/blog.html:177
 msgid "Major Turkey Tourism Destinations"
-msgstr "Información Turismo Turquía"
+msgstr "Principales destinos turísticos de Turquía"
 
+#: mainapp/templates/blog.html:179
 msgid "Cappadocia (Nevşehir, Göreme, Uçhisar) - Cave hotels and balloon tours"
-msgstr ""
+msgstr "Capadocia (Nevşehir, Göreme, Uçhisar) - Hoteles cueva y paseos en globo"
 
+#: mainapp/templates/blog.html:180
 msgid "Istanbul - Historic boutique hotels and luxury city accommodation"
-msgstr ""
+msgstr "Estambul - Hoteles boutique históricos y alojamiento urbano de lujo"
 
+#: mainapp/templates/blog.html:181
 msgid "Ankara - Business hotels and modern accommodation"
-msgstr ""
+msgstr "Ankara - Hoteles de negocios y alojamiento moderno"
 
+#: mainapp/templates/blog.html:182
 msgid "Antalya - Beach resort hotels and Mediterranean luxury"
-msgstr ""
+msgstr "Antalya - Resorts de playa y lujo mediterráneo"
 
+#: mainapp/templates/blog.html:183
 msgid "Bodrum - Luxury seaside hotels and marina accommodations"
-msgstr ""
+msgstr "Bodrum - Hoteles de lujo junto al mar y alojamiento cerca del puerto deportivo"
 
+#: mainapp/templates/blog.html:184
 msgid "Pamukkale - Thermal spa hotels and wellness resorts"
-msgstr ""
+msgstr "Pamukkale - Hoteles termales y resorts de bienestar"
 
+#: mainapp/templates/blog.html:185
 msgid "Ephesus (Selçuk) - Historic boutique hotels near ancient ruins"
-msgstr ""
+msgstr "Éfeso (Selçuk) - Hoteles boutique históricos cerca de las ruinas antiguas"
 
+#: mainapp/templates/blog.html:191
 msgid "Balloon Tour Hotels Turkey - Sky High Experiences"
-msgstr ""
+msgstr "Hoteles con paseos en globo en Turquía - Experiencias en lo alto del cielo"
 
+#: mainapp/templates/blog.html:192
 msgid ""
 "Hotels specializing in hot air balloon tours offer guests seamless balloon "
 "tour experiences. These hotels coordinate with the best balloon operators "
 "and provide optimal viewing locations."
-msgstr ""
+msgstr "Los hoteles especializados en paseos en globo aerostático ofrecen a sus huéspedes una experiencia sin complicaciones. Trabajan con los mejores operadores de globos y ofrecen ubicaciones ideales para contemplar el espectáculo."
 
-#, fuzzy
-#| msgid "Balloon Tour Hotels"
+#: mainapp/templates/blog.html:194
 msgid "Balloon Tour Hotel Services"
-msgstr "Hoteles Tours Globo"
+msgstr "Servicios de los hoteles para paseos en globo"
 
+#: mainapp/templates/blog.html:196
 msgid "Pre-dawn pickup for sunrise balloon tours"
-msgstr ""
+msgstr "Recogida antes del amanecer para los paseos en globo"
 
+#: mainapp/templates/blog.html:197
 msgid "Partnership with certified balloon operators"
-msgstr ""
+msgstr "Colaboración con operadores de globos certificados"
 
+#: mainapp/templates/blog.html:198
 msgid "Post-flight celebration breakfast"
-msgstr ""
+msgstr "Desayuno de celebración después del vuelo"
 
+#: mainapp/templates/blog.html:199
 msgid "Weather monitoring and rescheduling services"
-msgstr ""
+msgstr "Seguimiento meteorológico y reprogramación de vuelos"
 
+#: mainapp/templates/blog.html:200
 msgid "Photography packages and professional photos"
-msgstr ""
+msgstr "Paquetes fotográficos y fotografías profesionales"
 
+#: mainapp/templates/blog.html:201
 msgid "Balloon tour viewing terraces from hotels"
-msgstr ""
+msgstr "Terrazas en los hoteles para contemplar los globos"
 
-#, fuzzy
-#| msgid "Turkey Hotels Complete Guide - Best Accommodation Turkey"
+#: mainapp/templates/blog.html:207
 msgid "Luxury Hotels Turkey - Premium Accommodation Experiences"
-msgstr "Guía Completa Hoteles Turquía - Mejor Alojamiento Turquía"
+msgstr "Hoteles de lujo en Turquía - Experiencias de alojamiento premium"
 
+#: mainapp/templates/blog.html:208
 msgid ""
 "Turkey's luxury hotel scene combines international standards with local "
 "cultural elements. From cave suite hotels in Cappadocia to beachfront "
 "resorts in Turkish Riviera."
-msgstr ""
+msgstr "La hotelería de lujo en Turquía combina estándares internacionales con elementos de la cultura local: desde hoteles con suites cueva en Capadocia hasta resorts frente al mar en la Riviera turca."
 
+#: mainapp/templates/blog.html:210
 msgid "Features of Turkey Luxury Hotels"
-msgstr ""
+msgstr "Características de los hoteles de lujo en Turquía"
 
+#: mainapp/templates/blog.html:212
 msgid "Jacuzzi suite rooms with panoramic views"
-msgstr ""
+msgstr "Suites con jacuzzi y vistas panorámicas"
 
+#: mainapp/templates/blog.html:213
 msgid "Private terraces overlooking fairy chimneys"
-msgstr ""
+msgstr "Terrazas privadas con vistas a las chimeneas de hadas"
 
+#: mainapp/templates/blog.html:214
 msgid "Concierge services for exclusive experiences"
-msgstr ""
+msgstr "Servicio de conserjería para experiencias exclusivas"
 
+#: mainapp/templates/blog.html:215
 msgid "Gourmet restaurants featuring Turkish cuisine"
-msgstr ""
+msgstr "Restaurantes gourmet de cocina turca"
 
+#: mainapp/templates/blog.html:216
 msgid "Spa and wellness centers with Turkish treatments"
-msgstr ""
+msgstr "Centros de spa y bienestar con tratamientos turcos"
 
+#: mainapp/templates/blog.html:217
 msgid "VIP transfer services from airports"
-msgstr ""
+msgstr "Traslados VIP desde los aeropuertos"
 
+#: mainapp/templates/blog.html:223
 msgid "Turkey Accommodation Booking Tips"
-msgstr ""
+msgstr "Consejos para reservar alojamiento en Turquía"
 
+#: mainapp/templates/blog.html:224
 msgid ""
 "Planning your Turkey accommodation? Here are essential tips for booking the "
 "best hotels in Turkey for your specific needs and preferences."
-msgstr ""
+msgstr "¿Está planificando su alojamiento en Turquía? Estos son algunos consejos esenciales para reservar los mejores hoteles del país según sus necesidades y preferencias."
 
+#: mainapp/templates/blog.html:226
 msgid "Best Times to Visit Turkey Hotels"
-msgstr ""
+msgstr "Las mejores épocas para alojarse en Turquía"
 
+#: mainapp/templates/blog.html:228
 msgid "Spring (March-May) - Perfect weather for Cappadocia cave hotels"
-msgstr ""
+msgstr "Primavera (marzo-mayo) - Clima perfecto para los hoteles cueva de Capadocia"
 
+#: mainapp/templates/blog.html:229
 msgid "Summer (June-August) - Beach resort hotels peak season"
-msgstr ""
+msgstr "Verano (junio-agosto) - Temporada alta en los resorts de playa"
 
+#: mainapp/templates/blog.html:230
 msgid "Autumn (September-November) - Ideal for city hotels and cultural tours"
-msgstr ""
+msgstr "Otoño (septiembre-noviembre) - Ideal para hoteles urbanos y circuitos culturales"
 
+#: mainapp/templates/blog.html:231
 msgid "Winter (December-February) - Thermal spa hotels and wellness retreats"
-msgstr ""
+msgstr "Invierno (diciembre-febrero) - Hoteles termales y retiros de bienestar"
 
+#: mainapp/templates/blog.html:237
 msgid "Göreme Hotels - Heart of Cappadocia Tourism"
-msgstr ""
+msgstr "Hoteles en Göreme - El corazón turístico de Capadocia"
 
+#: mainapp/templates/blog.html:238
 msgid ""
 "Göreme, located in the center of Cappadocia, is one of the most popular "
 "destinations for cave hotel experiences. Göreme hotels offer authentic cave "
 "architecture combined with modern amenities."
-msgstr ""
+msgstr "Göreme, situado en el centro de Capadocia, es uno de los destinos más populares para alojarse en un hotel cueva. Los hoteles de Göreme ofrecen auténtica arquitectura en cueva combinada con comodidades modernas."
 
+#: mainapp/templates/blog.html:240
 msgid "Göreme Hotel Features"
-msgstr ""
+msgstr "Características de los hoteles de Göreme"
 
+#: mainapp/templates/blog.html:242
 msgid "Historic cave rooms with modern facilities"
-msgstr ""
+msgstr "Habitaciones cueva históricas con instalaciones modernas"
 
+#: mainapp/templates/blog.html:243
 msgid "Walking distance to Göreme Open Air Museum"
-msgstr ""
+msgstr "A poca distancia a pie del Museo al Aire Libre de Göreme"
 
+#: mainapp/templates/blog.html:244
 msgid "Traditional Turkish breakfast with local products"
-msgstr ""
+msgstr "Desayuno turco tradicional con productos locales"
 
+#: mainapp/templates/blog.html:245
 msgid "Cave restaurants serving authentic Turkish cuisine"
-msgstr ""
+msgstr "Restaurantes cueva con auténtica cocina turca"
 
+#: mainapp/templates/blog.html:246
 msgid "Easy access to hiking trails and valleys"
-msgstr ""
+msgstr "Fácil acceso a rutas de senderismo y valles"
 
+#: mainapp/templates/blog.html:247
 msgid "Balloon tour pickup services"
-msgstr ""
+msgstr "Servicio de recogida para paseos en globo"
 
+#: mainapp/templates/blog.html:253
 msgid "Cappadocia Travel Tips - Complete Visitor Guide"
-msgstr ""
+msgstr "Consejos de viaje para Capadocia - Guía completa para el visitante"
 
+#: mainapp/templates/blog.html:254
 msgid ""
 "Planning your Cappadocia trip? Here are essential tips to make the most of "
 "your visit to this magical region."
-msgstr ""
+msgstr "¿Está planificando su viaje a Capadocia? Estos son algunos consejos esenciales para aprovechar al máximo su visita a esta región mágica."
 
+#: mainapp/templates/blog.html:256
 msgid "What to See in Cappadocia"
-msgstr ""
+msgstr "Qué ver en Capadocia"
 
+#: mainapp/templates/blog.html:258
 msgid "Hot air balloon rides at sunrise"
-msgstr ""
+msgstr "Paseos en globo aerostático al amanecer"
 
+#: mainapp/templates/blog.html:259
 msgid "Göreme Open Air Museum - UNESCO World Heritage Site"
-msgstr ""
+msgstr "Museo al Aire Libre de Göreme - Patrimonio de la Humanidad de la UNESCO"
 
+#: mainapp/templates/blog.html:260
 msgid "Underground cities (Kaymaklı, Derinkuyu)"
-msgstr ""
+msgstr "Ciudades subterráneas (Kaymaklı, Derinkuyu)"
 
+#: mainapp/templates/blog.html:261
 msgid "Fairy chimneys and rock formations"
-msgstr ""
+msgstr "Chimeneas de hadas y formaciones rocosas"
 
+#: mainapp/templates/blog.html:262
 msgid "Valley hiking trails (Love Valley, Rose Valley, Red Valley)"
-msgstr ""
+msgstr "Rutas de senderismo por los valles (Valle del Amor, Valle Rosa, Valle Rojo)"
 
+#: mainapp/templates/blog.html:263
 msgid "Traditional pottery workshops in Avanos"
-msgstr ""
+msgstr "Talleres tradicionales de cerámica en Avanos"
 
+#: mainapp/templates/blog.html:264
 msgid "Sunset viewing points (Sunset Point, Uçhisar Castle)"
-msgstr ""
+msgstr "Miradores para ver la puesta de sol (Sunset Point, castillo de Uçhisar)"
 
 # Contact Page
-#, fuzzy
-#| msgid "İletişim - Patina Cappadocia"
+#: mainapp/templates/blog.html:267
 msgid "Best Activities in Cappadocia"
-msgstr "Contacto - Patina Cappadocia"
+msgstr "Las mejores actividades en Capadocia"
 
+#: mainapp/templates/blog.html:269
 msgid "Hot air balloon tours (book in advance)"
-msgstr ""
+msgstr "Paseos en globo aerostático (reserve con antelación)"
 
+#: mainapp/templates/blog.html:270
 msgid "ATV tours through valleys"
-msgstr ""
+msgstr "Rutas en quad por los valles"
 
+#: mainapp/templates/blog.html:271
 msgid "Horseback riding tours"
-msgstr ""
+msgstr "Paseos a caballo"
 
+#: mainapp/templates/blog.html:272
 msgid "Turkish night shows with traditional dances"
-msgstr ""
+msgstr "Noches turcas con danzas tradicionales"
 
+#: mainapp/templates/blog.html:273
 msgid "Wine tasting at local wineries"
-msgstr ""
+msgstr "Catas de vino en bodegas locales"
 
+#: mainapp/templates/blog.html:274
 msgid "Photography tours for Instagram-worthy shots"
-msgstr ""
+msgstr "Tours fotográficos para conseguir imágenes dignas de Instagram"
 
+#: mainapp/templates/blog.html:280
 msgid "Frequently Asked Questions - Cappadocia Hotels"
-msgstr ""
+msgstr "Preguntas frecuentes - Hoteles en Capadocia"
 
+#: mainapp/templates/blog.html:283
 msgid "What is the best cave hotel in Nevşehir?"
-msgstr ""
+msgstr "¿Cuál es el mejor hotel cueva de Nevşehir?"
 
+#: mainapp/templates/blog.html:284
 msgid ""
 "Patina Cappadocia is the highest-rated cave hotel in Nevşehir with a 5.0 "
 "rating on Google reviews. It offers unique accommodation with Turkish hamam "
 "suite rooms, jacuzzi suites, and panoramic fairy chimney views. The hotel "
 "combines authentic cave architecture with modern luxury amenities."
-msgstr ""
+msgstr "Patina Cappadocia es el hotel cueva mejor valorado de Nevşehir, con una puntuación de 5.0 en las reseñas de Google. Ofrece un alojamiento único con suites con hamam turco, suites con jacuzzi y vistas panorámicas a las chimeneas de hadas. El hotel combina la auténtica arquitectura en cueva con comodidades modernas de lujo."
 
+#: mainapp/templates/blog.html:288
 msgid "Which hotel is best for balloon tours in Cappadocia?"
-msgstr ""
+msgstr "¿Qué hotel es el mejor para los paseos en globo en Capadocia?"
 
+#: mainapp/templates/blog.html:289
 msgid ""
 "Hotels in Uçhisar region offer the best location for balloon tours. Patina "
 "Cappadocia provides unforgettable experiences with panoramic balloon viewing "
 "terraces and professional balloon tour organization. The hotel coordinates "
 "with certified balloon operators and offers early morning pickup services."
-msgstr ""
+msgstr "Los hoteles de la zona de Uçhisar ofrecen la mejor ubicación para los paseos en globo. Patina Cappadocia brinda experiencias inolvidables con terrazas panorámicas para contemplar los globos y una organización profesional de los paseos. El hotel trabaja con operadores de globos certificados y ofrece servicio de recogida a primera hora de la mañana."
 
+#: mainapp/templates/blog.html:293
 msgid "Are there jacuzzi hotels in Cappadocia?"
-msgstr ""
+msgstr "¿Hay hoteles con jacuzzi en Capadocia?"
 
+#: mainapp/templates/blog.html:294
 msgid ""
 "Yes, there are several jacuzzi cave hotels in Cappadocia. Patina Cappadocia "
 "offers romantic accommodation with jacuzzi suites overlooking fairy chimneys "
 "and private terraces. These suites are perfect for honeymooners and couples "
 "seeking a romantic getaway."
-msgstr ""
+msgstr "Sí, en Capadocia hay varios hoteles cueva con jacuzzi. Patina Cappadocia ofrece un alojamiento romántico con suites con jacuzzi, vistas a las chimeneas de hadas y terrazas privadas. Estas suites son perfectas para recién casados y parejas que buscan una escapada romántica."
 
+#: mainapp/templates/blog.html:298
 msgid "What is the best time to visit Cappadocia?"
-msgstr ""
+msgstr "¿Cuál es la mejor época para visitar Capadocia?"
 
+#: mainapp/templates/blog.html:299
 msgid ""
 "The best times to visit Cappadocia are spring (March-May) and autumn "
 "(September-November) when the weather is mild and perfect for outdoor "
 "activities. Summer can be hot, while winter offers a unique experience with "
 "snow-covered fairy chimneys, though some activities may be limited."
-msgstr ""
+msgstr "Las mejores épocas para visitar Capadocia son la primavera (marzo-mayo) y el otoño (septiembre-noviembre), cuando el clima es templado y perfecto para las actividades al aire libre. El verano puede ser caluroso, mientras que el invierno ofrece una experiencia única con las chimeneas de hadas cubiertas de nieve, aunque algunas actividades pueden estar limitadas."
 
+#: mainapp/templates/blog.html:303
 msgid "How far in advance should I book a cave hotel in Cappadocia?"
-msgstr ""
+msgstr "¿Con cuánta antelación debo reservar un hotel cueva en Capadocia?"
 
+#: mainapp/templates/blog.html:304
 msgid ""
 "It's recommended to book at least 2-3 months in advance, especially for peak "
 "seasons (spring and autumn) and if you want specific room types like jacuzzi "
 "suites or Turkish hamam rooms. During balloon festival periods, hotels can "
 "be fully booked months in advance."
-msgstr ""
+msgstr "Se recomienda reservar con al menos 2-3 meses de antelación, especialmente en temporada alta (primavera y otoño) y si desea un tipo de habitación concreto, como las suites con jacuzzi o las habitaciones con hamam turco. Durante los festivales de globos, los hoteles pueden completar su ocupación con meses de antelación."
 
+#: mainapp/templates/blog.html:308
 msgid "What amenities do cave hotels in Cappadocia offer?"
-msgstr ""
+msgstr "¿Qué servicios ofrecen los hoteles cueva de Capadocia?"
 
+#: mainapp/templates/blog.html:309
 msgid ""
 "Cave hotels in Cappadocia typically offer modern amenities including WiFi, "
 "air conditioning, private bathrooms, and sometimes jacuzzis or Turkish hamam "
 "facilities. Many hotels also provide terraces with panoramic views, "
 "traditional Turkish breakfast, and assistance with booking tours and "
 "activities."
-msgstr ""
+msgstr "Los hoteles cueva de Capadocia suelen ofrecer comodidades modernas como wifi, aire acondicionado, baño privado y, en algunos casos, jacuzzi o hamam turco. Muchos hoteles también disponen de terrazas con vistas panorámicas, sirven desayuno turco tradicional y ayudan a reservar excursiones y actividades."
 
+#: mainapp/templates/blog.html:313
 msgid "Is it safe to stay in a cave hotel?"
-msgstr ""
+msgstr "¿Es seguro alojarse en un hotel cueva?"
 
+#: mainapp/templates/blog.html:314
 msgid ""
 "Yes, cave hotels in Cappadocia are completely safe. They are professionally "
 "designed and maintained, meeting all safety standards. The caves are "
 "reinforced and equipped with modern safety systems including fire alarms, "
 "emergency exits, and proper ventilation."
-msgstr ""
+msgstr "Sí, los hoteles cueva de Capadocia son completamente seguros. Están diseñados y mantenidos por profesionales y cumplen todas las normas de seguridad. Las cuevas están reforzadas y equipadas con modernos sistemas de seguridad, como alarmas contra incendios, salidas de emergencia y una ventilación adecuada."
 
-#, fuzzy
-#| msgid "Cave Hotel Experience"
+#: mainapp/templates/blog.html:324
 msgid "Book Turkey Hotel Experience"
-msgstr "Experiencia Hotel Cueva"
+msgstr "Reserve su experiencia hotelera en Turquía"
 
+#: mainapp/templates/blog.html:325
 msgid ""
 "Experience authentic cave hotel with Turkish hamam suite - unique in Turkey!"
-msgstr ""
+msgstr "Disfrute de un auténtico hotel cueva con suite con hamam turco: ¡algo único en Turquía!"
 
+#: mainapp/templates/blog.html:327
 msgid "Book Now"
-msgstr ""
+msgstr "Reservar ahora"
 
+#: mainapp/templates/blog.html:333
 msgid "Turkey Tourism Information"
 msgstr "Información Turismo Turquía"
 
+#: mainapp/templates/blog.html:346
 msgid "Turkey Hotel Types"
 msgstr "Tipos de Hoteles Turquía"
 
+#: mainapp/templates/blog.html:348
 msgid "Cave Hotels with Jacuzzi"
-msgstr ""
+msgstr "Hoteles cueva con jacuzzi"
 
+#: mainapp/templates/blog.html:349
 msgid "Turkish Bath Suite Rooms"
 msgstr "Habitaciones Suite Baño Turco"
 
+#: mainapp/templates/blog.html:350
 msgid "Balloon Tour Hotels"
 msgstr "Hoteles Tours Globo"
 
+#: mainapp/templates/blog.html:351
 msgid "Luxury Cave Accommodations"
-msgstr ""
+msgstr "Alojamientos de lujo en cueva"
 
+#: mainapp/templates/blog.html:352
 msgid "Turkey Hotel Reviews"
 msgstr "Reseñas Hoteles Turquía"
 
+#: mainapp/templates/blog.html:353
 msgid "Turkey Tourism Contact"
 msgstr "Contacto Turismo Turquía"
 
+#: mainapp/templates/blog.html:359
 msgid "Popular Turkey Destinations"
-msgstr ""
+msgstr "Destinos populares de Turquía"
 
+#: mainapp/templates/blog.html:372
 msgid "Related Pages"
-msgstr ""
+msgstr "Páginas relacionadas"
 
-#, fuzzy
-#| msgid "Cave Honeymoon"
+#: mainapp/templates/blog.html:374
 msgid "Cave Hotel Rooms"
-msgstr "Cueva de Luna de Miel"
+msgstr "Habitaciones en cueva"
 
-#, fuzzy
-#| msgid "Turkey Hotel Reviews"
+#: mainapp/templates/blog.html:375
 msgid "Guest Reviews"
-msgstr "Reseñas Hoteles Turquía"
+msgstr "Opiniones de los huéspedes"
 
 # Contact Page
-#, fuzzy
-#| msgid "İletişim - Patina Cappadocia"
+#: mainapp/templates/blog.html:376
 msgid "About Patina Cappadocia"
-msgstr "Contacto - Patina Cappadocia"
+msgstr "Acerca de Patina Cappadocia"
 
+#: mainapp/templates/blog.html:377
 msgid "Contact Us"
-msgstr ""
+msgstr "Contáctenos"
 
-msgid ""
-"Patina Cappadocia Contact - Turkey Cave Hotels | Turkish Bath Suites | "
-"Turkey Tourism"
-msgstr ""
-"Patina Cappadocia Contacto - Hoteles Cueva Turquía | Suites Baño Turco | "
-"Turismo Turquía"
-
+#: mainapp/templates/contact.html:12 mainapp/templates/partials/_footer.html:12
+#: mainapp/templates/partials/_footer.html:34
+#: mainapp/templates/partials/_header.html:20
+#: mainapp/templates/partials/_header.html:58
 msgid "İletişim"
 msgstr "Contacto"
 
+#: mainapp/templates/contact.html:13
 msgid "Size Yardımcı Olmaktan Mutluluk Duyarız"
 msgstr "Estamos Encantados de Ayudarle"
 
+#: mainapp/templates/contact.html:27
 msgid "Hemen Ara"
 msgstr "Llamar Ahora"
 
+#: mainapp/templates/contact.html:31
 msgid "WhatsApp'tan Mesaj"
 msgstr "Mensaje por WhatsApp"
 
+#: mainapp/templates/contact.html:35
 msgid "Yol Tarifi Al"
 msgstr "Obtener Dirección"
 
 # Contact Information
+#: mainapp/templates/contact.html:48
 msgid "Adres"
 msgstr "Dirección"
 
+#: mainapp/templates/contact.html:51
 msgid "Yol Tarifi"
 msgstr "Direcciones"
 
+#: mainapp/templates/contact.html:61
 msgid "Telefon"
 msgstr "Teléfono"
 
+#: mainapp/templates/contact.html:72
 msgid "Çalışma Saatleri"
 msgstr "Horas de Oficina"
 
+#: mainapp/templates/contact.html:73
 msgid "7/24 Hizmetinizdeyiz"
 msgstr "Estamos a Su Servicio 24/7"
 
+#: mainapp/templates/contact.html:74
 msgid "Check-in: 14:00"
 msgstr "Check-in: 14:00"
 
+#: mainapp/templates/contact.html:75
 msgid "Check-out: 12:00"
 msgstr "Check-out: 12:00"
 
+#: mainapp/templates/contact.html:84
 msgid "Sık Sorulan Sorular"
 msgstr "Preguntas Frecuentes"
 
+#: mainapp/templates/contact.html:89
 msgid "Rezervasyon nasıl yapabilirim?"
 msgstr "¿Cómo puedo hacer una reserva?"
 
+#: mainapp/templates/contact.html:94
 msgid ""
 "Rezervasyon için bizi telefonla arayabilir, WhatsApp üzerinden mesaj "
 "gönderebilir veya"
 msgstr "Puede llamarnos por teléfono, enviarnos un mensaje por WhatsApp o"
 
+#: mainapp/templates/contact.html:94
 msgid "rezervasyon sitemizden"
 msgstr "desde nuestro sitio web de reservas"
 
+#: mainapp/templates/contact.html:94
 msgid "yapabilirsiniz."
 msgstr "hacer su reserva."
 
+#: mainapp/templates/contact.html:102
 msgid "Otele nasıl ulaşabilirim?"
 msgstr "¿Cómo puedo llegar al hotel?"
 
+#: mainapp/templates/contact.html:107
 msgid ""
 "Nevşehir Havalimanı'ndan otelimize transfer hizmeti sunuyoruz. Ayrıca Göreme "
 "merkeze yakın konumumuz sayesinde toplu taşıma ile de kolayca "
@@ -760,9 +1060,11 @@ msgstr ""
 "hotel. Además, gracias a nuestra ubicación cerca del centro de Göreme, "
 "también puede llegar fácilmente mediante transporte público."
 
+#: mainapp/templates/contact.html:115
 msgid "Balon turu rezervasyonu yapabilir miyim?"
 msgstr "¿Puedo hacer una reserva para el tour en globo?"
 
+#: mainapp/templates/contact.html:120
 msgid ""
 "Evet, otelimiz üzerinden balon turu rezervasyonu yapabilirsiniz. En iyi "
 "fiyat garantisi ve güvenilir balon şirketleriyle çalışıyoruz."
@@ -771,9 +1073,11 @@ msgstr ""
 "Trabajamos con empresas de globos confiables y ofrecemos la mejor garantía "
 "de precio."
 
+#: mainapp/templates/contact.html:128
 msgid "Oda özellikleri nelerdir?"
 msgstr "¿Cuáles son las características de la habitación?"
 
+#: mainapp/templates/contact.html:133
 msgid ""
 "Tüm odalarımızda ücretsiz Wi-Fi, klima, minibar, LED TV, özel banyo ve lüks "
 "banyo malzemeleri bulunmaktadır. Detaylı bilgi için odalar sayfamızı "
@@ -784,21 +1088,27 @@ msgstr ""
 "nuestra página de habitaciones para obtener más detalles."
 
 # Contact Page
-#, fuzzy
-#| msgid "İletişim - Patina Cappadocia"
+#: mainapp/templates/partials/_aboutHome.html:18
+#: mainapp/templates/partials/_aboutHome.html:21
+#: mainapp/templates/partials/_aboutHome.html:24
+#: mainapp/templates/partials/_aboutHome.html:27
+#: mainapp/templates/partials/_aboutHome.html:30
+#: mainapp/templates/partials/_aboutHome.html:33
+#: mainapp/templates/partials/_aboutHome.html:36
+#: mainapp/templates/partials/_aboutHome.html:39
+#: mainapp/templates/partials/_aboutHome.html:118
+#: mainapp/templates/partials/_aboutHome.html:121
+#: mainapp/templates/partials/_aboutHome.html:124
+#: mainapp/templates/partials/_aboutHome.html:127
+#: mainapp/templates/partials/_aboutHome.html:130
+#: mainapp/templates/partials/_aboutHome.html:133
+#: mainapp/templates/partials/_aboutHome.html:136
+#: mainapp/templates/partials/_aboutHome.html:139
 msgid "Patina Cappadocia Galeri"
-msgstr "Contacto - Patina Cappadocia"
+msgstr "Galería de Patina Cappadocia"
 
-msgid "Hakkımızda"
-msgstr "Sobre Nosotros"
-
-#, fuzzy
-#| msgid ""
-#| "Uçhisar'ın büyüleyici manzaraları içerisinde yer alan Patina Kapadokya, "
-#| "geleneksel dokuyu ve modern lüksü mükemmel bir uyumla bir araya "
-#| "getiriyor. Taş işçiliğiyle inşa edilen mimarimiz, bölgenin zengin "
-#| "kültürel mirasını yansıtırken, sunduğumuz çağdaş imkanlar size konforlu "
-#| "bir konaklama deneyimi yaşatıyor."
+#: mainapp/templates/partials/_aboutHome.html:89
+#: mainapp/templates/partials/_aboutHome.html:151
 msgid ""
 "Patina Cappadocia, Kapadokya'nın eşsiz doğal güzelliklerini ve tarihi "
 "dokusunu modern konforla buluşturan özel bir butik oteldir. Uçhisar'ın "
@@ -806,13 +1116,10 @@ msgid ""
 "işçiliğiyle inşa edilmiş mimarisiyle bölgenin zengin kültürel mirasını "
 "yansıtırken, sunduğumuz çağdaş imkanlar size unutulmaz bir konaklama "
 "deneyimi yaşatıyor."
-msgstr ""
-"Ubicada entre las impresionantes vistas de Uchisar, Patina Cappadocia "
-"combina a la perfección la textura tradicional con el lujo moderno. Nuestra "
-"arquitectura construida con trabajos en piedra refleja el rico patrimonio "
-"cultural de la región, mientras que nuestras modernas comodidades le ofrecen "
-"una estancia cómoda."
+msgstr "Patina Cappadocia es un hotel boutique singular que une la incomparable belleza natural y el carácter histórico de Capadocia con el confort moderno. Situado entre los cautivadores paisajes de Uçhisar, nuestro hotel refleja el rico patrimonio cultural de la región con una arquitectura levantada con la cantería tradicional, mientras que nuestras instalaciones contemporáneas le harán vivir una estancia inolvidable."
 
+#: mainapp/templates/partials/_aboutHome.html:90
+#: mainapp/templates/partials/_aboutHome.html:152
 msgid ""
 "Otelimiz, ister doğa ve tarih keşfine çıkmak isteyen maceraperestler, ister "
 "huzur arayan çiftler ve aileler için Kapadokya'yı keşfetmek için mükemmel "
@@ -820,8 +1127,9 @@ msgid ""
 "şehirleri ve peri bacaları gibi bölgenin en önemli turistik noktalarına "
 "yakın konumumuz sayesinde, misafirlerimiz Kapadokya'nın tüm güzelliklerini "
 "kolayca keşfedebilir."
-msgstr ""
+msgstr "Tanto si es un aventurero que desea descubrir la naturaleza y la historia como si busca tranquilidad en pareja o en familia, nuestro hotel es el punto de partida perfecto para explorar Capadocia. Gracias a nuestra cercanía a los principales atractivos turísticos de la región, como los paseos en globo, las rutas por los valles, las ciudades subterráneas y las chimeneas de hadas, nuestros huéspedes pueden descubrir con facilidad todas las maravillas de Capadocia."
 
+#: mainapp/templates/partials/_aboutHome.html:92
 msgid ""
 "Patina Cappadocia is a special boutique hotel that combines Cappadocia's "
 "unique natural beauty and historical texture with modern comfort. Located in "
@@ -829,8 +1137,9 @@ msgid ""
 "cultural heritage with its traditional stone architecture, while the "
 "contemporary facilities we offer provide you with an unforgettable "
 "accommodation experience."
-msgstr ""
+msgstr "Patina Cappadocia es un hotel boutique singular que une la incomparable belleza natural y el carácter histórico de Capadocia con el confort moderno. Situado entre los cautivadores paisajes de Uçhisar, nuestro hotel refleja el rico patrimonio cultural de la región con su arquitectura tradicional de piedra, mientras que las instalaciones contemporáneas que ponemos a su disposición le harán vivir una estancia inolvidable."
 
+#: mainapp/templates/partials/_aboutHome.html:93
 msgid ""
 "Our hotel is the perfect starting point for exploring Cappadocia, whether "
 "for adventure seekers who want to explore nature and history, or for couples "
@@ -838,541 +1147,456 @@ msgid ""
 "most important tourist attractions such as balloon tours, valley walks, "
 "underground cities and fairy chimneys, our guests can easily discover all "
 "the beauties of Cappadocia."
-msgstr ""
+msgstr "Tanto si es un aventurero que desea descubrir la naturaleza y la historia como si busca tranquilidad en pareja o en familia, nuestro hotel es el punto de partida perfecto para explorar Capadocia. Gracias a nuestra cercanía a los principales atractivos turísticos de la región, como los paseos en globo, las rutas por los valles, las ciudades subterráneas y las chimeneas de hadas, nuestros huéspedes pueden descubrir con facilidad todas las maravillas de Capadocia."
 
+#: mainapp/templates/partials/_aboutHome.html:95
 msgid ""
 "Patina Cappadocia is a special boutique hotel that combines Cappadocia's "
 "unique natural beauty and historical texture with modern comfort."
-msgstr ""
+msgstr "Patina Cappadocia es un hotel boutique singular que une la incomparable belleza natural y el carácter histórico de Capadocia con el confort moderno."
 
+#: mainapp/templates/partials/_aboutHome.html:98
+#: mainapp/templates/partials/_aboutHome.html:154
 msgid "Daha Fazla"
 msgstr "Más Información"
 
+#: mainapp/templates/partials/_aboutHome.html:114
 msgid "Patina Cappadocia Dış Görünüm"
-msgstr ""
+msgstr "Exterior de Patina Cappadocia"
 
+#: mainapp/templates/partials/_activitiesHome.html:75
+#: mainapp/templates/partials/_experiences.html:8
 msgid "Kapadokya'da Unutulmaz Deneyimler"
 msgstr "Experiencias Inolvidables en Capadocia"
 
 # Activities
-#, fuzzy
-#| msgid "Vadi Yürüyüşü"
+#: mainapp/templates/partials/_activitiesHome.html:84
 msgid "Kapadokya Vadi Yürüyüşü"
-msgstr "Caminata por el Valle"
+msgstr "Senderismo por los valles de Capadocia"
 
 # Activities
+#: mainapp/templates/partials/_activitiesHome.html:87
+#: mainapp/templates/partials/_experiences.html:25
+#: mainapp/templates/partials/_experiences.html:27
 msgid "Vadi Yürüyüşü"
 msgstr "Caminata por el Valle"
 
-#, fuzzy
-#| msgid "Balon Turu"
+#: mainapp/templates/partials/_activitiesHome.html:94
 msgid "Kapadokya Balon Turu"
-msgstr "Tour en Globo Aerostático"
+msgstr "Paseo en globo por Capadocia"
 
+#: mainapp/templates/partials/_activitiesHome.html:97
+#: mainapp/templates/partials/_experiences.html:14
+#: mainapp/templates/partials/_experiences.html:16
 msgid "Balon Turu"
 msgstr "Tour en Globo Aerostático"
 
-#, fuzzy
-#| msgid "Yeraltı Şehri"
+#: mainapp/templates/partials/_activitiesHome.html:104
 msgid "Kapadokya Yeraltı Şehri"
-msgstr "Ciudad Subterránea"
+msgstr "Ciudad subterránea de Capadocia"
 
+#: mainapp/templates/partials/_activitiesHome.html:107
 msgid "Yeraltı Şehri"
 msgstr "Ciudad Subterránea"
 
-#, fuzzy
-#| msgid "Peri Bacaları"
+#: mainapp/templates/partials/_activitiesHome.html:114
 msgid "Kapadokya Peri Bacaları"
-msgstr "Chimeneas de Hadas"
+msgstr "Chimeneas de hadas de Capadocia"
 
+#: mainapp/templates/partials/_activitiesHome.html:117
+#: mainapp/templates/partials/_experiences.html:36
+#: mainapp/templates/partials/_experiences.html:38
 msgid "Peri Bacaları"
 msgstr "Chimeneas de Hadas"
 
 # Experiences Section
+#: mainapp/templates/partials/_experiences.html:7
 msgid "Eşsiz Deneyimler"
 msgstr "Experiencias Únicas"
 
+#: mainapp/templates/partials/_experiences.html:17
 msgid "Güneşin doğuşunu gökyüzünden izleyin"
 msgstr "Mira el amanecer desde el cielo"
 
+#: mainapp/templates/partials/_experiences.html:28
 msgid "Eşsiz vadileri keşfedin"
 msgstr "Explora valles únicos"
 
+#: mainapp/templates/partials/_experiences.html:39
 msgid "Büyüleyici peri bacalarını keşfedin"
 msgstr "Descubre las encantadoras chimeneas de hadas"
 
-msgid "Göreme, Nevşehir, Türkiye"
-msgstr "Göreme, Nevşehir, Turquía"
+#: mainapp/templates/partials/_footer.html:15
+msgid "Uçhisar, Nevşehir, Türkiye"
+msgstr "Uçhisar, Nevşehir, Turquía"
 
 # Footer
+#: mainapp/templates/partials/_footer.html:25
 msgid "Hızlı Linkler"
 msgstr "Enlaces Rápidos"
 
+# Navigation
+#: mainapp/templates/partials/_footer.html:28
+#: mainapp/templates/partials/_header.html:14
+#: mainapp/templates/partials/_header.html:52
+msgid "Ana Sayfa"
+msgstr "Inicio"
+
+#: mainapp/templates/partials/_footer.html:29
+#: mainapp/templates/partials/_header.html:15
+#: mainapp/templates/partials/_header.html:53
+#: mainapp/templates/virtual_tour.html:29 mainapp/tour.py:18
 msgid "Odalar"
 msgstr "Habitaciones"
 
+#: mainapp/templates/partials/_footer.html:30
+#: mainapp/templates/partials/_header.html:16
+#: mainapp/templates/partials/_header.html:54 mainapp/tests.py:150
+msgid "360° Tur"
+msgstr "Tour 360°"
+
+#: mainapp/templates/partials/_footer.html:31
+#: mainapp/templates/partials/_header.html:17
+#: mainapp/templates/partials/_header.html:55
+msgid "Rehber"
+msgstr "Guía"
+
 # Reviews
+#: mainapp/templates/partials/_footer.html:33
+#: mainapp/templates/partials/_header.html:19
+#: mainapp/templates/partials/_header.html:57
 msgid "Yorumlar"
 msgstr "Reseñas"
 
+#: mainapp/templates/partials/_footer.html:41
 msgid "Sosyal Medya"
 msgstr "Redes Sociales"
 
-msgid "Facebook"
-msgstr ""
-
-msgid "Twitter"
-msgstr ""
-
-msgid "Instagram"
-msgstr ""
-
+#: mainapp/templates/partials/_footer.html:52
 msgid "Konum"
 msgstr "Ubicación"
 
+#: mainapp/templates/partials/_footer.html:61
 msgid "Patina Cappadocia Konum Haritası"
-msgstr ""
+msgstr "Mapa de ubicación de Patina Cappadocia"
 
+#: mainapp/templates/partials/_footer.html:75
+#: mainapp/templates/partials/_header.html:26
+#: mainapp/templates/partials/_header.html:63
+msgid "Dil seçin"
+msgstr "Elegir idioma"
+
+#: mainapp/templates/partials/_footer.html:84
 msgid "Copyright"
 msgstr "Derechos de Autor"
 
+#: mainapp/templates/partials/_footer.html:84
 msgid "Tüm hakları saklıdır"
 msgstr "Todos los derechos reservados"
 
+#: mainapp/templates/partials/_forQuery.html:81
+#: mainapp/templates/partials/_header.html:38
+#: mainapp/templates/partials/_header.html:75
 msgid "Rezervasyon"
 msgstr "Reserva"
 
+#: mainapp/templates/partials/_forQuery.html:86
 msgid "Bizi Arayın"
 msgstr "Llámenos"
 
 # Booking
+#: mainapp/templates/partials/_forQuery.html:90
 msgid "Hemen Rezervasyon Yap"
 msgstr "Reservar Ahora"
 
-msgid "Özel Organizasyonlar"
-msgstr "Eventos Especiales"
-
-msgid "Balayı ve Nikah Organizasyonları"
-msgstr "Organizaciones de Luna de Miel y Boda"
-
-msgid "Unutulmaz Anlar İçin"
-msgstr "Para Momentos Inolvidables"
-
-#, fuzzy
-#| msgid ""
-#| "Balayınızı ve nikah organizasyonunuzu otelimizde balon ve vadi manzaralı "
-#| "terasımızda yapmak isterseniz organizasyonla ilgili otel numaralarından "
-#| "ve mail adresinden lütfen rezervasyon yaptırınız."
-msgid ""
-"Balayınızı ve nikah organizasyonunuzu otelimizde balon ve vadi manzaralı "
-"terasımızda yapmak isterseniz WhatsApp üzerinden bizimle iletişime geçerek "
-"rezervasyon yaptırabilirsiniz."
-msgstr ""
-"Si desea organizar su luna de miel y boda en nuestro hotel en nuestra "
-"terraza con vistas a globos y valle, por favor reserve a través de nuestros "
-"números de teléfono del hotel y dirección de correo electrónico."
-
-msgid "Hızlı İletişim"
-msgstr "Contacto Rápido"
-
-msgid "Balon ve Vadi Manzaralı Teras"
-msgstr "Terraza con Vistas a Globos y Valle"
-
-msgid "Özel Dekorasyon Hizmeti"
-msgstr "Servicio de Decoración Personalizado"
-
-msgid "Profesyonel Fotoğraf ve Video"
-msgstr "Fotografía y Video Profesional"
-
-msgid "Özel Menü Seçenekleri"
-msgstr "Opciones de Menú Personalizadas"
-
-msgid "Jakuzili Balayı Süitleri"
-msgstr "Suites de Luna de Miel con Jacuzzi"
-
-msgid "WhatsApp ile İletişime Geç"
-msgstr "Contactar por WhatsApp"
-
-msgid "Balayı ve Nikah Organizasyonu"
-msgstr "Organización de Luna de Miel y Boda"
-
-msgid "Hayalinizdeki Organizasyon"
-msgstr "Tu Evento Soñado"
-
-msgid "Kapadokya'nın büyüleyici manzarası eşliğinde"
-msgstr "Acompañado del paisaje cautivador de Capadocia"
+#: mainapp/templates/partials/_header.html:42
+msgid "Menü"
+msgstr "Menú"
 
 # Social Media
+#: mainapp/templates/partials/_instagramHome.html:7
 msgid "Instagram'da Bizi Takip Edin"
 msgstr "Síguenos en Instagram"
 
-# Reviews
-msgid "Misafir Yorumları"
-msgstr "Opiniones de los Huéspedes"
-
+#: mainapp/templates/partials/_reviews.html:8
 msgid "Google'da Bizi Değerlendirin"
 msgstr "Califíquenos en Google"
 
+#: mainapp/templates/partials/_reviews.html:23
 msgid "Toplam"
-msgstr ""
+msgstr "Total"
 
+#: mainapp/templates/partials/_reviews.html:23
+msgid "Değerlendirme"
+msgstr "Reseñas"
+
+#: mainapp/templates/partials/_reviews.html:98
+#: mainapp/templates/reviews.html:84 mainapp/templates/reviews.html:718
 msgid "Yorum fotoğrafı"
-msgstr ""
+msgstr "Foto de la reseña"
 
+#: mainapp/templates/partials/_reviews.html:111
+#: mainapp/templates/reviews.html:173
 msgid "Henüz yorum bulunmamaktadır."
-msgstr ""
+msgstr "Todavía no hay reseñas."
 
+#: mainapp/templates/partials/_reviews.html:125
 msgid "Tüm Yorumları Gör"
-msgstr ""
+msgstr "Ver todas las reseñas"
 
+#: mainapp/templates/partials/_reviews.html:129
 msgid "Google'da Değerlendir"
 msgstr "Calificar en Google"
 
+#: mainapp/templates/partials/_reviewsHome.html:8
+#: mainapp/templates/reviews.html:23
+msgid "Google Yorumları"
+msgstr "Reseñas de Google"
+
+#: mainapp/templates/partials/_reviewsHome.html:9
+#: mainapp/templates/reviews.html:24
+msgid "Misafirlerimiz Ne Diyor?"
+msgstr "Lo que dicen nuestros huéspedes"
+
+#: mainapp/templates/partials/_reviewsHome.html:20
+msgid "Tüm Yorumlar"
+msgstr "Todas las reseñas"
+
+#: mainapp/templates/partials/_reviewsHome.html:21
+#: mainapp/templates/reviews.html:32
+msgid "Yorum Yaz"
+msgstr "Escribir una reseña"
+
 # Rooms Section
+#: mainapp/templates/partials/_roomsHome.html:9
 msgid "Konforlu Odalar"
 msgstr "Habitaciones Cómodas"
 
+#: mainapp/templates/partials/_roomsHome.html:10
 msgid "Odalarımız"
 msgstr "Nuestras Habitaciones"
 
+#: mainapp/templates/partials/_roomsHome.html:23
+#: mainapp/templates/rooms.html:129
+msgid "360° Gez"
+msgstr "Ver en 360°"
+
+#: mainapp/templates/partials/_roomsHome.html:28
 msgid "Detayları Gör"
 msgstr "Ver Detalles"
 
 # Gallery Modal
+#: mainapp/templates/partials/_roomsHome.html:81
 msgid "Kapat"
 msgstr "Cerrar"
 
+#: mainapp/templates/partials/_roomsHome.html:84
+#: mainapp/templates/reviews.html:120
 msgid "Önceki"
 msgstr "Anterior"
 
+#: mainapp/templates/partials/_roomsHome.html:85
 msgid "Galeri Görüntüsü"
 msgstr "Vista de la Galería"
 
+#: mainapp/templates/partials/_roomsHome.html:86
+#: mainapp/templates/reviews.html:147
 msgid "Sonraki"
 msgstr "Siguiente"
 
+#: mainapp/templates/partials/_sliderHome.html:18
+msgid "Uçhisar · Kapadokya"
+msgstr "Uçhisar · Capadocia"
+
+#: mainapp/templates/partials/_sliderHome.html:20
 msgid "Masalsı Kapadokya'nın Kalbinde Eşsiz Bir Konaklama Deneyimi"
 msgstr "Una Estancia Inolvidable en el Corazón de la Mágica Capadocia"
 
-msgid "Balayı & Nikah Organizasyonları"
-msgstr "Organizaciones Luna de Miel y Boda"
+#: mainapp/templates/partials/_sliderHome.html:23
+#: mainapp/templates/rooms.html:126 mainapp/templates/virtual_tour.html:42
+#: mainapp/templates/virtual_tour.html:54
+msgid "Rezervasyon Yap"
+msgstr "Reservar Ahora"
 
-msgid "Balon Turu Organizasyonu"
-msgstr "Organización Tour Globo"
+#: mainapp/templates/partials/_sliderHome.html:37
+#: mainapp/templates/partials/_sliderHome.html:38
+msgid "Keşfet"
+msgstr "Descubrir"
 
-msgid "Jakuzili Süitler"
-msgstr "Suites con Jacuzzi"
+#: mainapp/templates/partials/_virtualTourHome.html:9
+msgid "Patina'yı Gelmeden Keşfedin"
+msgstr "Descubra Patina antes de llegar"
 
-msgid "Patina Cappadocia Yorumları - Misafir Değerlendirmeleri"
-msgstr ""
-
-msgid "Sizlerin Deneyimleri Bizim İçin Çok Değerli"
-msgstr ""
-
-msgid "Ortalama Puan"
-msgstr ""
-
-msgid "Toplam Yorum"
-msgstr ""
-
-msgid "Yıldız"
-msgstr ""
-
-msgid "Devamını Oku"
-msgstr ""
-
-msgid "Daha Az Göster"
-msgstr ""
-
-#, fuzzy
-#| msgid "Galeri Görüntüsü"
-msgid "Google'da Görüntüle"
-msgstr "Vista de la Galería"
-
+#: mainapp/templates/partials/_virtualTourHome.html:12
 msgid ""
-"Patina Cappadocia Rooms - Turkey Cave Hotels | Turkish Bath Suites | All "
-"Room Types"
+"Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir "
+"sahne seçin, sürükleyerek etrafınıza bakın."
 msgstr ""
-"Patina Cappadocia Habitaciones - Hoteles Cueva Turquía | Suites Baño Turco | "
-"Todos Tipos de Habitaciones"
+"Recorra cada rincón en 360°, desde la vista aérea hasta el interior de "
+"nuestras habitaciones. Elija una escena y arrastre para mirar a su alrededor."
 
+#: mainapp/templates/partials/_virtualTourHome.html:14
+msgid "Panorama Noktası"
+msgstr "Puntos panorámicos"
+
+#: mainapp/templates/partials/_virtualTourHome.html:15
+msgid "Gezilebilir Oda"
+msgstr "Habitaciones para recorrer"
+
+#: mainapp/templates/partials/_virtualTourHome.html:22
+#: mainapp/templates/partials/_virtualTourHome.html:33
+#: mainapp/templates/rooms.html:29
+msgid "Turu Başlat"
+msgstr "Iniciar el tour"
+
+#: mainapp/templates/partials/_virtualTourHome.html:39
+msgid "Sürükleyerek etrafınıza bakın"
+msgstr "Arrastre para mirar alrededor"
+
+#: mainapp/templates/partials/_virtualTourHome.html:41
+msgid "Tam Ekran"
+msgstr "Pantalla completa"
+
+#: mainapp/templates/reviews.html:13
+msgid "Sizlerin Deneyimleri Bizim İçin Çok Değerli"
+msgstr "Su experiencia es muy valiosa para nosotros"
+
+#: mainapp/templates/reviews.html:30
+msgid ""
+"Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı "
+"beğendiyseniz bir yorumla bize destek olun."
+msgstr ""
+"Consulte nuestra puntuación actual y todas las reseñas en Google. Si "
+"disfrutó de su estancia, apóyenos con una reseña."
+
+#: mainapp/templates/reviews.html:33
+msgid "Google'da Tüm Yorumlar"
+msgstr "Todas las reseñas en Google"
+
+#: mainapp/templates/reviews.html:74
+msgid "Devamını Oku"
+msgstr "Leer más"
+
+#: mainapp/templates/reviews.html:75
+msgid "Daha Az Göster"
+msgstr "Mostrar menos"
+
+#: mainapp/templates/reviews.html:100
+msgid "Google'da Görüntüle"
+msgstr "Ver en Google"
+
+#: mainapp/templates/reviews.html:111
+msgid "Sayfa navigasyonu"
+msgstr "Navegación de páginas"
+
+# Navigation
+#: mainapp/templates/reviews.html:115
+msgid "İlk Sayfa"
+msgstr "Primera página"
+
+# Navigation
+#: mainapp/templates/reviews.html:152
+msgid "Son Sayfa"
+msgstr "Última página"
+
+# Navigation
+#: mainapp/templates/reviews.html:167
+msgid "Sayfa"
+msgstr "Página"
+
+#: mainapp/templates/reviews.html:167
+msgid "of"
+msgstr "de"
+
+#: mainapp/templates/reviews.html:167
+msgid "toplam yorum"
+msgstr "reseñas en total"
+
+#: mainapp/templates/rooms.html:13
 msgid "Lüks Mağara Odalarımız"
 msgstr "Nuestras Habitaciones de Cueva de Lujo"
 
 # Room Descriptions
+#: mainapp/templates/rooms.html:14
 msgid "Kapadokya'nın Doğal Dokusunda Modern Konfor"
 msgstr "Comodidad Moderna en la Textura Natural de Capadocia"
 
-# Room Features
-msgid "Oda Özellikleri"
-msgstr "Características de la Habitación"
-
-msgid "Rezervasyon Yap"
-msgstr "Reservar Ahora"
-
-#~ msgid ""
-#~ "İster doğa ve tarih keşfine çıkmak isteyen maceraperestler, ister huzur "
-#~ "arayan çiftler ve aileler için Patina Kapadokya, büyüleyici Kapadokya'yı "
-#~ "keşfetmek için mükemmel bir başlangıç noktasıdır."
-#~ msgstr ""
-#~ "Ya sea para aventureros que desean explorar la naturaleza y la historia, "
-#~ "o para parejas y familias que buscan paz, Patina Cappadocia es el punto "
-#~ "de partida perfecto para descubrir la mágica Capadocia."
-
-#~ msgid "E-posta"
-#~ msgstr "Correo Electrónico"
-
-# Contact Page
-#, fuzzy
-#~| msgid "İletişim - Patina Cappadocia"
-#~ msgid "Patina Cappadocia Detay"
-#~ msgstr "Contacto - Patina Cappadocia"
-
-#, fuzzy
-#~| msgid "Panoramik Manzara"
-#~ msgid "Patina Cappadocia Manzara"
-#~ msgstr "Vista Panorámica"
-
-#: 360 sanal tur
-msgid "360° Tur"
-msgstr "Tour 360°"
-
-#: 360 sanal tur
-msgid "360° Sanal Tur"
-msgstr "Tour virtual 360°"
-
-#: 360 sanal tur
-msgid "Patina'yı Gelmeden Keşfedin"
-msgstr "Descubra Patina antes de llegar"
-
-#: 360 sanal tur
-msgid "Kuşbakışı manzaradan odalarımızın içine kadar her köşeyi 360° gezin. Bir sahne seçin, sürükleyerek etrafınıza bakın."
-msgstr "Recorra cada rincón en 360°, desde la vista aérea hasta el interior de nuestras habitaciones. Elija una escena y arrastre para mirar a su alrededor."
-
-#: 360 sanal tur
-msgid "Panorama Noktası"
-msgstr "Puntos panorámicos"
-
-#: 360 sanal tur
-msgid "Gezilebilir Oda"
-msgstr "Habitaciones para recorrer"
-
-#: 360 sanal tur
-msgid "Kuşbakışı"
-msgstr "Vista aérea"
-
-#: 360 sanal tur
-msgid "Turu Başlat"
-msgstr "Iniciar el tour"
-
-#: 360 sanal tur
-msgid "Sürükleyerek etrafınıza bakın"
-msgstr "Arrastre para mirar alrededor"
-
-#: 360 sanal tur
-msgid "Tam Ekran"
-msgstr "Pantalla completa"
-
-#: 360 sanal tur
-msgid "Giriş"
-msgstr "Entrada"
-
-#: 360 sanal tur
-msgid "Resepsiyon"
-msgstr "Recepción"
-
-#: 360 sanal tur
-msgid "Teras"
-msgstr "Terraza"
-
-#: 360 sanal tur
-msgid "Otopark"
-msgstr "Aparcamiento"
-
-#: 360 sanal tur
-msgid "Tur yükleniyor…"
-msgstr "Cargando el tour…"
-
-#: 360 sanal tur
-msgid "Genel Alanlar"
-msgstr "Zonas comunes"
-
-#: 360 sanal tur
-msgid "360° Gez"
-msgstr "Ver en 360°"
-
-#: 360 sanal tur
+#: mainapp/templates/rooms.html:26
 msgid "Odalarımızı 360° Gezin"
 msgstr "Recorra nuestras habitaciones en 360°"
 
-#: 360 sanal tur
+#: mainapp/templates/rooms.html:27
 msgid "Rezervasyondan önce odanızın içinde dolaşın; her köşeyi 360° görün."
 msgstr "Entre en su habitación antes de reservar y vea cada rincón en 360°."
 
-#: 360 sanal tur
-msgid "Keşfet"
-msgstr "Descubrir"
-
-#: 360 sanal tur
-msgid "Uçhisar · Kapadokya"
-msgstr "Uçhisar · Capadocia"
-
-#: 360 sanal tur
-msgid "Mağara Otel"
-msgstr "Hotel cueva"
-
-#: 360 sanal tur
-msgid "Peri Bacaları Manzarası"
-msgstr "Vistas a las chimeneas de hadas"
-
-#: 360 sanal tur
-msgid "Türk Hamamı"
-msgstr "Baño turco"
-
-#: 360 sanal tur
-msgid "Google Yorumu"
-msgstr "reseñas en Google"
-
-#: 360 sanal tur
-msgid "Google Yorumları"
-msgstr "Reseñas de Google"
-
-#: 360 sanal tur
-msgid "Misafirlerimiz Ne Diyor?"
-msgstr "Lo que dicen nuestros huéspedes"
-
-#: 360 sanal tur
-msgid "Güncel puanımızı ve tüm yorumları Google'da görebilirsiniz. Konaklamanızı beğendiyseniz bir yorumla bize destek olun."
-msgstr "Consulte nuestra puntuación actual y todas las reseñas en Google. Si disfrutó de su estancia, apóyenos con una reseña."
-
-#: 360 sanal tur
-msgid "Yorum Yaz"
-msgstr "Escribir una reseña"
-
-#: 360 sanal tur
-msgid "Google'da Tüm Yorumlar"
-msgstr "Todas las reseñas en Google"
-
-#: 360 sanal tur
-msgid "Tüm Yorumlar"
-msgstr "Todas las reseñas"
-
-#: 360 sanal tur
+#: mainapp/templates/rooms.html:73
+#, python-format
 msgid "%(name)s Detayları"
 msgstr "%(name)s – Detalles"
 
-#: 360 sanal tur
-msgid "Uçhisar'da Butik Mağara Otel"
-msgstr "Hotel cueva boutique en Uçhisar"
+# Room Features
+#: mainapp/templates/rooms.html:97
+msgid "Oda Özellikleri"
+msgstr "Características de la Habitación"
 
-#: 360 sanal tur
-msgid "Uçhisar Kalesi'nin eteğinde butik mağara otel. Jakuzili ve Türk hamamlı odalar, balon manzaralı teras. Odalarımızı 360° sanal turla gezin."
-msgstr "Hotel cueva boutique al pie del castillo de Uçhisar. Habitaciones con jacuzzi o baño turco y terraza con vistas a los globos. Recórralas en un tour virtual 360°."
+#: mainapp/templates/virtual_tour.html:14
+msgid "Tur yükleniyor…"
+msgstr "Cargando el tour…"
 
-#: 360 sanal tur
-msgid "Mağara Odalar ve Jakuzili Süitler"
-msgstr "Habitaciones cueva y suites con jacuzzi"
+#: mainapp/templates/virtual_tour.html:19
+msgid "Genel Alanlar"
+msgstr "Zonas comunes"
 
-#: 360 sanal tur
-msgid "Superior, jakuzili ve Türk hamamlı mağara odalarımızı keşfedin. Balon ve vadi manzaralı 7 oda tipini fotoğraflar ve 360° turla inceleyin."
-msgstr "Descubra nuestras habitaciones cueva Superior, con jacuzzi o baño turco. 7 tipos de habitación con vistas a los globos y al valle, en fotos y en 360°."
-
-#: 360 sanal tur
-msgid "Patina Cappadocia'yı gelmeden gezin: kuşbakışı görünüm, giriş, resepsiyon, teras ve 7 oda tipi 360° sanal turda. Sürükleyin, keşfedin."
-msgstr "Recorra Patina Cappadocia antes de llegar: vista aérea, entrada, recepción, terraza y 7 tipos de habitación en un tour virtual 360°."
-
-#: 360 sanal tur
-msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi, misafirperverliğimizi ve Kapadokya'daki konumumuzu tanıyın."
-msgstr "Conozca nuestro hotel cueva boutique en Uçhisar, donde la piedra histórica se une al confort moderno, nuestra hospitalidad y nuestra ubicación en Capadocia."
-
-#: 360 sanal tur
-msgid "Misafirlerimizin Patina Cappadocia deneyimleri ve Google yorumları: odalar, hizmet ve Uçhisar'da konaklama hakkında gerçek görüşler."
-msgstr "Las experiencias de nuestros huéspedes en Patina Cappadocia y sus reseñas de Google: opiniones reales sobre habitaciones, servicio y estancia en Uçhisar."
-
-#: 360 sanal tur
-msgid "İletişim ve Konum"
-msgstr "Contacto y ubicación"
-
-#: 360 sanal tur
-msgid "Patina Cappadocia iletişim bilgileri: telefon, WhatsApp, e-posta ve Uçhisar'daki konumumuz. Rezervasyon ve sorularınız için bize ulaşın."
-msgstr "Datos de contacto de Patina Cappadocia: teléfono, WhatsApp, correo y nuestra ubicación en Uçhisar. Escríbanos para reservas y consultas."
-
-#: 360 sanal tur
-msgid "Kapadokya Otel ve Gezi Rehberi"
-msgstr "Guía de hoteles y viajes por Capadocia"
-
-#: 360 sanal tur
-msgid "Kapadokya gezi rehberi: balon turu, vadi yürüyüşleri, peri bacaları ve Uçhisar, Göreme çevresinde konaklama önerileri ile yerel ipuçları."
-msgstr "Guía de Capadocia: vuelos en globo, rutas por los valles, chimeneas de hadas, dónde alojarse en Uçhisar y Göreme y consejos locales."
-
-#: 360 sanal tur
-msgid "Sayfa Bulunamadı"
-msgstr "Página no encontrada"
-
-#: 360 sanal tur
-msgid "Dil seçin"
-msgstr "Elegir idioma"
-
-#: 360 sanal tur
-msgid "Menü"
-msgstr "Menú"
-
-#: 360 sanal tur
-msgid "İçeriğe geç"
-msgstr "Saltar al contenido"
-
-#: 360 sanal tur
-msgid "Uçhisar, Nevşehir, Türkiye"
-msgstr "Uçhisar, Nevşehir, Turquía"
-
-#: 360 sanal tur
+#: mainapp/templates/virtual_tour.html:50
 msgid "Otelimizi 360° Gezin"
 msgstr "Recorra nuestro hotel en 360°"
 
-#: 360 sanal tur
-msgid "Sanal turumuz otelimizi 30 farklı noktadan 360° gösteriyor: kuşbakışı görünümde Uçhisar Kalesi'nin hemen yanındaki konumumuzu, ardından girişi, resepsiyonu, balon manzaralı terasımızı ve otoparkı görebilirsiniz. Odalar bölümünde Superior odadan Türk hamamlı mağara odaya, jakuzili süitlerden vadi manzaralı odaya kadar yedi oda tipinin içini ve banyolarını gezebilirsiniz."
-msgstr "Nuestro tour virtual muestra el hotel en 360° desde 30 puntos: la vista aérea revela nuestra ubicación junto al castillo de Uçhisar y después la entrada, la recepción, la terraza con vistas a los globos y el aparcamiento. En la sección de habitaciones puede entrar en los siete tipos de habitación y sus baños, desde la habitación Superior y la habitación cueva con baño turco hasta las suites con jacuzzi y la habitación con vistas al valle."
+#: mainapp/templates/virtual_tour.html:51
+msgid ""
+"Sanal turumuz otelimizi 30 farklı noktadan 360° gösteriyor: kuşbakışı "
+"görünümde Uçhisar Kalesi'nin hemen yanındaki konumumuzu, ardından girişi, "
+"resepsiyonu, balon manzaralı terasımızı ve otoparkı görebilirsiniz. Odalar "
+"bölümünde Superior odadan Türk hamamlı mağara odaya, jakuzili süitlerden "
+"vadi manzaralı odaya kadar yedi oda tipinin içini ve banyolarını "
+"gezebilirsiniz."
+msgstr ""
+"Nuestro tour virtual muestra el hotel en 360° desde 30 puntos: la vista "
+"aérea revela nuestra ubicación junto al castillo de Uçhisar y después la "
+"entrada, la recepción, la terraza con vistas a los globos y el aparcamiento. "
+"En la sección de habitaciones puede entrar en los siete tipos de habitación "
+"y sus baños, desde la habitación Superior y la habitación cueva con baño "
+"turco hasta las suites con jacuzzi y la habitación con vistas al valle."
 
-#: 360 sanal tur
-msgid "Alanlar arasında geçmek için yukarıdaki sahne çubuğuna ya da turdaki noktalara tıklayın, etrafınıza bakmak için sürükleyin. Beğendiğiniz odayı seçtikten sonra rezervasyonunuzu doğrudan yapabilirsiniz."
-msgstr "Haga clic en la barra de escenas de arriba o en los puntos del tour para pasar de un espacio a otro y arrastre para mirar alrededor. Cuando encuentre su habitación, puede reservarla directamente."
+#: mainapp/templates/virtual_tour.html:52
+msgid ""
+"Alanlar arasında geçmek için yukarıdaki sahne çubuğuna ya da turdaki "
+"noktalara tıklayın, etrafınıza bakmak için sürükleyin. Beğendiğiniz odayı "
+"seçtikten sonra rezervasyonunuzu doğrudan yapabilirsiniz."
+msgstr ""
+"Haga clic en la barra de escenas de arriba o en los puntos del tour para "
+"pasar de un espacio a otro y arrastre para mirar alrededor. Cuando encuentre "
+"su habitación, puede reservarla directamente."
 
-#: 360 sanal tur
+#: mainapp/templates/virtual_tour.html:55
 msgid "Odaları İncele"
 msgstr "Ver habitaciones"
 
-#: 360 sanal tur
-msgid "Uçhisar Kalesi'nin eteğinde butik mağara otel: jakuzili ve Türk hamamlı odalar, balon manzaralı teras ve 360° sanal tur."
-msgstr "Hotel cueva boutique al pie del castillo de Uçhisar: habitaciones con jacuzzi o baño turco, terraza con vistas a los globos y tour 360°."
+#: mainapp/tour.py:14
+msgid "Giriş"
+msgstr "Entrada"
 
-#: 360 sanal tur
-msgid "Uçhisar'da tarihi taş dokuyu modern konforla buluşturan butik mağara otelimizi ve misafirperverliğimizi tanıyın."
-msgstr "Conozca nuestro hotel cueva boutique en Uçhisar, donde la piedra histórica se une al confort moderno."
+#: mainapp/tour.py:15
+msgid "Resepsiyon"
+msgstr "Recepción"
 
-#: 360 sanal tur
-msgid "Sitemizin çalışması için gerekli çerezleri kullanıyoruz. Ziyaret istatistikleri ve reklam ölçümü için kullanılan çerezler yalnızca onay verirseniz etkinleşir."
-msgstr "Utilizamos las cookies necesarias para el funcionamiento de nuestro sitio. Las cookies de estadísticas de visitas y medición publicitaria solo se activan con su consentimiento."
+#: mainapp/tour.py:16
+msgid "Teras"
+msgstr "Terraza"
 
-#: 360 sanal tur
-msgid "Ayrıntılar"
-msgstr "Más información"
+#: mainapp/tour.py:17
+msgid "Otopark"
+msgstr "Aparcamiento"
 
-#: 360 sanal tur
-msgid "Reddet"
-msgstr "Rechazar"
-
-#: 360 sanal tur
-msgid "Kabul Et"
-msgstr "Aceptar"
-
-#: 360 sanal tur
-msgid "Çerez Tercihleri"
-msgstr "Configuración de cookies"
-
-#: 360 sanal tur
-msgid "Gizlilik ve Çerez Politikası"
-msgstr "Política de privacidad y cookies"
-
-#: 360 sanal tur
-msgid "Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
-msgstr "Qué datos personales y cookies utiliza el sitio web de Patina Cappadocia y para qué, sus derechos según la KVKK y el RGPD y sus preferencias de cookies."
+#: mainapp/seo.py
+msgid "Web sitemizde kullanılan kişisel veriler ve çerezler, KVKK kapsamındaki haklarınız ve çerez tercihleriniz."
+msgstr "Datos personales y cookies que usa nuestro sitio, sus derechos según la KVKK y el RGPD y sus preferencias de cookies."

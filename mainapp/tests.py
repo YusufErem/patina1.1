@@ -313,6 +313,24 @@ class TranslationTests(TestCase):
                     with self.subTest(lang=lang, msgid=msgid):
                         self.assertNotEqual(gettext(msgid), msgid)
 
+    def test_no_untranslated_or_draft_entries(self):
+        """Türkçe dışındaki dillerde boş ya da taslak (fuzzy) çeviri kalmasın; kalırsa sitede Türkçe/İngilizce görünür."""
+        for lang in LANGS:
+            if lang == 'tr':
+                continue
+            po = (BASE_DIR / 'locale' / lang / 'LC_MESSAGES' / 'django.po').read_text(encoding='utf-8')
+            bad = []
+            for block in po.split('\n\n')[1:]:  # ilk blok dosya başlığı
+                lines = block.strip().splitlines()
+                if not any(line.startswith('msgid ') for line in lines) or any(l.startswith('#~') for l in lines):
+                    continue
+                fuzzy = any(line.startswith('#,') and 'fuzzy' in line for line in lines)
+                msgstr = ''.join(re.findall(r'"(.*)"', '\n'.join(lines[[i for i, l in enumerate(lines) if l.startswith('msgstr')][0]:])))
+                if fuzzy or not msgstr:
+                    bad.append(re.search(r'msgid "(.*)"', block).group(1)[:50])
+            with self.subTest(lang=lang):
+                self.assertEqual(bad, [])
+
     def test_compiled_mo_matches_po(self):
         """.po düzenlenip msgfmt/compilemessages unutulursa yakalar."""
         for lang in LANGS:

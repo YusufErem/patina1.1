@@ -50,8 +50,7 @@ PAGES = {
     ),
     'privacy': (
         _('Gizlilik ve Çerez Politikası'),
-        _('Patina Cappadocia web sitesinde hangi kişisel verilerin ve çerezlerin hangi amaçla kullanıldığı, '
-          'KVKK kapsamındaki haklarınız ve çerez tercihleriniz.'),
+        _('Web sitemizde kullanılan kişisel veriler ve çerezler, KVKK kapsamındaki haklarınız ve çerez tercihleriniz.'),
     ),
 }
 NOT_FOUND_TITLE = _('Sayfa Bulunamadı')

@@ -63,6 +63,8 @@ class BrowserTests(StaticLiveServerTestCase):
         HomePageImage.objects.create(section='slider', title='Hero', image='homepage/hero-test.jpg')
         self.errors = []
         self.page = self.browser.new_page(viewport={'width': 1280, 'height': 800})
+        # Sayfalar jQuery vb. CDN dosyalarını internetten yüklüyor; yavaş bir bağlantı testi düşürmesin
+        self.page.set_default_navigation_timeout(60000)
         self.page.on('pageerror', lambda exc: self.errors.append(str(exc)))
         self.page.on('console', self._console)
         self.page.route('**/*', self._route)
